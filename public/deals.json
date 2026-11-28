@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-9f6459a3",
+    "title": "Console Nintendo Switch Lite Turquesa",
+    "description": "🎮 **Console Nintendo Switch Lite Turquesa**  O queridinho dos gamers está com um preço excelente para você garantir sua diversão em qualquer lugar! Leve, portátil e com a bibliotec...",
+    "originalPrice": null,
+    "currentPrice": 1353.83,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://shopee.com.br/Console-Nintendo-Switch-Lite-Turquesa-i.829012010.58265581125?extraParams=%7B%22display_model_id%22%3A159556093182%2C%22model_selection_logic%22%3A3%7D&image_ids=br-11134207-820m8-mrhncjetkikm88&incoming_source=dd&utm_source=an_18386310690&mmp_pid=an_18386310690&utm_medium=affiliates&utm_campaign=id_1I6ZbEiqygj",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9f6459a3.jpg",
+    "store": "shopee",
+    "category": "games",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T19:00:50.289713+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-821090ce",
     "title": "Chinelo Kenner New Summer Masculino DGX Gel",
     "description": "🔥 **Chinelo Kenner New Summer Masculino DGX Gel**  Procurando o máximo de conforto para os dias mais quentes? O queridinho para o verão está com um super desconto que você não pode...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T16:28:52.462867+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b1473752",
-    "title": "Relógio Masculino Invicta Pro Diver Collection Prateado 9204",
-    "description": "🔥 **Relógio Masculino Invicta Pro Diver Collection Prateado 9204**  Para quem valoriza elegância, presença e durabilidade no pulso. Um clássico da relojoaria com design sofisticado...",
-    "originalPrice": null,
-    "currentPrice": 279.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B000GX8WAG?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b1473752.jpg",
-    "store": "amazon",
-    "category": "moda",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T16:26:48.919851+00:00",
     "likesCount": 1
   }
 ]
