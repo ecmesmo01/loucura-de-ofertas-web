@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-c28aa708",
+    "title": "Mochila Viagem Feminina Masculina para Notebook Executiva",
+    "description": "🎒 **Mochila Viagem Feminina Masculina para Notebook Executiva**  Perfeita para o seu dia a dia no trabalho ou nos estudos! Alta qualidade, espaçosa e com design moderno para carreg...",
+    "originalPrice": 99.0,
+    "currentPrice": 53.0,
+    "discountPercentage": 46,
+    "couponCode": "MODAPROMO",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-6009607732-mochila-viagem-feminina-masculina-para-notebook-executiva-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c28aa708.jpg",
+    "store": "mercadolivre",
+    "category": "informatica",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T19:40:51.168198+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-fd6c5f7d",
     "title": "Kit Com 10 Cuecas Boxer Masculina Microfibra Original",
     "description": "🔥 **Kit Com 10 Cuecas Boxer Masculina Microfibra Original**  Renove suas gavetas com conforto e economia extrema! Leve este kit completo por um preço imperdível, saindo a apenas R$...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T17:10:49.059163+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-86d5203b",
-    "title": "Kit 4 Tapetes De Banheiro Bolinha 58x38 Antiderrapante Macio",
-    "description": "🔥 **Kit 4 Tapetes De Banheiro Bolinha 58x38 Antiderrapante Macio**  Renove o seu banheiro com muito mais conforto, segurança e elegância! Esse kit traz peças super macias, com toqu...",
-    "originalPrice": 69.9,
-    "currentPrice": 66.4,
-    "discountPercentage": 5,
-    "couponCode": "MERCADOLIVRE",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4306841081-kit-4-tapetes-de-banheiro-bolinha-58x38-antiderrapante-macio-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-86d5203b.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T17:09:51.067516+00:00",
     "likesCount": 1
   }
 ]
