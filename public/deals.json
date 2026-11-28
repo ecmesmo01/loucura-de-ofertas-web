@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-c9b6f3b9",
+    "title": "Refil Loção Hidratante Corporal 3 Ceramidas 120h CeraVe 237ml",
+    "description": "🔥 **Refil Loção Hidratante Corporal 3 Ceramidas 120h CeraVe 237ml**  Sua pele merece esse cuidado intensivo! Garanta hidratação profunda e prolongada com a qualidade que você já co...",
+    "originalPrice": 151.0,
+    "currentPrice": 125.0,
+    "discountPercentage": 17,
+    "couponCode": "BLACKFRIDAY",
+    "affiliateUrl": "https://www.mercadolivre.com.br/refil-locao-hidratante-corporal-3-ceramidas-120h-cerave-237ml/p/MLB35505202?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c9b6f3b9.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T20:18:52.317338+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-bafece8f",
     "title": "Mala de Bordo 10kg ABS Rodas 360 Removíveis Havana Swiss Move Roxo",
     "description": "🧳 **Mala de Bordo 10kg ABS Rodas 360 Removíveis Havana Swiss Move Roxo**  Viaje com muito mais praticidade, estilo e segurança! Essa mala no padrão de bordo (10kg) conta com estrut...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T18:09:49.929917+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-48f3102e",
-    "title": "Camiseta Red Nose Clássica",
-    "description": "🔥 **Camiseta Red Nose Clássica**  Estilo, conforto e autenticidade para o seu dia a dia por um preço imperdível na Loja Oficial do Mercado Livre! Garanta a sua com aquele super des...",
-    "originalPrice": 77.0,
-    "currentPrice": 47.0,
-    "discountPercentage": 39,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4699948630-camiseta-red-nose-classica-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-48f3102e.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T18:08:51.312248+00:00",
     "likesCount": 1
   }
 ]
