@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-37c26880",
+    "title": "Mochila Dell Pro EcoLoop CP5626 14",
+    "description": "🎒 **Mochila Dell Pro EcoLoop CP5626 14-16 Plus para Notebook**  Procurando a companheira ideal para o seu dia a dia profissional ou estudos? Esta mochila une sustentabilidade, orga...",
+    "originalPrice": null,
+    "currentPrice": 219.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GJ759ZRD?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-37c26880.jpg",
+    "store": "amazon",
+    "category": "informatica",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T19:41:48.719968+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-c28aa708",
     "title": "Mochila Viagem Feminina Masculina para Notebook Executiva",
     "description": "🎒 **Mochila Viagem Feminina Masculina para Notebook Executiva**  Perfeita para o seu dia a dia no trabalho ou nos estudos! Alta qualidade, espaçosa e com design moderno para carreg...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T17:11:50.758175+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b0dd9952",
-    "title": "Smart TV LG NANO UHD AI 4K 55\" NU850 (2026)",
-    "description": "🔥 **Smart TV LG NANO UHD AI 4K 55\" NU850 (2026)**  Quer transformar sua sala em uma verdadeira sessão de cinema? Essa é a oportunidade perfeita para garantir imagens com cores pura...",
-    "originalPrice": null,
-    "currentPrice": 2317.05,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0H5FY21W9?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b0dd9952.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T17:10:49.059163+00:00",
     "likesCount": 1
   }
 ]
