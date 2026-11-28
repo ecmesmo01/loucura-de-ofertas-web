@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-2b9080c9",
+    "title": "Camiseta Light T-shirt Insider Masculina",
+    "description": "🔥 **Camiseta Light T-shirt Insider Masculina**  A queridinha do conforto e da tecnologia têxtil com um preço simplesmente imbatível! Perfeita para o dia a dia, com tecido leve que...",
+    "originalPrice": null,
+    "currentPrice": 55.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4085597457-camiseta-light-t-shirt-insider-masculino-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2b9080c9.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T16:01:49.718137+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-d04b2bee",
     "title": "Perfume Árabe Lattafa Opulent Dubai Eau de Parfum 100ml",
     "description": "🔥 **Perfume Árabe Lattafa Opulent Dubai Eau de Parfum 100ml**  Procurando uma fragrância marcante, sofisticada e com excelente projeção? O queridinho inspirado no famoso *God of Fi...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T12:24:48.576167+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-7d363b8b",
-    "title": "Perfume Árabe Lattafa Asad EDP 100ml",
-    "description": "🔥 **Perfume Árabe Lattafa Asad EDP 100ml**  Procurando uma fragrância marcante, sofisticada e com aquela fixação absurda que só os perfumes árabes entregam? O famoso **Lattafa Asad...",
-    "originalPrice": 289.0,
-    "currentPrice": 155.0,
-    "discountPercentage": 46,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/perfume-arabe-asad-elixir-masculino-edp-100ml-com-nf/p/MLB80583488?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-7d363b8b.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T12:23:51.838930+00:00",
     "likesCount": 1
   }
 ]
