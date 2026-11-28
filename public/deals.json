@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1e3c9b52",
+    "title": "Árvore Natal Nevada Pinheiro 120cm Enfeitada Decorada",
+    "description": "🎄 **Árvore Natal Nevada Pinheiro 120cm Enfeitada Decorada**  Deixe sua casa pronta para as festas com muita elegância e praticidade! Esse lindo pinheiro nevado já vem decorado e co...",
+    "originalPrice": 179.99,
+    "currentPrice": 96.99,
+    "discountPercentage": 46,
+    "couponCode": "MERCADOLIVRE",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3489849781-arvore-natal-nevada-pinheiro-120cm-enfeitada-decorada-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1e3c9b52.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T18:27:50.448843+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-801dc79d",
     "title": "Patinete Infantil Dobrável 3 Rodas Luz Led Trixy Maxi Toys",
     "description": "🛴 **Patinete Infantil Dobrável 3 Rodas Luz Led Trixy Maxi Toys**  Procurando o presente perfeito para garantir a diversão da criançada? Esse patinete é super seguro, tem 3 rodas pa...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T15:15:52.477143+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-2c806537",
-    "title": "Smart TV LG UHD AI UA75 50 Polegadas HDR10 Pro Processador α7 AI Ger8 webOS 25",
-    "description": "🔥 **Smart TV LG UHD AI UA75 50 Polegadas HDR10 Pro Processador α7 AI Ger8 webOS 25**  Procurando a qualidade de cinema perfeita para a sua sala? A incrível Smart TV LG de 50 polega...",
-    "originalPrice": null,
-    "currentPrice": 1769.0,
-    "discountPercentage": null,
-    "couponCode": "MELIT94",
-    "affiliateUrl": "https://www.mercadolivre.com.br/smart-tv-lg-uhd-ai-ua75-50-polegadas-hdr10-pro-processador-7-ai-ger8-webos-25/p/MLB53201474?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2c806537.jpg",
-    "store": "mercadolivre",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T15:14:49.092786+00:00",
     "likesCount": 1
   }
 ]
