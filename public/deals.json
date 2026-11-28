@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-85c2b6fb",
+    "title": "Teclado sem fio Logitech Signature Slim K950 Branco",
+    "description": "⌨️ **Teclado sem fio Logitech Signature Slim K950 Branco**  Procurando mais produtividade e elegância para o seusetup? O **Logitech Signature Slim K950** oferece digitação ultra si...",
+    "originalPrice": null,
+    "currentPrice": 329.9,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0D27GXK4F?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-85c2b6fb.jpg",
+    "store": "amazon",
+    "category": "informatica",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T19:43:44.850966+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-6addd5d4",
     "title": "Caixa de Som Sem Fio Basike 160W Bluetooth 5.4 RGB Bateria 10000mAh TWS IPX6",
     "description": "🔥 **Caixa de Som Sem Fio Basike 160W Bluetooth 5.4 RGB Bateria 10000mAh TWS IPX6**  Procurando potência máxima e som de alta qualidade para suas festas? Essa caixa da Basike entreg...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T17:16:53.588500+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-117f5be7",
-    "title": "Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F",
-    "description": "🔥 **Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F**  Upgrade épico para o seu setup! Garanta imagens ultra fluídas, tempo de resposta relâmpago de 0,5ms e core...",
-    "originalPrice": null,
-    "currentPrice": 493.05,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FLKGNYJ8?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-117f5be7.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T17:15:48.479690+00:00",
     "likesCount": 1
   }
 ]
