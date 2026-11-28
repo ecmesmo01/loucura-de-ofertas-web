@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-61d4b1ad",
+    "title": "Caixa de Som Soundbar 2.0 AOC ACS2410 Subwoofer Integrado BT/USB/AUX/FM",
+    "description": "🔊 **Caixa de Som Soundbar 2.0 AOC ACS2410 Subwoofer Integrado BT/USB/AUX/FM**  Quer transformar a sua sala em um verdadeiro cinema ou curtir suas músicas com muito mais potência e...",
+    "originalPrice": null,
+    "currentPrice": 301.76,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0G4MKWQ37?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-61d4b1ad.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T17:23:48.437834+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-aeb8ee57",
     "title": "Aparador de Pelos Íntimos Philips OneBlade Intimate QP1924/10",
     "description": "🔥 **Aparador de Pelos Íntimos Philips OneBlade Intimate QP1924/10**  Cuidado e suavidade para o que mais importa! O OneBlade Intimate foi desenvolvido especialmente para a depilaçã...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T13:52:49.068019+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-4c900474",
-    "title": "Tigela Dupla Inox Ajustável Em Altura E Inclinação Para Pets",
-    "description": "🐾 **Tigela Dupla Inox Ajustável Em Altura E Inclinação Para Pets**  Proporcione mais conforto, saúde e ergonomia na hora da alimentação do seu pet! Com design ajustável e pratos em...",
-    "originalPrice": null,
-    "currentPrice": 48.0,
-    "discountPercentage": null,
-    "couponCode": "BOMDEMAIS25",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4985140985-tigela-dupla-inox-ajustavel-em-altura-e-inclinaco-para-pets-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-4c900474.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-28T13:40:48.441008+00:00",
     "likesCount": 1
   }
 ]
