@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-f8c7aa8c",
+    "title": "Camiseta Ralph Lauren Masculina Slim Algodão Manga Curta",
+    "description": "🔥 **Camiseta Ralph Lauren Masculina Slim Algodão Manga Curta**  Eleve o seu estilo com aquela peça clássica que nunca sai de moda. Confeccionada em algodão de alta qualidade com mo...",
+    "originalPrice": 250.0,
+    "currentPrice": 99.0,
+    "discountPercentage": 60,
+    "couponCode": "MODAPROMO",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3926732285-camiseta-ralph-lauren-masculina-slim-algodo-manga-curta-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f8c7aa8c.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T20:08:45.705093+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-6c33e0ee",
     "title": "Kit 3 Camisetas Masculinas Algodão Polo Wear",
     "description": "🔥 **Kit 3 Camisetas Masculinas Algodão Polo Wear**  Renove seu guarda-roupa com estilo e conforto garantidos! Aproveite essa super oportunidade para garantir um kit completo com tr...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T17:42:47.548469+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b86c29ca",
-    "title": "Extratora Portátil para Estofados WAP W4, 3 em 1, 1650W, 220V",
-    "description": "🧹 **Extratora Portátil para Estofados WAP W4, 3 em 1, 1650W, 220V**  Deixe seus sofás, tapetes e estofados com cara de novos! Com a potência de 1650W, essa extratora remove a sujei...",
-    "originalPrice": null,
-    "currentPrice": 414.9,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GSRT6RKT?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b86c29ca.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T17:40:47.746608+00:00",
     "likesCount": 1
   }
 ]
