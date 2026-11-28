@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-f20c20aa",
+    "title": "Lavadora de Alta Pressão WAP Ousada Plus 2200 1500W 127V",
+    "description": "🔥 **Lavadora de Alta Pressão WAP Ousada Plus 2200 1500W 127V**  Procurando potência e economia de água para aquela limpeza pesada? Essa é a oportunidade perfeita para garantir a su...",
+    "originalPrice": null,
+    "currentPrice": 367.42,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B077PT41YL?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f20c20aa.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T21:00:50.536035+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-a69dc1b5",
     "title": "Mercusys MC210 Câmera Segurança Wifi 2K 3MP 360° por TP-Link",
     "description": "🔥 **Mercusys MC210 Câmera Segurança Wifi 2K 3MP 360° por TP-Link**  Sua casa mais segura e monitorada na palma da mão! Imagens em alta definição 2K, visão 360° para não perder nenh...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T18:25:52.657620+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f7e7f397",
-    "title": "Amazon Echo Dot Max (Geração mais recente) Smart Speaker com Alexa Cor Grafite",
-    "description": "🔥 **Amazon Echo Dot Max (Geração mais recente) Smart Speaker com Alexa Cor Grafite**  Transforme sua casa em um ambiente inteligente com a nova Echo Dot Max! Desfrute de um som pot...",
-    "originalPrice": null,
-    "currentPrice": 599.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DKLQT9XR?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f7e7f397.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-28T18:25:49.680177+00:00",
     "likesCount": 1
   }
 ]
