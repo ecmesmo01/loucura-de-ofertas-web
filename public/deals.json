@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-c1af9706",
+    "title": "Deo Colônia Masculino Natura Homem Coragio 100 ml",
+    "description": "🔥 **Deo Colônia Masculino Natura Homem Coragio 100 ml**  Uma fragrância marcante e intensa, feita para homens que vivem com coragem e autenticidade. Perfeita para presentear ou gar...",
+    "originalPrice": 199.0,
+    "currentPrice": 162.0,
+    "discountPercentage": 19,
+    "couponCode": "MELINAFINAL",
+    "affiliateUrl": "https://www.mercadolivre.com.br/deo-colonia-masculino-natura-homem-coragio-100-ml/p/MLB16142740?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c1af9706.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T22:16:30.354964+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-4dd687f9",
     "title": "Soundbar Amvox Asb 0201 Wireless Bluetooth 200W Bivolt Preto",
     "description": "🎶 **Soundbar Amvox Asb 0201 Wireless Bluetooth 200W Bivolt Preto**  Quer transformar a sua sala em um verdadeiro cinema e curtir suas músicas com a máxima potência? Esse soundbar d...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T19:01:26.512958+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-9f6459a3",
-    "title": "Console Nintendo Switch Lite Turquesa",
-    "description": "🎮 **Console Nintendo Switch Lite Turquesa**  O queridinho dos gamers está com um preço excelente para você garantir sua diversão em qualquer lugar! Leve, portátil e com a bibliotec...",
-    "originalPrice": null,
-    "currentPrice": 1353.83,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://shopee.com.br/Console-Nintendo-Switch-Lite-Turquesa-i.829012010.58265581125?extraParams=%7B%22display_model_id%22%3A159556093182%2C%22model_selection_logic%22%3A3%7D&image_ids=br-11134207-820m8-mrhncjetkikm88&incoming_source=dd&utm_source=an_18386310690&mmp_pid=an_18386310690&utm_medium=affiliates&utm_campaign=id_1I6ZbEiqygj",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9f6459a3.jpg",
-    "store": "shopee",
-    "category": "games",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T19:00:50.289713+00:00",
     "likesCount": 1
   }
 ]
