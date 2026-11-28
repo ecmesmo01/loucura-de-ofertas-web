@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b17ebeca",
+    "title": "Samsung Galaxy Buds4 Pro, Fone de Ouvido sem Fio, Áudio Hi-Fi, Auto-falante Aprimorado (Preto)",
+    "description": "🎧 **Samsung Galaxy Buds4 Pro, Fone de Ouvido sem Fio, Áudio Hi-Fi, Auto-falante Aprimorado (Preto)**  Procurando a melhor experiência sonora para o seu dia a dia? Com o Galaxy Buds...",
+    "originalPrice": null,
+    "currentPrice": 1079.1,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GQDGVP68?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b17ebeca.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T19:12:30.275423+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-f5fbe9e5",
     "title": "Blusa de Frio Masculina Tricô Suéter Lã Gola Careca Xadrez",
     "description": "🔥 **Blusa de Frio Masculina Tricô Suéter Lã Gola Careca Xadrez**  Atualize o visual para os dias mais frios com muita elegância e conforto! Esse suéter xadrez é a pedida certa para...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T16:42:58.078656+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-57465bfb",
-    "title": "Jogo De Panelas Teflon Antiaderente 8 Peças Tampa De Vidro",
-    "description": "🍳 **Jogo De Panelas Teflon Antiaderente 8 Peças Tampa De Vidro**  Renove sua cozinha com economia! Esse conjunto completo garante mais praticidade no seu dia a dia, com revestiment...",
-    "originalPrice": 198.0,
-    "currentPrice": 119.42,
-    "discountPercentage": 40,
-    "couponCode": "MERCADOLIVRE",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-1376105143-jogo-de-panelas-teflon-antiaderente-8-pecas-tampa-de-vidro-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-57465bfb.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T16:42:51.906937+00:00",
     "likesCount": 1
   }
 ]
