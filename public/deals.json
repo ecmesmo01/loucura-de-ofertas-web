@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b379c0a6",
+    "title": "Caixa de Som Portátil Bluetooth MIFA A90 60W",
+    "description": "🔊 **Caixa de Som Portátil Bluetooth MIFA A90 60W**  Procurando uma potência de verdade para suas músicas? A MIFA A90 entrega graves potentes de 60W, som estéreo sem fio de alta qua...",
+    "originalPrice": null,
+    "currentPrice": 266.44,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B09FKWS793?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b379c0a6.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T20:44:50.512469+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-431f674a",
     "title": "Kit Camisetas Masculinas Oversized Básica 100% Algodão",
     "description": "🔥 **Kit Camisetas Masculinas Oversized Básica 100% Algodão**  Atualize o seu estilo com o máximo de conforto e aquela modelagem oversized que garante presença e atitude em qualquer...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T18:21:21.257459+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-fdf44ca0",
-    "title": "Câmera de Segurança Interna Wi-FI FULL HD IMX C - Intelbras",
-    "description": "📷 **Câmera de Segurança Interna Wi-FI FULL HD IMX C - Intelbras**  Mantenha sua casa ou escritório sempre protegidos com imagens nítidas em Full HD e monitoramento direto pelo celu...",
-    "originalPrice": null,
-    "currentPrice": 129.9,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0BCJ6RV9G?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-fdf44ca0.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T18:19:47.136731+00:00",
     "likesCount": 1
   }
 ]
