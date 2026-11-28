@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-331d517e",
+    "title": "Echo Dot Smart Speaker com Alexa Cor Preta",
+    "description": "🔥 **Echo Dot Smart Speaker com Alexa Cor Preta**  Leve mais inteligência e praticidade para a sua casa com a assistente virtual mais famosa do mundo! Desfrute de um som vibrante e...",
+    "originalPrice": null,
+    "currentPrice": 289.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-331d517e.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T23:43:51.562844+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-8a89a6d8",
     "title": "Mochila Tática Grande Masculina Resistente Viagem Reforçada",
     "description": "🔥 **Mochila Tática Grande Masculina Resistente Viagem Reforçada**  Procurando espaço, durabilidade e proteção para os seus pertences? Esta mochila tática é ideal para viagens, tril...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T19:57:47.074275+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-45467003",
-    "title": "Camiseta Tommy Hilfiger 1985 Masculina Algodão Manga Curta",
-    "description": "🔥 **Camiseta Tommy Hilfiger 1985 Masculina Algodão Manga Curta**  Atualize o seu estilo com aquela peça clássica que nunca sai de moda! Confeccionada em algodão de alta qualidade,...",
-    "originalPrice": 220.0,
-    "currentPrice": 105.0,
-    "discountPercentage": 52,
-    "couponCode": "MODAPROMO",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5149548220-camiseta-tommy-hilfiger-1985-masculina-algodo-manga-curta-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-45467003.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T19:55:52.843230+00:00",
     "likesCount": 1
   }
 ]
