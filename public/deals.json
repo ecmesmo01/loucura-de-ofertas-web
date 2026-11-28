@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-a11ecf96",
+    "title": "Samsung Smart TV 50\" Mini LED 4K M75H",
+    "description": "📺 **Samsung Smart TV 50\" Mini LED 4K M75H**  🔥 Uma oportunidade imperdível para transformar sua sala em um verdadeiro cinema! Qualidade de imagem impressionante com a tecnologia Mi...",
+    "originalPrice": 3627.0,
+    "currentPrice": 2158.0,
+    "discountPercentage": 41,
+    "couponCode": "MELIT94",
+    "affiliateUrl": "https://www.mercadolivre.com.br/samsung-smart-tv-50-mini-led-4k-m75h-262027/p/MLB75994421?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a11ecf96.jpg",
+    "store": "mercadolivre",
+    "category": "eletronicos",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T15:18:50.333280+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-7ddad32d",
     "title": "Perfume Masculino Natura Essencial Sentir 100ml",
     "description": "🔥 **Perfume Masculino Natura Essencial Sentir 100ml**  Procurando uma fragrância marcante e sofisticada para o dia a dia ou ocasiões especiais? O Natura Essencial Sentir está com u...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T11:42:01.884623+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f4e47e3c",
-    "title": "Relogio Feminino Champion Digital 42 Milimetros Display Espelhado Led Branco Prova Dagua 50m com Cal",
-    "description": "🔥 **Relógio Feminino Champion Digital 42 Milímetros Display Espelhado LED Branco Prova D´Agua 50m com Calendário Pulseira Aço Inoxidável**  Eles voltou com tudo! Aquele queridinho...",
-    "originalPrice": 499.0,
-    "currentPrice": 208.0,
-    "discountPercentage": 58,
-    "couponCode": "MERCADOLIVRE",
-    "affiliateUrl": "https://www.mercadolivre.com.br/relogio-feminino-champion-digital-42-milimetros-display-espelhado-led-branco-prova-dagua-50m-com-calendario-pulseira-aco-inoxidavel/p/MLB25470981?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f4e47e3c.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-28T11:41:56.144822+00:00",
     "likesCount": 1
   }
 ]
