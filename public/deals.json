@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b6cb9535",
+    "title": "Tênis Masculino Charged Skyline Under Armour",
+    "description": "👟 **Tênis Masculino Charged Skyline Under Armour**  Procurando o melhor custo-benefício para seus treinos ou para o dia a dia? Garanta estilo, amortecimento e conforto incomparávei...",
+    "originalPrice": 499.0,
+    "currentPrice": 238.0,
+    "discountPercentage": 52,
+    "couponCode": "MELINAFINAL",
+    "affiliateUrl": "https://www.mercadolivre.com.br/tenis-esportivo-masculino-charged-skyline-4-under-armour/p/MLB37681545?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b6cb9535.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T23:46:29.831103+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-bbd799de",
     "title": "Perfume Boticollection Connexion Desodorante Colônia Masculino 100ml",
     "description": "🔥 **Perfume Boticollection Connexion Desodorante Colônia Masculino 100ml** (Loja Oficial O Boticário)  Quer garantir aquele cheiro marcante sem gastar uma fortuna? A fragrância clá...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T20:02:56.943660+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-ba66a58b",
-    "title": "Smart TV 40\" AOC Full HD DLED Série 5045 40S5045/78G Roku TV 2024",
-    "description": "📺 **Smart TV 40\" AOC Full HD DLED Série 5045 40S5045/78G Roku TV 2024**  Procurando uma TV nova para a sua sala ou quarto com excelente custo-benefício? Esse modelo da AOC entrega...",
-    "originalPrice": null,
-    "currentPrice": 1132.4,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DKG7FQGL?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ba66a58b.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T20:02:49.669872+00:00",
     "likesCount": 1
   }
 ]
