@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-127f870a",
+    "title": "Frigobar Philco 47 Litros Compacto Porta Reversível PH50N (220v)",
+    "description": "🔥 **Frigobar Philco 47 Litros Compacto Porta Reversível PH50N (220v)**  Praticidade e economia de espaço para o seu quarto, escritório ou área de lazer! Comporta tudo o que você pr...",
+    "originalPrice": 999.0,
+    "currentPrice": 539.0,
+    "discountPercentage": 46,
+    "couponCode": "ZOQMELI",
+    "affiliateUrl": "https://www.mercadolivre.com.br/frigobar-philco-47-litros-compacto-porta-reversivel-ph50n/p/MLB14660269?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-127f870a.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T16:20:51.843794+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-fec76caa",
     "title": "Eucerin Dual Sérum Facial Antimanchas e Anti-idade 30ml",
     "description": "✨ **Eucerin Dual Sérum Facial Antimanchas e Anti-idade 30ml**  O queridinho para dar fim nas manchinhas e renovar a pele com eficácia comprovada! Produto original da Loja Oficial E...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T12:34:48.682908+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-5cf92d42",
-    "title": "Perfume Árabe Lattafa Yara Elixir EDP 100ml Feminino",
-    "description": "🔥 **Perfume Árabe Lattafa Yara Elixir EDP 100ml Feminino**  Procurando aquela fragrância marcante, sofisticada e que gruda na pele? O queridinho do momento vale cada centavo e está...",
-    "originalPrice": 288.0,
-    "currentPrice": 179.0,
-    "discountPercentage": 38,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/perfume-arabe-yara-elixir-feminino-eau-de-parfum-100ml/p/MLB73150122?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5cf92d42.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T12:30:50.963412+00:00",
     "likesCount": 1
   }
 ]
