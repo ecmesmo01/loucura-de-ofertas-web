@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1536ec24",
+    "title": "Máquina de Lavar Electrolux 11kg Branca Essential Care com Easy Clean e Filtro Fiapos (LES11)",
+    "description": "🧺 **Máquina de Lavar Electrolux 11kg Branca Essential Care com Easy Clean e Filtro Fiapos (LES11) - 127V**  Procurando praticidade e economia de tempo na hora de cuidar das suas ro...",
+    "originalPrice": null,
+    "currentPrice": 1399.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B084R94R4S?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1536ec24.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T17:05:48.856177+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-74f8ba26",
     "title": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
     "description": "🔥 **Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite**  O parceiro ideal para o seu dia a dia e treinos agora com um preço espetacular! Monitore sua saúde, sono e notificações d...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T13:16:23.762246+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-5bf2c9ea",
-    "title": "Panificadora Britânia Digital 12 Programas 3L BPNE01 127V",
-    "description": "🔥 **Panificadora Britânia Digital 12 Programas 3L BPNE01 127V**  Já imaginou acordar com aquele cheirinho de pão fresco e quentinho todos os dias, sem esforço? Com essa incrível pa...",
-    "originalPrice": null,
-    "currentPrice": 427.0,
-    "discountPercentage": null,
-    "couponCode": "DISPON",
-    "affiliateUrl": "https://www.mercadolivre.com.br/panificadora-britania-digital-12-programas-3l-bpne01/p/MLB52947081?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5bf2c9ea.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T13:15:52.223825+00:00",
     "likesCount": 1
   }
 ]
