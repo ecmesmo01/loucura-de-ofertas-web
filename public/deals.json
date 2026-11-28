@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-45467003",
+    "title": "Camiseta Tommy Hilfiger 1985 Masculina Algodão Manga Curta",
+    "description": "🔥 **Camiseta Tommy Hilfiger 1985 Masculina Algodão Manga Curta**  Atualize o seu estilo com aquela peça clássica que nunca sai de moda! Confeccionada em algodão de alta qualidade,...",
+    "originalPrice": 220.0,
+    "currentPrice": 105.0,
+    "discountPercentage": 52,
+    "couponCode": "MODAPROMO",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5149548220-camiseta-tommy-hilfiger-1985-masculina-algodo-manga-curta-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-45467003.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T19:55:52.843230+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-977814c4",
     "title": "Caixa de Som Acústica LG Xboom RNC7.ABRALLK",
     "description": "🎵 **Caixa de Som Acústica LG Xboom RNC7.ABRALLK**  Procurando potência de verdade para agitar qualquer ambiente? Essa é a oportunidade perfeita para garantir um som de alta qualida...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-28T17:26:51.389426+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-9697c05c",
-    "title": "Caixa de Som Bluetooth WAAW by Alok Boom 110 IPX6 40W RMS",
-    "description": "🎵 **Caixa de Som Bluetooth WAAW by Alok Boom 110 IPX6 40W RMS**  Quer som de festival em qualquer lugar? Esse é o modelo assinado pelo Alok que entrega graves potentes, resistência...",
-    "originalPrice": null,
-    "currentPrice": 449.1,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FLKDHB6V?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9697c05c.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T17:26:48.229245+00:00",
     "likesCount": 1
   }
 ]
