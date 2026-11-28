@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-551bfd9e",
+    "title": "LEGO Technic Carro Ferrari SF",
+    "description": "🔥 **LEGO Technic Carro Ferrari SF-24 F1 42207 (1.361 Peças)**  Para os fãs de automobilismo e construção, este é o item definitivo para a sua coleção! Monte cada detalhe da lendári...",
+    "originalPrice": null,
+    "currentPrice": 1059.0,
+    "discountPercentage": null,
+    "couponCode": "SONHOSABADO",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DHLG5BTD?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-551bfd9e.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T22:48:51.308790+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-3192a4df",
     "title": "Regata Nike Dri-Fit Feminina",
     "description": "🔥 **Regata Nike Dri-Fit Feminina**  Conforto absoluto e tecnologia de ponta para os seus treinos! A regata ideal para manter você seca e focada na performance, unindo a qualidade q...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T19:18:51.462717+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-a4dcda9d",
-    "title": "Smart TV 85\" TCL 4K UHD QLED 85P8L Google TV 2025",
-    "description": "🔥 **Smart TV 85\" TCL 4K UHD QLED 85P8L Google TV 2025**  Já imaginou transformar sua sala em um verdadeiro cinema particular? 🎬 Com tela gigante de 85 polegadas, tecnologia QLED pa...",
-    "originalPrice": null,
-    "currentPrice": 6255.08,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://shopee.com.br/Smart-TV-85-TCL-4K-UHD-QLED-85P8L-Google-TV-2025-i.1929663743.58220503785?extraParams=%7B%22display_model_id%22%3A169732349340%2C%22model_selection_logic%22%3A3%7D&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEuwAAAAw6X6VACb7sl6t8QTWvQovDuhyv5QGQlgoIBus79SeJLuHO9mKNfxcWtSil6WHFhui_1an5WNxrkbp8AkogUlMjKuaCX4YhE0vdVNHu4D0SmkWAAu1NZz_FMB3KLJJbZApLT7C8mvV4E76nNr-mu6doxRwuiBj9qamuvhhzwT_ymRwHEAZMDvzXoko--f4tP4QPKPmnc8tdZmOrq-Qt7FpfDFEg_ZHz9HQw9432Y3wcLgVLDML6DYY&image_ids=sg-11134201-825a7-muc1fnohdouf74&incoming_source=dd&mmp_pid=an_18386310690&uls_trackid=5785nkv802bs&utm_source=an_18386310690&utm_medium=affiliates&utm_campaign=id_1I6ZbEiqygj",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a4dcda9d.jpg",
-    "store": "shopee",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T19:16:27.669701+00:00",
     "likesCount": 1
   }
 ]
