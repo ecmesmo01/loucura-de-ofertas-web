@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-10f14bb7",
+    "title": "Perfume Árabe Maison Alhambra Jean Lowe Summer Vibes 100ml",
+    "description": "🔥 **Perfume Árabe Maison Alhambra Jean Lowe Summer Vibes 100ml**  Procurando a fragrância perfeita para os dias mais quentes? Esse queridinho da perfumaria árabe chegou com um supe...",
+    "originalPrice": 381.0,
+    "currentPrice": 149.0,
+    "discountPercentage": 61,
+    "couponCode": "ZOQMELI",
+    "affiliateUrl": "https://www.mercadolivre.com.br/perfume-arabe-maison-alhambra-jean-lowe-summer-vibes-100ml/p/MLB69399299?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-10f14bb7.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T16:38:53.550636+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-c6fbd6ce",
     "title": "Perfume Natura K Max Deo Parfum 100ml Para Homem",
     "description": "🔥 **Perfume Natura K Max Deo Parfum 100ml Para Homem**  A fragrância ideal para quem busca intensidade, sofisticação e presença marcante. Um amadeirado especiado irresistível que a...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T12:41:53.362824+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-2dfb2390",
-    "title": "GoPro Hero Bundle - Kit Câmera de Ação Compacta 4K com Acessórios, 12MP, Estabilização HyperSmooth,",
-    "description": "🔥 **GoPro Hero Bundle - Kit Câmera de Ação Compacta 4K com Acessórios, 12MP, Estabilização HyperSmooth, À Prova D'Água**  Capture suas melhores aventuras com máxima qualidade e est...",
-    "originalPrice": null,
-    "currentPrice": 936.0,
-    "discountPercentage": null,
-    "couponCode": "25IMPERDIVEL",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DQR35QBH?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2dfb2390.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T12:40:50.492170+00:00",
     "likesCount": 1
   }
 ]
