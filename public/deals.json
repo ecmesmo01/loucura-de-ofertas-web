@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b0dd9952",
+    "title": "Smart TV LG NANO UHD AI 4K 55\" NU850 (2026)",
+    "description": "🔥 **Smart TV LG NANO UHD AI 4K 55\" NU850 (2026)**  Quer transformar sua sala em uma verdadeira sessão de cinema? Essa é a oportunidade perfeita para garantir imagens com cores pura...",
+    "originalPrice": null,
+    "currentPrice": 2317.05,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0H5FY21W9?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b0dd9952.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T17:10:49.059163+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-86d5203b",
     "title": "Kit 4 Tapetes De Banheiro Bolinha 58x38 Antiderrapante Macio",
     "description": "🔥 **Kit 4 Tapetes De Banheiro Bolinha 58x38 Antiderrapante Macio**  Renove o seu banheiro com muito mais conforto, segurança e elegância! Esse kit traz peças super macias, com toqu...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T13:36:17.439610+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b8a151c9",
-    "title": "Notebook Lenovo IdeaPad Slim 3 Ryzen 7 8840HS 8GB 256GB SSD 15,3\" Linux 83TYS01300",
-    "description": "💻 **Notebook Lenovo IdeaPad Slim 3 Ryzen 7 8840HS 8GB 256GB SSD 15,3\" Linux 83TYS01300**  Procurando potência e velocidade para o seu dia a dia, estudos ou trabalho? Esse Lenovo Id...",
-    "originalPrice": null,
-    "currentPrice": 3055.0,
-    "discountPercentage": null,
-    "couponCode": "25IMPERDIVEL",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0HJ477D13?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b8a151c9.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T13:33:47.557043+00:00",
     "likesCount": 1
   }
 ]
