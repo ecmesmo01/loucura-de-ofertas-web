@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-dc19f631",
+    "title": "Tramontina Jogo de Panelas de Aço Inox com Fundo Triplo 5 Peças Allegra",
+    "description": "🔥 **Tramontina Jogo de Panelas de Aço Inox com Fundo Triplo 5 Peças Allegra**  Quer transformar sua experiência na cozinha com muito mais durabilidade e sofisticação? O famoso jogo...",
+    "originalPrice": null,
+    "currentPrice": 344.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B076JKZ2CT?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-dc19f631.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T12:20:47.369561+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-1f35d850",
     "title": "Perfume French Avenue Vulcan Feu Extrait EDP 100ml",
     "description": "🔥 **Perfume French Avenue Vulcan Feu Extrait EDP 100ml**  Procurando aquela fragrância marcante e elogiada? Conhecido por ser inspirado no famoso *God of Fire*, este perfume árabe...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T02:17:06.566631+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-a2782423",
-    "title": "Monitor Pc Gamer Lg 24 Ips Full Hd 100hz Hdmi Preto 24ms500 B",
-    "description": "🔥 Monitor Pc Gamer Lg 24”- Ips, Full Hd, 100Hz, Hdmi, Preto 24Ms500-B  🚨 R$ 288 🎟️ Cupom: BFMP100  🛒 Compre com desconto aqui: https://www.mercadolivre.com.br/monitor-pc-gamer-lg-2...",
-    "originalPrice": null,
-    "currentPrice": 288.0,
-    "discountPercentage": null,
-    "couponCode": "BFMP100",
-    "affiliateUrl": "https://www.mercadolivre.com.br/monitor-pc-gamer-lg-24-ips-full-hd-100hz-hdmi-preto-24ms500-b/p/MLB38017111?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a2782423.jpg",
-    "store": "mercadolivre",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T02:16:44.461026+00:00",
     "likesCount": 1
   }
 ]
