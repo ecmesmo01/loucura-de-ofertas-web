@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-2dfb2390",
+    "title": "GoPro Hero Bundle - Kit Câmera de Ação Compacta 4K com Acessórios, 12MP, Estabilização HyperSmooth,",
+    "description": "🔥 **GoPro Hero Bundle - Kit Câmera de Ação Compacta 4K com Acessórios, 12MP, Estabilização HyperSmooth, À Prova D'Água**  Capture suas melhores aventuras com máxima qualidade e est...",
+    "originalPrice": null,
+    "currentPrice": 936.0,
+    "discountPercentage": null,
+    "couponCode": "25IMPERDIVEL",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DQR35QBH?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2dfb2390.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T12:40:50.492170+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-8cb0348a",
     "title": "Notebook Lenovo IdeaPad Slim 3i i5",
     "description": "🔥 **Notebook Lenovo IdeaPad Slim 3i i5-13420H 8GB 256GB SSD Linux 15.6\"**  Procurando potência, velocidade e modernidade para o seu dia a dia ou estudos? O **IdeaPad Slim 3i** da L...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-28T02:22:51.182290+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-c84084a6",
-    "title": "Pneu Goodyear Direction Touring 2 18560r14 82 H",
-    "description": "➡️ Kit De 2 Pneus West Lake Aro 14 Zupereco Z108 185/60r14 82 H  ✅ De R$ 791,98 por R$ 436 😱😱 🏷 Cupom: BFMP100  🛒 Compre com desconto aqui: https://www.mercadolivre.com.br/pneu-goo...",
-    "originalPrice": 791.98,
-    "currentPrice": 436.0,
-    "discountPercentage": 45,
-    "couponCode": "BFMP100",
-    "affiliateUrl": "https://www.mercadolivre.com.br/pneu-goodyear-direction-touring-2-18560r14-82-h/p/MLB61839489?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c84084a6.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T02:22:48.642945+00:00",
     "likesCount": 1
   }
 ]
