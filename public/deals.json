@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-a045da54",
+    "title": "Batedeira Planetária Philco 900W 5L Preta 12 Velocidades Turbo PBP90A",
+    "description": "🍰 **Batedeira Planetária Philco 900W 5L Preta 12 Velocidades Turbo PBP90A**  Quer elevar o nível das suas receitas com muito mais praticidade e potência? Chegou a oportunidade que...",
+    "originalPrice": 470.0,
+    "currentPrice": 251.9,
+    "discountPercentage": 46,
+    "couponCode": "ZOQMELI",
+    "affiliateUrl": "https://www.mercadolivre.com.br/batedeira-planetaria-philco-900w-5l-preta-12-velocidades-turbo-pbp90a/p/MLB49822923?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a045da54.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T16:08:49.880220+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-3fdfb2b3",
     "title": "Deo Parfum Natura Una Blush Feminino 75ml",
     "description": "✨ **Deo Parfum Natura Una Blush Feminino 75ml**  Procurando aquela fragrância marcante e sofisticada para elevar a sua presença? O Deo Parfum Natura Una Blush traz uma combinação f...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T12:26:49.285802+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-ce059917",
-    "title": "Perfume Árabe Liquid Brun French Avenue EDP 100ml",
-    "description": "🔥 **Perfume Árabe Liquid Brun French Avenue EDP 100ml**  Procurando aquela fragrância marcante, de alta fixação e que entrega uma sofisticação incomparável? O aclamado **Liquid Bru...",
-    "originalPrice": 419.0,
-    "currentPrice": 243.0,
-    "discountPercentage": 42,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/perfume-arabe-liquid-brun-masculino-eau-de-parfum-100ml/p/MLB81014460?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ce059917.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T12:24:54.371540+00:00",
     "likesCount": 1
   }
 ]
