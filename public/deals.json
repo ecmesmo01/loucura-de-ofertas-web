@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-8cb0348a",
+    "title": "Notebook Lenovo IdeaPad Slim 3i i5",
+    "description": "🔥 **Notebook Lenovo IdeaPad Slim 3i i5-13420H 8GB 256GB SSD Linux 15.6\"**  Procurando potência, velocidade e modernidade para o seu dia a dia ou estudos? O **IdeaPad Slim 3i** da L...",
+    "originalPrice": null,
+    "currentPrice": 2897.0,
+    "discountPercentage": null,
+    "couponCode": "25IMPERDIVEL",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GL39RFGC?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8cb0348a.jpg",
+    "store": "amazon",
+    "category": "informatica",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T12:38:48.960136+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-12421a6b",
     "title": "Perfume Árabe Lattafa Qaed Al Fursan EDP Masculino 90ml",
     "description": "🔥 **Perfume Árabe Lattafa Qaed Al Fursan EDP Masculino 90ml**  Conhecido como o \"irmão\" do famoso Creed Aventus, esse perfume árabe é sucesso garantido pela fixação impecável e pro...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T02:22:48.642945+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-441518e4",
-    "title": "Kit 2 Pneus 20555r16 Goodyear Eagle Sport 2 91v Aro 16 Indice de Velocidade V",
-    "description": "➡️ Kit 2 Pneus 205/55r16 Goodyear Eagle Sport 2 91v Aro 16 Índice de velocidade V  ✅ De R$ 1.600 por R$ 611 😱😱 🏷 Cupom: BFMP100  🛒 Compre com desconto aqui: https://www.mercadolivr...",
-    "originalPrice": 1600.0,
-    "currentPrice": 611.0,
-    "discountPercentage": 62,
-    "couponCode": "BFMP100",
-    "affiliateUrl": "https://www.mercadolivre.com.br/kit-2-pneus-20555r16-goodyear-eagle-sport-2-91v-aro-16-indice-de-velocidade-v/p/MLB28689951?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-441518e4.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T02:21:45.428278+00:00",
     "likesCount": 1
   }
 ]
