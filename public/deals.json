@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-f7e7f397",
+    "title": "Amazon Echo Dot Max (Geração mais recente) Smart Speaker com Alexa Cor Grafite",
+    "description": "🔥 **Amazon Echo Dot Max (Geração mais recente) Smart Speaker com Alexa Cor Grafite**  Transforme sua casa em um ambiente inteligente com a nova Echo Dot Max! Desfrute de um som pot...",
+    "originalPrice": null,
+    "currentPrice": 599.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DKLQT9XR?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f7e7f397.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-28T18:25:49.680177+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ea113aa7",
     "title": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
     "description": "🔥 **Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra**  Renove suas gavetas com o máximo de conforto! Esse kit da Polo Wear traz cuecas sem costura em microfibra, garantindo toq...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T15:12:48.190821+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-a457bfe3",
-    "title": "Notebook Gamer Acer Nitro V15 ANV15",
-    "description": "🔥 **Notebook Gamer Acer Nitro V15 ANV15-52-56PD i5 13420H**  Procurando a máquina definitiva para rodar seus jogos favoritos e encarar qualquer tarefa pesada sem travamentos? O Ace...",
-    "originalPrice": null,
-    "currentPrice": 4829.0,
-    "discountPercentage": null,
-    "couponCode": "MELIT94",
-    "affiliateUrl": "https://www.mercadolivre.com.br/notebook-gamer-acer-v15-ci5-rtx4050-512gb-8gb-w-11-ubook/p/MLB72193120?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a457bfe3.jpg",
-    "store": "mercadolivre",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-28T15:11:51.373275+00:00",
     "likesCount": 1
   }
 ]
