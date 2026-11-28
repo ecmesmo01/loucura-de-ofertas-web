@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b6abf78e",
+    "title": "Controle Sem Fio PlayStation DualSense® – Edição Limitada Amarelo Marvel's Wolverine",
+    "description": "🎮 **Controle Sem Fio PlayStation DualSense® – Edição Limitada Amarelo Marvel's Wolverine**  Leve sua experiência de jogo para outro nível com esse design exclusivo e toda a tecnolo...",
+    "originalPrice": null,
+    "currentPrice": 464.07,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0HF1FBXSL?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b6abf78e.jpg",
+    "store": "amazon",
+    "category": "games",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T17:59:47.267473+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-e15bd0c8",
     "title": "Capa Protetor De Colchão Elástico Queen Impermeável Matelado",
     "description": "🛏️ **Capa Protetor De Colchão Elástico Queen Impermeável Matelado**  Proteja seu colchão contra líquidos, sujeira e ácaros com total conforto e praticidade! Modelo com elástico par...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T14:24:47.786501+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-ccb595e2",
-    "title": "Smartphone Samsung Galaxy S25 Ultra 5G 256GB 12GB RAM",
-    "description": "🔥 **Smartphone Samsung Galaxy S25 Ultra 5G 256GB 12GB RAM**  O topo de linha mais desejado do momento está com um valor incrível! Desfrute de câmeras profissionais, tela imersiva d...",
-    "originalPrice": null,
-    "currentPrice": 4363.0,
-    "discountPercentage": null,
-    "couponCode": "SAMSUNG300",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DSYJCY45?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ccb595e2.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T14:22:47.828889+00:00",
     "likesCount": 1
   }
 ]
