@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-2cab4359",
+    "title": "Smartphone Samsung Galaxy S25 FE 5G 128GB 8GB RAM Azul Marinho",
+    "description": "🔥 **Smartphone Samsung Galaxy S25 FE 5G 128GB 8GB RAM Azul Marinho**  Garanta o seu lançamento com super descontos usando os cupons promocionais do Mercado Livre! Escolha a melhor...",
+    "originalPrice": 249.0,
+    "currentPrice": 159.0,
+    "discountPercentage": 36,
+    "couponCode": "MELIGVN",
+    "affiliateUrl": "https://www.mercadolivre.com.br/celular-samsung-galaxy-s25-fe-5g-128gb-8gb-ram-camera-tripla-de-50128-tela-grande-de-67-azul-marinho/p/MLB61655019?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600&auto=format&fit=crop&q=80",
+    "store": "mercadolivre",
+    "category": "eletronicos",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T12:04:49.180646+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-693ae28d",
     "title": "Tênis Olympikus Voa 3",
     "description": "👟 **Tênis Olympikus Voa 3**  Garanta o seu novo tênis com desconto exclusivo no Mercado Livre utilizando os cupons oficiais da plataforma! Escolha a categoria ideal para a sua econ...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T02:13:47.312489+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b43f56d5",
-    "title": "Perfume Nautica Voyage Eau de Toilette Masculino 100ml",
-    "description": "CORRE, PREÇÃO NO NAUTICA VOYAGE  Perfume Nautica Voyage EDT 100ml  De R$ 287 por R$ 88 no Pix  Vendido por Loja Oficial no ML  🛒 Compre com desconto aqui: https://www.mercadolivre....",
-    "originalPrice": 287.0,
-    "currentPrice": 88.0,
-    "discountPercentage": 69,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/perfume-nautica-voyage-eau-de-toilette-masculino-100ml/p/MLB81746603?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b43f56d5.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T02:12:46.936113+00:00",
     "likesCount": 1
   }
 ]
