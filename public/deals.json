@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-d099ec46",
+    "title": "Sabonete Francis Brasilidades Manga Rosa 80g com 6 Unidades",
+    "description": "🌸 **Sabonete Francis Brasilidades Manga Rosa 80g com 6 Unidades**  Deixe seu banho ainda mais perfumado e relaxante com a fragrância marcante da manga rosa! Leve o kit com 6 unidad...",
+    "originalPrice": 23.9,
+    "currentPrice": 16.69,
+    "discountPercentage": 30,
+    "couponCode": "MERCADOLIVRE",
+    "affiliateUrl": "https://www.mercadolivre.com.br/sabonete-francis-brasilidades-manga-rosa-80g-com-6-unidades/p/MLB31048426?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d099ec46.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T21:03:51.260690+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-f20c20aa",
     "title": "Lavadora de Alta Pressão WAP Ousada Plus 2200 1500W 127V",
     "description": "🔥 **Lavadora de Alta Pressão WAP Ousada Plus 2200 1500W 127V**  Procurando potência e economia de água para aquela limpeza pesada? Essa é a oportunidade perfeita para garantir a su...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T18:25:54.640032+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-5d3cfa68",
-    "title": "Camiseta Oversized Estampada Dmuniz Camisa Premium",
-    "description": "🔥 **Camiseta Oversized Estampada Dmuniz Camisa Premium**  Estilo, conforto e atitude com um super desconto de respeito! Garanta já a sua oversized com gola alta por menos da metade...",
-    "originalPrice": 129.0,
-    "currentPrice": 58.0,
-    "discountPercentage": 55,
-    "couponCode": "MODAPROMO",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4120039822-camiseta-oversized-estampada-dmuniz-camisa-premium-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5d3cfa68.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T18:25:52.657620+00:00",
     "likesCount": 1
   }
 ]
