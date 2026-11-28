@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-2c97dc93",
+    "title": "Gabinete Gamer Redragon Wideload Pro CA",
+    "description": "🖥️ **Gabinete Gamer Redragon Wideload Pro CA-604B-PRO**  Procurando o setup dos sonhos? Esse gabinete combina espaço, visual panorâmico incrível e excelente fluxo de ar para manter...",
+    "originalPrice": null,
+    "currentPrice": 318.97,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CRHN3M8D?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2c97dc93.jpg",
+    "store": "amazon",
+    "category": "informatica",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T20:23:50.572736+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-bc33d386",
     "title": "Tênis Puma RBD Game Low",
     "description": "🔥 **Tênis Puma RBD Game Low**  Estilo esportivo e casual para o seu dia a dia com a qualidade Puma! Garanta o seu com um super desconto direto na Loja Oficial.  💰 De R$ 399,00 por...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T18:12:50.341762+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-62895f7f",
-    "title": "Smartwatch Amazfit Bip Max AMOLED 2.07\" Preto",
-    "description": "🔥 **Smartwatch Amazfit Bip Max AMOLED 2.07\" Preto**  Procurando o companheiro ideal para o seu dia a dia e treinos? O Amazfit Bip Max chegou para revolucionar sua rotina! Com uma t...",
-    "originalPrice": null,
-    "currentPrice": 483.55,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0H98RHRR4?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-62895f7f.jpg",
-    "store": "amazon",
-    "category": "moda",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T18:12:47.392083+00:00",
     "likesCount": 1
   }
 ]
