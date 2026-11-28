@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b7e29089",
+    "title": "Jogo de Panelas Tramontina Allegra em Aço Inox com Fundo Triplo 5 Peças",
+    "description": "🔥 **Jogo de Panelas Tramontina Allegra em Aço Inox com Fundo Triplo 5 Peças**  Prepare suas receitas com muito mais qualidade e sofisticação! Esse conjunto em aço inox conta com fu...",
+    "originalPrice": null,
+    "currentPrice": 375.24,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B09TCD67Q3?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b7e29089.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T17:12:47.214967+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-faaba6e4",
     "title": "Ração Golden Special Premium Gatos Adultos Frango e Carne 10,1 Kg",
     "description": "🐈 **Ração Golden Special Premium Gatos Adultos Frango e Carne 10,1 Kg**  O estoque do gatinho tá garantido com aquele super desconto que a gente ama! Economia de verdade para garan...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T13:36:54.442221+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-69691b3b",
-    "title": "Kit Cobre Leito King Size 3 Peças Colcha Dupla Face 400 Fios",
-    "description": "🔥 **Kit Cobre Leito King Size 3 Peças Colcha Dupla Face 400 Fios**  Renove o visual do seu quarto com muito mais elegância e conforto! Esse kit super macio e de alta qualidade vai...",
-    "originalPrice": 165.37,
-    "currentPrice": 121.16,
-    "discountPercentage": 27,
-    "couponCode": "BOMDEMAIS25",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5175373984-kit-cobre-leito-king-size-3-pecas-colcha-dupla-face-400-fios-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-69691b3b.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T13:36:53.742263+00:00",
     "likesCount": 1
   }
 ]
