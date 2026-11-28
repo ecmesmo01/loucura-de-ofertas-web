@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-81f371d2",
+    "title": "Placa de Vídeo ASRock RX 7600 Challenger Pro OC 8GB GDDR6 90-GA62ZZ",
+    "description": "🔥 **Placa de Vídeo ASRock RX 7600 Challenger Pro OC 8GB GDDR6 90-GA62ZZ-00UANF**  Quer dar aquele UP de respeito no seu setup? Essa é a escolha ideal para rodar seus jogos favorito...",
+    "originalPrice": null,
+    "currentPrice": 2041.55,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0G6FCDZMK?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-81f371d2.jpg",
+    "store": "amazon",
+    "category": "informatica",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T17:46:47.396006+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-e9aa70f6",
     "title": "Câmera de Ação GoPro HERO13 Black 5.3K60 27MP HyperSmooth 6.0 + Kit de Acessórios",
     "description": "🎥 **Câmera de Ação GoPro HERO13 Black 5.3K60 27MP HyperSmooth 6.0 + Kit de Acessórios**  Capture seus melhores momentos com qualidade profissional! A nova GoPro HERO13 Black entreg...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T14:20:48.077937+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-22018d97",
-    "title": "Notebook Gamer Acer Nitro V16 RTX 5060 Core i7 240H 16GB RAM 512GB SSD Linux",
-    "description": "🔥 **Notebook Gamer Acer Nitro V16 RTX 5060 Core i7 240H 16GB RAM 512GB SSD Linux**  Procurando a máquina definitiva para rodar qualquer jogo no talo e garantir o máximo de desempen...",
-    "originalPrice": null,
-    "currentPrice": 6756.0,
-    "discountPercentage": null,
-    "couponCode": "SUJEITOS",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0HPR9J2RD?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-22018d97.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T14:09:49.911933+00:00",
     "likesCount": 1
   }
 ]
