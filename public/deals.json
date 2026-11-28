@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-2d0a8ee8",
+    "title": "Smart TV LG 65\" 4K UHD NANO AI 65UN85CBPSA.BWZ",
+    "description": "🔥 **Smart TV LG 65\" 4K UHD NANO AI 65UN85CBPSA.BWZ**  Quer transformar sua sala em um verdadeiro cinema? Com tecnologia de ponta, cores mais puras e inteligência artificial avançad...",
+    "originalPrice": null,
+    "currentPrice": 3191.05,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0HCRCQ1F3?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2d0a8ee8.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T18:49:46.710886+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-fc1df8d7",
     "title": "Jaqueta Puffer Bobojaco de Frio Blusa Impermeável Inverno",
     "description": "🔥 **Jaqueta Puffer Bobojaco de Frio Blusa Impermeável Inverno**  Chegou a hora de garantir seu agasalho para os dias frios com um super desconto! Essa jaqueta puffer estilo bobojac...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T15:56:50.525168+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-41e2683c",
-    "title": "Perfume Feminino 212 VIP Rosé NY Rodeo Carolina Herrera EDP 80ml",
-    "description": "🔥 **Perfume Feminino 212 VIP Rosé NY Rodeo Carolina Herrera EDP 80ml**  Procurando aquela fragrância marcante, sofisticada e inesquecível? O queridinho 212 VIP Rosé na edição limit...",
-    "originalPrice": 838.0,
-    "currentPrice": 477.0,
-    "discountPercentage": 43,
-    "couponCode": "ZOQMELI",
-    "affiliateUrl": "https://www.mercadolivre.com.br/perfume-feminino-212-vip-rose-ny-rodeo-carolina-herrera-eau-de-parfum-80ml-floral-frutado-edicao-limitada/p/MLB51484092?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-41e2683c.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-28T15:54:50.955296+00:00",
     "likesCount": 1
   }
 ]
