@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-88c08bd2",
+    "title": "Apple iPhone 15 128GB Azul",
+    "description": "🔥 **Apple iPhone 15 128GB Azul**  O queridinho da Apple voltou com um super desconto direto na loja oficial do Mercado Livre! Garanta já o seu com preço de ocasião pagando no Pix....",
+    "originalPrice": 4599.0,
+    "currentPrice": 3492.0,
+    "discountPercentage": 24,
+    "couponCode": "MELIT94",
+    "affiliateUrl": "https://www.mercadolivre.com.br/apple-iphone-15-128-gb-azul/p/MLB27172667?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-88c08bd2.jpg",
+    "store": "mercadolivre",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T15:23:49.278491+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-43ce1f88",
     "title": "Geladeira Samsung Duplex RT42 Inox Bivolt 415L",
     "description": "🔥 **Geladeira Samsung Duplex RT42 Inox Bivolt 415L**  Procurando mais espaço e sofisticação para a sua cozinha? A Geladeira Samsung RT42 de 415 litros está com um preço excelente e...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T11:51:16.158592+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-53529635",
-    "title": "Fita Led Inteligente Alexa Wifi RGB 5 Metros SMD 5050",
-    "description": "🔥 **Fita Led Inteligente Alexa Wifi RGB 5 Metros SMD 5050**  Dê um up na sua decoração e transforme qualquer ambiente com muita cor e praticidade! Essa fita LED é totalmente compat...",
-    "originalPrice": null,
-    "currentPrice": 72.78,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B09FYSWZLH?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-53529635.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T11:50:48.220727+00:00",
     "likesCount": 1
   }
 ]
