@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e1904a86",
+    "title": "Robô Aspirador e Passa Pano Kabum! Smart K800 Mapeamento a Laser 5000Pa",
+    "description": "🤖 **Robô Aspirador e Passa Pano Kabum! Smart K800 Mapeamento a Laser 5000Pa**  Quer dizer adeus ao trabalho pesado na limpeza? Esse robô completo aspira, passa pano, conta com nave...",
+    "originalPrice": null,
+    "currentPrice": 656.95,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0HH1B7NXW?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e1904a86.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T18:04:48.012114+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-b6abf78e",
     "title": "Controle Sem Fio PlayStation DualSense® – Edição Limitada Amarelo Marvel's Wolverine",
     "description": "🎮 **Controle Sem Fio PlayStation DualSense® – Edição Limitada Amarelo Marvel's Wolverine**  Leve sua experiência de jogo para outro nível com esse design exclusivo e toda a tecnolo...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T14:35:49.998421+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f3fe0007",
-    "title": "EA Sports FC 27 para Nintendo Switch 2",
-    "description": "🎮 **EA Sports FC 27 para Nintendo Switch 2**  Garanta já o seu jogo com um super desconto para curtir suas partidas com muito mais economia! ⚽🔥  💰 **Por apenas:** R$ 186,67 🎟️ **Cu...",
-    "originalPrice": null,
-    "currentPrice": 186.67,
-    "discountPercentage": null,
-    "couponCode": "25IMPERDIVEL",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0HGHHG3FL?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f3fe0007.jpg",
-    "store": "amazon",
-    "category": "games",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T14:24:47.786501+00:00",
     "likesCount": 1
   }
 ]
