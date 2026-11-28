@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-fd474635",
+    "title": "Adaptador de Corrente USB-C de 20W Apple",
+    "description": "⚡ **Adaptador de Corrente USB-C de 20W Apple**  Mantenha seus dispositivos sempre carregados com rapidez e segurança! O carregador original de 20W garante a energia ideal para o se...",
+    "originalPrice": null,
+    "currentPrice": 123.99,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CX5DHV4Q?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-fd474635.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T19:57:47.074275+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-45467003",
     "title": "Camiseta Tommy Hilfiger 1985 Masculina Algodão Manga Curta",
     "description": "🔥 **Camiseta Tommy Hilfiger 1985 Masculina Algodão Manga Curta**  Atualize o seu estilo com aquela peça clássica que nunca sai de moda! Confeccionada em algodão de alta qualidade,...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T17:29:55.793305+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-e71769dc",
-    "title": "Relógio Feminino Tommy Hilfiger Simone Azul (Loja Oficial Vivara)",
-    "description": "🔥 **Relógio Feminino Tommy Hilfiger Simone Azul (Loja Oficial Vivara)**  Procurando aquele acessório elegante para elevar qualquer look ou presentear alguém especial? Esse modelo d...",
-    "originalPrice": 990.0,
-    "currentPrice": 359.0,
-    "discountPercentage": 64,
-    "couponCode": "ZOQMELI",
-    "affiliateUrl": "https://www.mercadolivre.com.br/relogio-feminino-tommy-hilfiger-simone-1782692-azul/p/MLB29360462?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e71769dc.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-28T17:26:51.389426+00:00",
     "likesCount": 1
   }
 ]
