@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-4f64d575",
+    "title": "Camiseta Oversized Lupus",
+    "description": "🔥 **Camiseta Oversized Lupus**  Atualize seu estilo com essa peça que é tendência absoluta! Conforto, atitude e um caimento perfeito para compor seus melhores looks do dia a dia....",
+    "originalPrice": 121.0,
+    "currentPrice": 78.0,
+    "discountPercentage": 36,
+    "couponCode": "MODAPROMO",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5798409384-camiseta-oversized-lupus-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-4f64d575.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T18:46:26.314908+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-567d0a53",
     "title": "Soprador De Ar Turbo 21v Portátil Bateria Recarregável Tso",
     "description": "🔥 **Soprador De Ar Turbo 21v Portátil Bateria Recarregável Tso-21a The Black Tools**  Praticidade e potência na palma da mão para limpar folhas do quintal, poeira de cantos difícei...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T15:47:52.798329+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-85cab14c",
-    "title": "Máscara Capilar Wella Professionals Oil Reflections 500ml",
-    "description": "✨ **Máscara Capilar Wella Professionals Oil Reflections 500ml**  Quer o resultado de um salão de beleza no conforto da sua casa? O tratamento que seus fios merecem está com um desc...",
-    "originalPrice": 301.0,
-    "currentPrice": 135.52,
-    "discountPercentage": 55,
-    "couponCode": "ZOQMELI",
-    "affiliateUrl": "https://www.mercadolivre.com.br/wella-professionals-oil-reflections-mascara-capilar-500ml/p/MLB19513855?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-85cab14c.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T15:43:49.384180+00:00",
     "likesCount": 1
   }
 ]
