@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-fec76caa",
+    "title": "Eucerin Dual Sérum Facial Antimanchas e Anti-idade 30ml",
+    "description": "✨ **Eucerin Dual Sérum Facial Antimanchas e Anti-idade 30ml**  O queridinho para dar fim nas manchinhas e renovar a pele com eficácia comprovada! Produto original da Loja Oficial E...",
+    "originalPrice": 339.9,
+    "currentPrice": 145.89,
+    "discountPercentage": 57,
+    "couponCode": "ZOQMELI",
+    "affiliateUrl": "https://www.mercadolivre.com.br/eucerin-dual-serum-facial-antimanchas-e-anti-idade-30ml-anti-pigment-clareador-thiamidol-acido-hialuronico/p/MLB14748197?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-fec76caa.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-28T16:12:50.127714+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-e3b90fa3",
     "title": "Óculos de Sol Quadrado Feminino/Unissex Proteção UV400",
     "description": "🕶️ **Óculos de Sol Quadrado Feminino/Unissex Proteção UV400**  🔥 Preço de Black imperdível para garantir o seu acessório com estilo e proteção de sobra!  ▫️ De: R$ 109,00 ▫️ **Por...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T12:30:50.963412+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-ac608bbf",
-    "title": "Controle Joystick Sem Fio Sony PlayStation 5 Midnight Black Preto",
-    "description": "🔥 **Controle Joystick Sem Fio Sony PlayStation 5 Midnight Black Preto**  Quer elevar o nível das suas jogadas no PS5? O clássico e elegante acabamento Midnight Black está com um pr...",
-    "originalPrice": null,
-    "currentPrice": 314.0,
-    "discountPercentage": null,
-    "couponCode": "MELIG21",
-    "affiliateUrl": "https://www.mercadolivre.com.br/controle-joystick-sem-fio-sony-playstation-5-midnight-black-preto/p/MLB18010993?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ac608bbf.jpg",
-    "store": "mercadolivre",
-    "category": "games",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T12:27:49.188957+00:00",
     "likesCount": 1
   }
 ]
