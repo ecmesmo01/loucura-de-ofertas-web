@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e9aa70f6",
+    "title": "Câmera de Ação GoPro HERO13 Black 5.3K60 27MP HyperSmooth 6.0 + Kit de Acessórios",
+    "description": "🎥 **Câmera de Ação GoPro HERO13 Black 5.3K60 27MP HyperSmooth 6.0 + Kit de Acessórios**  Capture seus melhores momentos com qualidade profissional! A nova GoPro HERO13 Black entreg...",
+    "originalPrice": null,
+    "currentPrice": 2759.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DFY6JWWZ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e9aa70f6.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T17:42:47.548469+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-b86c29ca",
     "title": "Extratora Portátil para Estofados WAP W4, 3 em 1, 1650W, 220V",
     "description": "🧹 **Extratora Portátil para Estofados WAP W4, 3 em 1, 1650W, 220V**  Deixe seus sofás, tapetes e estofados com cara de novos! Com a potência de 1650W, essa extratora remove a sujei...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T14:09:49.911933+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-5217fe2d",
-    "title": "Kit 6 Pares de Meias Esportivas Mash em Algodão Cano Médio",
-    "description": "🧦 **Kit 6 Pares de Meias Esportivas Mash em Algodão Cano Médio**  O conforto que você procura para o dia a dia e para os treinos chegou com preço de ocasião! Garanta o seu kit com...",
-    "originalPrice": 86.0,
-    "currentPrice": 44.0,
-    "discountPercentage": 49,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3758467799-kit-6-pares-de-meias-esportivas-mash-em-algodo-cano-medio-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5217fe2d.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T14:07:50.940584+00:00",
     "likesCount": 1
   }
 ]
