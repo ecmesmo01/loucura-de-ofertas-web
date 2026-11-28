@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-202c317a",
+    "title": "Smartphone Samsung Galaxy Z Fold6 512GB 5G, 12GB RAM Tela 7.60 - Azul",
+    "description": "📱 **Smartphone Samsung Galaxy Z Fold6 512GB 5G, 12GB RAM Tela 7.60 - Azul**  O futuro na palma da sua mão! O poderoso dobrável da Samsung com tecnologia de ponta e espaço de sobra...",
+    "originalPrice": null,
+    "currentPrice": 4899.1,
+    "discountPercentage": null,
+    "couponCode": "25IMPERDIVEL",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0D9332XX9?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-202c317a.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T21:58:50.317326+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-12743684",
     "title": "Freezer Horizontal Electrolux 95L 1 Porta Inverter HB100",
     "description": "🔥 **Freezer Horizontal Electrolux 95L 1 Porta Inverter HB100**  Procurando mais espaço e economia para a sua casa ou comércio? O Freezer Horizontal Electrolux Inverter conta com te...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T18:49:46.710886+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-fc1df8d7",
-    "title": "Jaqueta Puffer Bobojaco de Frio Blusa Impermeável Inverno",
-    "description": "🔥 **Jaqueta Puffer Bobojaco de Frio Blusa Impermeável Inverno**  Chegou a hora de garantir seu agasalho para os dias frios com um super desconto! Essa jaqueta puffer estilo bobojac...",
-    "originalPrice": 129.0,
-    "currentPrice": 50.0,
-    "discountPercentage": 61,
-    "couponCode": "MODAPROMO",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4720360792-jaqueta-puffer-bobojaco-de-frio-blusa-impermeavel-inverno-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-fc1df8d7.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T18:48:52.952569+00:00",
     "likesCount": 1
   }
 ]
