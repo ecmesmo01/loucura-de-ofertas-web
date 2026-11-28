@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-9697c05c",
+    "title": "Caixa de Som Bluetooth WAAW by Alok Boom 110 IPX6 40W RMS",
+    "description": "🎵 **Caixa de Som Bluetooth WAAW by Alok Boom 110 IPX6 40W RMS**  Quer som de festival em qualquer lugar? Esse é o modelo assinado pelo Alok que entrega graves potentes, resistência...",
+    "originalPrice": null,
+    "currentPrice": 449.1,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FLKDHB6V?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9697c05c.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T17:26:48.229245+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-61d4b1ad",
     "title": "Caixa de Som Soundbar 2.0 AOC ACS2410 Subwoofer Integrado BT/USB/AUX/FM",
     "description": "🔊 **Caixa de Som Soundbar 2.0 AOC ACS2410 Subwoofer Integrado BT/USB/AUX/FM**  Quer transformar a sua sala em um verdadeiro cinema ou curtir suas músicas com muito mais potência e...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T13:52:50.191339+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-5b01d9cf",
-    "title": "Monitor Gamer LG UltraGear 27\" IPS 240Hz 1ms Full HD 27G440A",
-    "description": "🔥 **Monitor Gamer LG UltraGear 27\" IPS 240Hz 1ms Full HD 27G440A**  Procurando o setup definitivo para elevar seu nível nos games? Este monitor entrega fluidez extrema com taxa de...",
-    "originalPrice": null,
-    "currentPrice": 899.1,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GNDP4LTL?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5b01d9cf.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T13:52:49.068019+00:00",
     "likesCount": 1
   }
 ]
