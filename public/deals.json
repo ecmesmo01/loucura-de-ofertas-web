@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-f3fe0007",
+    "title": "EA Sports FC 27 para Nintendo Switch 2",
+    "description": "🎮 **EA Sports FC 27 para Nintendo Switch 2**  Garanta já o seu jogo com um super desconto para curtir suas partidas com muito mais economia! ⚽🔥  💰 **Por apenas:** R$ 186,67 🎟️ **Cu...",
+    "originalPrice": null,
+    "currentPrice": 186.67,
+    "discountPercentage": null,
+    "couponCode": "25IMPERDIVEL",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0HGHHG3FL?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f3fe0007.jpg",
+    "store": "amazon",
+    "category": "games",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T14:24:47.786501+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ccb595e2",
     "title": "Smartphone Samsung Galaxy S25 Ultra 5G 256GB 12GB RAM",
     "description": "🔥 **Smartphone Samsung Galaxy S25 Ultra 5G 256GB 12GB RAM**  O topo de linha mais desejado do momento está com um valor incrível! Desfrute de câmeras profissionais, tela imersiva d...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-28T02:54:57.502314+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-89c5a345",
-    "title": "Cooktop de Inducao 4 Bocas Dako Diplomata com Zona Flexivel e Funcao Turbo Preto",
-    "description": "➡️ Cooktop De Indução 4 Bocas Dako Diplomata com Zona Flexível e Função Turbo Preto  ✅ De R$ 2.279 por R$ 539 😱😱 🏷 Cupom: BFMP200 (se tiver cartão mercado pago) + ULTIMACHANCE  🛒 C...",
-    "originalPrice": 2279.0,
-    "currentPrice": 539.0,
-    "discountPercentage": 76,
-    "couponCode": "BFMP200",
-    "affiliateUrl": "https://www.mercadolivre.com.br/cooktop-de-inducao-4-bocas-dako-diplomata-com-zona-flexivel-e-funcao-turbo-preto/p/MLB36770950?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-89c5a345.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T02:54:41.689427+00:00",
     "likesCount": 1
   }
 ]
