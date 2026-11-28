@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-f58b3d2a",
+    "title": "Conjunto Moletom Masculino com Casaco com Capuz e Calças",
+    "description": "🔥 **Conjunto Moletom Masculino com Casaco com Capuz e Calças**  Chegou a hora de garantir seu conforto e estilo para os dias mais frios com aquele precinho que a gente ama! Um conj...",
+    "originalPrice": 198.0,
+    "currentPrice": 56.0,
+    "discountPercentage": 72,
+    "couponCode": null,
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-6628276288-conjunto-moletom-masculinoincluir-casaco-com-capuz-e-calcas-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f58b3d2a.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T20:16:26.930539+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-727985bf",
     "title": "Kit Com 4 Cuecas Boxer Microfibra Mash Sem Costura",
     "description": "🔥 **Kit Com 4 Cuecas Boxer Microfibra Mash Sem Costura**  Renove suas gavetas com o máximo de conforto e qualidade que só a Mash oferece! Sem costura, o que evita qualquer atrito,...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T18:08:47.797152+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-272707ac",
-    "title": "Tênis Kappa Pulse Unissex (4 Cores)",
-    "description": "🏃‍♂️ **Tênis Kappa Pulse Unissex (4 Cores)**  Procurando o melhor custo-benefício para seus treinos e caminhadas? O Tênis Kappa Pulse garante o conforto e o estilo que você precisa...",
-    "originalPrice": 229.0,
-    "currentPrice": 94.0,
-    "discountPercentage": 59,
-    "couponCode": "MODAPROMO",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5325422870-tnis-kappa-pulse-unissex-academia-caminhada-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-272707ac.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T18:07:49.767829+00:00",
     "likesCount": 1
   }
 ]
