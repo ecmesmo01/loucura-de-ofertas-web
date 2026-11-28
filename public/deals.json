@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b361938d",
+    "title": "Mochila Dell Gaming 17 para Notebook",
+    "description": "🎒 **Mochila Dell Gaming 17 para Notebook**  Proteja seu equipamento com estilo, segurança e muito espaço! Essa mochila é ideal para quem carrega o setup completo no dia a dia.   ✨...",
+    "originalPrice": null,
+    "currentPrice": 198.9,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0842XB4BN?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b361938d.jpg",
+    "store": "amazon",
+    "category": "informatica",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T23:29:51.375505+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ad6b891a",
     "title": "Tênis Fila Striker Masculino Estilo Esportivo Confortável",
     "description": "👟 **Tênis Fila Striker Masculino Estilo Esportivo Confortável**  Procurando o calçado perfeito para elevar seu estilo no dia a dia com máximo conforto? Esse modelo da Fila entrega...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T19:43:44.850966+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-6addd5d4",
-    "title": "Caixa de Som Sem Fio Basike 160W Bluetooth 5.4 RGB Bateria 10000mAh TWS IPX6",
-    "description": "🔥 **Caixa de Som Sem Fio Basike 160W Bluetooth 5.4 RGB Bateria 10000mAh TWS IPX6**  Procurando potência máxima e som de alta qualidade para suas festas? Essa caixa da Basike entreg...",
-    "originalPrice": null,
-    "currentPrice": 368.0,
-    "discountPercentage": null,
-    "couponCode": "FINAL50",
-    "affiliateUrl": "https://shopee.com.br/opaanlp/992612253/54418260857?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElwAAAAwpby9Eog_91xihb9i3Bd97sqnnwcHA9w-ji_O1MpsLDQ0LSwVa4OKLkEq20ytRMDsv-CFoUw0gWBZNWl7XZcET1E5M_QPZKiJ7b1H0ci8WnzfIfD-EM_IJk5K0jH9fLX1J1x3GcDj86fZbj5lNuOqrGIixoe0EjiKXYeLJfhWHMvwUUwNx4-uCKWzHL60s4J3G2_Y&mmp_pid=an_18386310690&uls_trackid=5785sfhl00br&utm_source=an_18386310690&utm_medium=affiliates&utm_campaign=id_1I6ZbEiqygj",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6addd5d4.jpg",
-    "store": "shopee",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T19:42:50.616428+00:00",
     "likesCount": 1
   }
 ]
