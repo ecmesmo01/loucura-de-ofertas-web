@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-693ae28d",
+    "title": "Tênis Olympikus Voa 3",
+    "description": "👟 **Tênis Olympikus Voa 3**  Garanta o seu novo tênis com desconto exclusivo no Mercado Livre utilizando os cupons oficiais da plataforma! Escolha a categoria ideal para a sua econ...",
+    "originalPrice": 55.0,
+    "currentPrice": 40.0,
+    "discountPercentage": 27,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/tenis-olympikus-voa-3/p/MLB62990474?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-693ae28d.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T12:03:50.763198+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-cf647b78",
     "title": "Jogo Toalha Venus Algodão 4pç 2 Banho 2 Rosto Camesa",
     "description": "🔥 **Escada Multifuncional de Alumínio 4x4 com 16 Degraus Dobrável e Articulada Botafogo Leve e Resistente** 🎟️ Cupom: `MELIGVN` (20% OFF acima de R$ 249 - Limite de R$ 55 OFF) 🛒 Co...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T02:12:46.936113+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-90f868e3",
-    "title": "Lava e Seca Samsung Wd11a com Ecobubble Wd11a4453bx Inox Look 117kg",
-    "description": "➡️ Lava e Seca Samsung WD11A com Ecobubble WD11A4453BX Inox Look 11/7kg  ✅ R$ 3.449 😱😱 🏷 Cupom: MELHORDABLACK + BFMP100  🛒 Compre com desconto aqui: https://www.mercadolivre.com.br...",
-    "originalPrice": null,
-    "currentPrice": 3449.0,
-    "discountPercentage": null,
-    "couponCode": "MELHORDABLACK",
-    "affiliateUrl": "https://www.mercadolivre.com.br/lava-e-seca-samsung-wd11a-com-ecobubble-wd11a4453bx-inox-look-117kg/p/MLB19120024?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-90f868e3.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T02:12:22.628239+00:00",
     "likesCount": 1
   }
 ]
