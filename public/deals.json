@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-33af5474",
+    "title": "Tênis Casual Kappa Zenit Masculino / Unissex",
+    "description": "🔥 **Tênis Casual Kappa Zenit Masculino / Unissex**  Procurando aquele tênis versátil, minimalista e super confortável para o dia a dia? O modelo Zenit da Kappa garante estilo em qu...",
+    "originalPrice": 229.0,
+    "currentPrice": 72.0,
+    "discountPercentage": 69,
+    "couponCode": "MELIMODA",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5408593708-tnis-casual-kappa-zenit-masculino-unissex-conforto-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-33af5474.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T22:53:53.749887+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-659fe558",
     "title": "Cesto de Roupa Bambu Retangular de 72L com Tampa e Forro de Linho",
     "description": "🧺 **Cesto de Roupa Bambu Retangular de 72L com Tampa e Forro de Linho**  Chega de roupas espalhadas pela casa! Deixe sua lavanderia ou banheiro muito mais organizados e elegantes c...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T19:18:55.154577+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f313f3ab",
-    "title": "L-Carnitina 2000 Queimador Gordura 120 Cápsulas Dark Lab",
-    "description": "🔥 **L-Carnitina 2000 Queimador Gordura 120 Cápsulas Dark Lab**  O verão está chegando e é hora de potencializar seus resultados! A L-Carnitina da Dark Lab é a aliada perfeita para...",
-    "originalPrice": 119.0,
-    "currentPrice": 47.0,
-    "discountPercentage": 61,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/l-carnitina-2000-queimador-gordura-120-capsulas-dark-lab-sabor-sem-sabor/p/MLB26820023?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f313f3ab.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T19:18:53.601106+00:00",
     "likesCount": 1
   }
 ]
