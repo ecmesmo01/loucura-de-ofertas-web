@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-8a3eec58",
+    "title": "Árvore de Natal 1,5 Metros 600 Galhos Volumosa Pinheiro Natalino Verde Base de Metal",
+    "description": "🎄 **Árvore de Natal 1,5 Metros 600 Galhos Volumosa Pinheiro Natalino Verde Base de Metal**  Deixe sua casa pronta para as festas com essa árvore super volumosa, resistente e com ba...",
+    "originalPrice": null,
+    "currentPrice": 79.0,
+    "discountPercentage": null,
+    "couponCode": "WLPMELI",
+    "affiliateUrl": "https://www.mercadolivre.com.br/arvore-natal-15-metros-600-galhos-volumosa-pinheiro-natalino-verde-base-de-metal-reforcada-e-resistente/p/MLB79485810?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8a3eec58.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T18:21:21.257459+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-fdf44ca0",
     "title": "Câmera de Segurança Interna Wi-FI FULL HD IMX C - Intelbras",
     "description": "📷 **Câmera de Segurança Interna Wi-FI FULL HD IMX C - Intelbras**  Mantenha sua casa ou escritório sempre protegidos com imagens nítidas em Full HD e monitoramento direto pelo celu...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T15:08:54.014247+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-71260618",
-    "title": "Ar-Condicionado Split LG Dual Inverter AI Compact 9000 BTUs Frio 220V",
-    "description": "❄️ **Ar-Condicionado Split LG Dual Inverter AI Compact 9000 BTUs Frio 220V**  Deixe sua casa na temperatura perfeita o ano todo com economia e muita tecnologia! O modelo da LG cont...",
-    "originalPrice": 2098.0,
-    "currentPrice": 1584.0,
-    "discountPercentage": 24,
-    "couponCode": "MELIT94",
-    "affiliateUrl": "https://www.mercadolivre.com.br/ar-condicionado-split-lg-dual-inverter-ai-voice-9000-btuh-f/p/MLB70227737?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-71260618.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T15:08:52.599102+00:00",
     "likesCount": 1
   }
 ]
