@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-2d0b2948",
+    "title": "Kit com 2 Limpa Estofados Sofá, Carro e Colchão Remove Sujeira e Mancha",
+    "description": "🧼 **Kit com 2 Limpa Estofados Sofá, Carro e Colchão Remove Sujeira e Mancha**  Deixe sua casa e seu carro com aspecto de novos! Esse produto é altamente eficaz na remoção daquela s...",
+    "originalPrice": 36.5,
+    "currentPrice": 32.5,
+    "discountPercentage": 11,
+    "couponCode": "MERCADOLIVRE",
+    "affiliateUrl": "https://www.mercadolivre.com.br/2-limpa-estofado-sofa-carro-colchao-remove-sujeira-e-mancha/p/MLB55620410?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2d0b2948.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T22:22:53.389520+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-d9b71433",
     "title": "Kit 2 Creatina Max Titanium 300g (Pó Sem Sabor)",
     "description": "🔥 **Kit 2 Creatina Max Titanium 300g (Pó Sem Sabor)**  Garanta o seu estoque de um dos suplementos mais vendidos do mercado direto da Loja Oficial! Ideal para turbinar seus treinos...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T19:07:48.344750+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-99cbf992",
-    "title": "Óculos de Sol Tendência Unissex UV400 Acetato Lux Glasses",
-    "description": "🔥 **Óculos de Sol Tendência Unissex UV400 Acetato Lux Glasses**  Quer garantir aquele visual estiloso e moderno sem gastar uma fortuna? O clássico que é tendência absoluta chegou c...",
-    "originalPrice": 113.0,
-    "currentPrice": 47.0,
-    "discountPercentage": 58,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3756993863-oculos-de-sol-masculino-quadrado-classico-uv400-vero-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-99cbf992.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T19:05:49.521467+00:00",
     "likesCount": 1
   }
 ]
