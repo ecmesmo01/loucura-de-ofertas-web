@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-9e67af7a",
+    "title": "Boné Tommy Hilfiger Uptown Cap Masculino Básico",
+    "description": "🧢 **Boné Tommy Hilfiger Uptown Cap Masculino Básico**  Quer elevar o estilo com um toque de sofisticação e marca de grife? Esse clássico da Tommy Hilfiger é indispensável para comp...",
+    "originalPrice": 224.0,
+    "currentPrice": 149.0,
+    "discountPercentage": 33,
+    "couponCode": "MODAPROMO",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5363969810-bone-tommy-hilfiger-uptown-cap-masculino-basico-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9e67af7a.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T20:01:28.751818+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-fd474635",
     "title": "Adaptador de Corrente USB-C de 20W Apple",
     "description": "⚡ **Adaptador de Corrente USB-C de 20W Apple**  Mantenha seus dispositivos sempre carregados com rapidez e segurança! O carregador original de 20W garante a energia ideal para o se...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T17:30:50.640327+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-0319f7d4",
-    "title": "Mochila Lenovo Casual B210 Azul para Notebook 15,6\" - GX40Q17226",
-    "description": "🎒 **Mochila Lenovo Casual B210 Azul para Notebook 15,6\" - GX40Q17226**  Procurando uma mochila prática, elegante e segura para o seu dia a dia? Esse modelo da Lenovo conta com comp...",
-    "originalPrice": null,
-    "currentPrice": 62.9,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B075Y7H8V6?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-0319f7d4.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T17:29:55.793305+00:00",
     "likesCount": 1
   }
 ]
