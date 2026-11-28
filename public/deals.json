@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1f4f75c1",
+    "title": "Kit de Internet via Satélite Starlink Mini, Branco | Dual Band 3 x 3 Mu-MIMO, Wi-Fi 5, WPA2, Etherne",
+    "description": "🚀 **Kit de Internet via Satélite Starlink Mini, Branco | Dual Band 3 x 3 Mu-MIMO, Wi-Fi 5, WPA2, Ethernet LAN, Plugue Starlink**  Conectividade de alta velocidade onde quer que voc...",
+    "originalPrice": null,
+    "currentPrice": 398.21,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DH3PLZ6N?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1f4f75c1.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T20:39:50.306033+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-97c39741",
     "title": "Câmera Instantânea Fujifilm Instax Mini 12 - Branco Marfim",
     "description": "📸 **Câmera Instantânea Fujifilm Instax Mini 12 - Branco Marfim**  Capture e eternize seus melhores momentos na hora! Com design moderno, ajuste automático de exposição e lente que...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-28T18:14:53.723483+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1fa15181",
-    "title": "Caixa com 4 Sabonetes Natura Ekos",
-    "description": "🍃 **Caixa com 4 Sabonetes Natura Ekos**  Perfeito para presentear ou para deixar sua rotina de cuidados muito mais especial com a fragrância e hidratação que você ama da Natura! 🌱...",
-    "originalPrice": 45.0,
-    "currentPrice": 32.0,
-    "discountPercentage": 29,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/caixa-com-4-sabonetes-natura-ekos/p/MLB42456396?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1fa15181.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T18:13:53.941734+00:00",
     "likesCount": 1
   }
 ]
