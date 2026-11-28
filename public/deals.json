@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-003bd48a",
+    "title": "Loção Hidratante Corporal CeraVe 3 Ceramidas 473ml",
+    "description": "💧 **Loção Hidratante Corporal CeraVe 3 Ceramidas 473ml**  Aproveite esse super desconto para garantir a hidratação profunda que a sua pele precisa com a Loção Oficial CeraVe no Mer...",
+    "originalPrice": 143.0,
+    "currentPrice": 78.0,
+    "discountPercentage": 45,
+    "couponCode": "DESCONTOMELIDEZ",
+    "affiliateUrl": "https://www.mercadolivre.com.br/locao-hidratante-corporal-3-ceramidas-hidratacao-120h-cerave-473ml/p/MLB21361292?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-003bd48a.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-28T18:44:33.026086+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-cc75be56",
     "title": "Console Nintendo Switch OLED Bundle Super Mario Bros Wonder",
     "description": "🎮 **Console Nintendo Switch OLED Bundle Super Mario Bros Wonder**  O queridinho dos gamers com tela OLED vibrante e o clássico do Mario por um preço excelente! Perfeito para jogar...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-28T15:28:50.184109+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-a8710c2a",
-    "title": "Fogão Brastemp 5 Bocas Inox Bivolt BFS5NCR",
-    "description": "🔥 **Fogão Brastemp 5 Bocas Inox Bivolt BFS5NCR**  O fogão dos sonhos com um super desconto na Loja Oficial! Cozinha renovada, muito mais elegante e com o melhor preço.   De R$ 2.26...",
-    "originalPrice": 2269.0,
-    "currentPrice": 1386.0,
-    "discountPercentage": 39,
-    "couponCode": "MELIT94",
-    "affiliateUrl": "https://www.mercadolivre.com.br/fogao-brastemp-bfs5ncr-5-bocas-cor-inox-tipo-de-conexao-gas-engarrafado/p/MLB18949054?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a8710c2a.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T15:27:49.417247+00:00",
     "likesCount": 1
   }
 ]
