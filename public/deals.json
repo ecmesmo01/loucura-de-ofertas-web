@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-0b063fa2",
+    "title": "Kit 5 Camisetas Dry All Black Alpha",
+    "description": "🔥 **Kit 5 Camisetas Dry All Black Alpha**  Atualize seu guarda-roupa com o máximo de conforto e estilo! Perfeitas para o dia a dia ou para treinar, com tecido tecnológico que garan...",
+    "originalPrice": 249.0,
+    "currentPrice": 104.0,
+    "discountPercentage": 58,
+    "couponCode": "MODAHOJE",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3981079177-kit-5-camisetas-dry-all-black-alpha-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-0b063fa2.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T15:10:34.470165+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-de2b8e5d",
     "title": "Aparelho de Jantar Tramontina Griz Porcelana Decorada 20 Peças",
     "description": "🍽️ **Aparelho de Jantar Tramontina Griz Porcelana Decorada 20 Peças**  Deixe sua mesa ainda mais elegante com esse conjunto sofisticado da Loja Oficial Tramontina! Perfeito para o...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T01:15:51.200773+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1a7f32ad",
-    "title": "Tênis Kappa Pulse Evo Unissex",
-    "description": "👟 **Tênis Kappa Pulse Evo Unissex**  Procurando o parceiro ideal para seus treinos, corridas e caminhadas? Esse modelo da Kappa entrega alto conforto, excelente amortecimento e lev...",
-    "originalPrice": 299.0,
-    "currentPrice": 141.0,
-    "discountPercentage": 53,
-    "couponCode": "MELIMODA",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5857442960-tnis-kappa-pulse-supra-unissex-de-corrida-conforto-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1a7f32ad.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T01:08:36.319238+00:00",
     "likesCount": 1
   }
 ]
