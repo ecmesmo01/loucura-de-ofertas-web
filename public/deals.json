@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-8d696546",
+    "title": "Batedeira Planetária Mondial Branco 700W 220V",
+    "description": "🍰 **Batedeira Planetária Mondial Branco 700W 220V**  Procurando a aliada perfeita para suas receitas com aquele precinho que cabe no bolso? Essa é a oportunidade que faltava na sua...",
+    "originalPrice": 469.0,
+    "currentPrice": 207.0,
+    "discountPercentage": 56,
+    "couponCode": "DOMINGO30",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07WFHN6JG?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8d696546.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T19:43:07.723841+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-5b5f87d2",
     "title": "Lavadora de Alta Pressão Electrolux PowerWash 1850PSI 1500W",
     "description": "💧 **Lavadora de Alta Pressão Electrolux PowerWash 1850PSI 1500W**  Procurando potência e economia de água na hora da limpeza? Essa é a sua chance! A PowerWash da Electrolux entrega...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T16:01:59.668781+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-65b58691",
-    "title": "Power Bank Geonav 20.000mAh 20W",
-    "description": "⚡ **Power Bank Geonav 20.000mAh 20W**  Nunca mais fique sem bateria na hora mais importante! Esse modelo da Geonav entrega alta capacidade e carregamento rápido para o seu dia a di...",
-    "originalPrice": 212.0,
-    "currentPrice": 104.0,
-    "discountPercentage": 51,
-    "couponCode": "25IMPERDIVEL",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0F6B7569S?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-65b58691.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-29T15:59:58.754918+00:00",
     "likesCount": 1
   }
 ]
