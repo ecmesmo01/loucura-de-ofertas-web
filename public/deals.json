@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-8d2c3b30",
+    "title": "Mochila Unissex Change The World Umbro Azul",
+    "description": "🔥 **Mochila Unissex Change The World Umbro Azul**  Procurando uma mochila estilosa, resistente e com aquele preço que cabe no bolso para o seu dia a dia? A **Mochila Umbro Change T...",
+    "originalPrice": 59.9,
+    "currentPrice": 44.55,
+    "discountPercentage": 26,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/mochila-unisex-change-the-world-umbro/p/MLB38769917?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8d2c3b30.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T20:58:10.330623+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-8de221c2",
     "title": "Kit Braé Stages Nutrition Shampoo, Condicionador, Máscara + Essential 60ml",
     "description": "✨ **Kit Braé Stages Nutrition Shampoo, Condicionador, Máscara + Essential 60ml**  O tratamento profissional que o seu cabelo merece está com um super desconto! Garanta fios nutrido...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T17:16:58.003999+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f1012607",
-    "title": "Óculos de Sol Steampunk Alok Quadrado Original UV400 Premium",
-    "description": "😎 **Óculos de Sol Steampunk Alok Quadrado Original UV400 Premium**  Quer elevar o seu estilo com um visual marcante e moderno? Esse é o acessório perfeito para destacar qualquer pr...",
-    "originalPrice": 199.0,
-    "currentPrice": 60.0,
-    "discountPercentage": 70,
-    "couponCode": "FORTUNABLACKNOV",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5865985238-oculos-de-sol-steampunk-alok-quadrado-original-uv400-premium-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f1012607.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T17:16:01.300152+00:00",
     "likesCount": 1
   }
 ]
