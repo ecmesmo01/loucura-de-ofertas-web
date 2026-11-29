@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-123d7dcb",
+    "title": "Airfryer WAP AF01 4,5L com Visor e Luz Interna 127V",
+    "description": "🔥 **Airfryer WAP AF01 4,5L com Visor e Luz Interna 127V**  Garanta refeições muito mais saudáveis, crocantes e saborosas para a sua família com um super desconto de cair o queixo!...",
+    "originalPrice": 599.0,
+    "currentPrice": 219.0,
+    "discountPercentage": 63,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/wap-af01-airfryer-45l-visor-com-luz-interna-antiaderente-127v/p/MLB67328410?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-123d7dcb.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-29T00:49:55.335117+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-478de053",
     "title": "Fone de Ouvido Bluetooth Over-Ear JBL Tune 530BT Preto",
     "description": "🎧 **Fone de Ouvido Bluetooth Over-Ear JBL Tune 530BT Preto**  Procurando som de alta qualidade, conforto e bateria que dura de verdade? O JBL Tune 530BT entrega graves profundos co...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-28T20:42:48.986449+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1f4f75c1",
-    "title": "Kit de Internet via Satélite Starlink Mini, Branco | Dual Band 3 x 3 Mu-MIMO, Wi-Fi 5, WPA2, Etherne",
-    "description": "🚀 **Kit de Internet via Satélite Starlink Mini, Branco | Dual Band 3 x 3 Mu-MIMO, Wi-Fi 5, WPA2, Ethernet LAN, Plugue Starlink**  Conectividade de alta velocidade onde quer que voc...",
-    "originalPrice": null,
-    "currentPrice": 398.21,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DH3PLZ6N?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1f4f75c1.jpg",
-    "store": "amazon",
-    "category": "moda",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T20:39:50.306033+00:00",
     "likesCount": 1
   }
 ]
