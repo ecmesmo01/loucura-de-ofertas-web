@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-d0b0dc8b",
+    "title": "Biquíni Feminino Hot Paint Argola Cintura Alta Moda Praia",
+    "description": "☀️ **Biquíni Feminino Hot Paint Argola Cintura Alta Moda Praia**  O look perfeito para você arrasar nos dias de sol e curtir o verão com muito estilo e conforto! Peça super tendênc...",
+    "originalPrice": 78.0,
+    "currentPrice": 34.0,
+    "discountPercentage": 56,
+    "couponCode": "MODAHOJE",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5733820122-biquini-feminino-hot-paint-argola-cintura-alta-moda-praia-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d0b0dc8b.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T15:04:24.657034+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-b27f224d",
     "title": "Kit 3 Meias Poliamida Corrida Academia Ciclismo Compressão",
     "description": "🔥 **Kit 3 Meias Poliamida Corrida Academia Ciclismo Compressão**  Procurando conforto e alta performance para seus treinos? Esse kit é ideal para corrida, academia e ciclismo, ofer...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T01:00:46.602306+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-8caa469a",
-    "title": "Proteína Dark Lab One Whey Sabor Baunilha 900g",
-    "description": "🔥 **Proteína Dark Lab One Whey Sabor Baunilha 900g**  Garanta o aporte proteico da sua rotina com um excelente custo-benefício! Ideal para auxiliar no ganho de massa magra e na rec...",
-    "originalPrice": 78.0,
-    "currentPrice": 56.0,
-    "discountPercentage": 28,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/proteina-dark-lab-one-whey-em-po-sabor-baunilha-x-900g/p/MLB26212139?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8caa469a.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T01:00:25.489289+00:00",
     "likesCount": 1
   }
 ]
