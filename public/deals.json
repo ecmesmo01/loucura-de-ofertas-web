@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-94061e9d",
+    "title": "Bundle PlayStation 5 Slim Digital 825GB + Jogos",
+    "description": "🎮 **Bundle PlayStation 5 Slim Digital 825GB + Jogos**  Procurando a melhor experiência de jogo? Chegou a oportunidade de garantir seu console com preço reduzido e facilidade no pag...",
+    "originalPrice": 5049.0,
+    "currentPrice": 4748.0,
+    "discountPercentage": 6,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0H6LVH152?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-94061e9d.jpg",
+    "store": "amazon",
+    "category": "games",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-29T23:20:10.202309+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-e18d621a",
     "title": "Jaqueta Casaco Corta Vento Rock Saints Liso",
     "description": "🔥 **Jaqueta Casaco Corta Vento Rock Saints Liso**  Bateu aquele ventinho, já sabe, né? Garanta estilo e proteção com essa peça oficial da **Rock Saints** no Mercado Livre por um pr...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T18:54:12.188538+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-480ca96e",
-    "title": "Torneira Gourmet Bancada Cromada com 2 Modos de Jatos e Adaptador Saída para Filtro ou Purificador",
-    "description": "🔥 **Torneira Gourmet Bancada Cromada com 2 Modos de Jatos e Adaptador Saída para Filtro ou Purificador**  Quer dar aquela renovada na sua cozinha com muita sofisticação e praticida...",
-    "originalPrice": null,
-    "currentPrice": 54.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/torneira-gourmet-bancada-cromada-com-2-modos-de-jatos-e-adaptador-saida-para-filtro-ou-purificador/p/MLB78514868?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-480ca96e.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T18:52:56.134213+00:00",
     "likesCount": 1
   }
 ]
