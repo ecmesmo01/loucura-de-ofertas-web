@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-3a8ef416",
+    "title": "Smartphone Samsung Galaxy A17 256GB Azul",
+    "description": "🔥 **Smartphone Samsung Galaxy A17 256GB Azul**  Procurando um celular com muito espaço e excelente custo-benefício? O momento é agora! Garanta o seu com um SUPER desconto por tempo...",
+    "originalPrice": 1799.0,
+    "currentPrice": 1199.0,
+    "discountPercentage": 33,
+    "couponCode": "DOMINGO150",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FPPQ5FT4?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3a8ef416.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T22:18:07.498248+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-6af2f327",
     "title": "Soundbar 2.1 Canais JBL Cinema SB180 com Subwoofer Sem Fio Preta",
     "description": "🔥 **Soundbar 2.1 Canais JBL Cinema SB180 com Subwoofer Sem Fio Preta**  Quer transformar sua sala em um verdadeiro cinema? Com o som potente e envolvente da JBL SB180, seus filmes,...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T18:40:08.188106+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f6a9d7d5",
-    "title": "Monitor AOC 21\" 22B30HM23 FHD, 120Hz, 1MS, Preto",
-    "description": "🖥️ **Monitor AOC 21\" 22B30HM23 FHD, 120Hz, 1MS, Preto**  Procurando mais fluidez e qualidade de imagem para o seu setup? Esse monitor da AOC entrega taxa de atualização de 120Hz e...",
-    "originalPrice": null,
-    "currentPrice": 286.0,
-    "discountPercentage": null,
-    "couponCode": "DOMINGO30OFF",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FH5MQ6L5?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f6a9d7d5.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T18:40:06.584781+00:00",
     "likesCount": 1
   }
 ]
