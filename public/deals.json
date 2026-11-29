@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-4923172f",
+    "title": "Tênis Nike SB Force 58 Masculino",
+    "description": "🔥 **Tênis Nike SB Force 58 Masculino**  Estilo e durabilidade para o seu dia a dia! Garanta o seu tênis original com um super desconto por tempo limitado. 🛹  📉 De R$ 399,00 ⚡ **Por...",
+    "originalPrice": 399.0,
+    "currentPrice": 233.0,
+    "discountPercentage": 42,
+    "couponCode": "MELIHOE",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5388126802-tnis-nike-sb-force-58-masculino-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-4923172f.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T12:29:00.659283+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-d7e2d97e",
     "title": "Smartphone Motorola Moto G37 5G 128GB Azul Náutico",
     "description": "🔥 **Smartphone Motorola Moto G37 5G 128GB Azul Náutico**  Procurando um celular novo com tecnologia de ponta, bateria de longa duração e preço de ocasião? O **Moto G37 5G** chegou...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T22:07:53.296520+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-794b0bc1",
-    "title": "Smart TV 85 Polegadas QLED 4K TCL 85P8L Google TV 144Hz",
-    "description": "🔥 **Smart TV 85 Polegadas QLED 4K TCL 85P8L Google TV 144Hz**  Quer transformar sua sala em um verdadeiro cinema? Com essa tela gigante de 85 polegadas, tecnologia QLED e taxa de a...",
-    "originalPrice": 6899.0,
-    "currentPrice": 6594.0,
-    "discountPercentage": 4,
-    "couponCode": "MELINAFINAL",
-    "affiliateUrl": "https://www.mercadolivre.com.br/smart-tv-tcl-85-polegadas-qled-4k-p8l-wifi-bluetooth-google-tv-hdr10-144-hz-vrr-85p8l/p/MLB66759052?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-794b0bc1.jpg",
-    "store": "mercadolivre",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T22:06:23.128730+00:00",
     "likesCount": 1
   }
 ]
