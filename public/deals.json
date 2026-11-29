@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-5895b2f2",
+    "title": "Alfajor Dr. Peanut Sabor Leite em Pó com Whey Protein 12un 35g",
+    "description": "🍫 **Alfajor Dr. Peanut Sabor Leite em Pó com Whey Protein 12un 35g**  Para quem não abre mão de um docinho delicioso sem sair da dieta! Essa é a oportunidade perfeita para garantir...",
+    "originalPrice": 155.0,
+    "currentPrice": 74.0,
+    "discountPercentage": 52,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/alfajor-dr-peanut-sabor-leite-em-po-com-whey-protein-12un-35g/p/MLB43762774?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5895b2f2.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T17:50:04.992750+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-1eddb0e0",
     "title": "Smartwatch Samsung Galaxy Watch8 40mm BT (Branco)",
     "description": "🔥 **Smartwatch Samsung Galaxy Watch8 40mm BT (Branco)**  O queridinho da Samsung está com um preço simplesmente imperdível para garantir o seu hoje! Monitoramento de saúde avançado...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T14:48:00.988050+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f99099ff",
-    "title": "Testo Essencial - Precursor da Testosterona 60 Cápsulas",
-    "description": "🔥 **Testo Essencial - Precursor da Testosterona 60 Cápsulas**  Quer mais energia, disposição para o dia a dia e suporte para os seus treinos? Fórmula exclusiva com Feno-grego, Boro...",
-    "originalPrice": 99.0,
-    "currentPrice": 34.0,
-    "discountPercentage": 66,
-    "couponCode": "SUPERPROMO35",
-    "affiliateUrl": "https://www.mercadolivre.com.br/testo-essencial-formula-exclusiva-com-feno-grego-boro-arginina-zma-vitamina-b6-60-capsulas/p/MLB58582424?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f99099ff.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T14:46:03.444236+00:00",
     "likesCount": 1
   }
 ]
