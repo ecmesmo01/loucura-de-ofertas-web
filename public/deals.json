@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b31be7b1",
+    "title": "Whisky Johnnie Walker Blonde 750ml",
+    "description": "🔥 **Whisky Johnnie Walker Blonde 750ml**  O queridinho do momento está com um desconto absurdamente imperdível! Perfeito para preparar drinks refrescantes ou curtir com os amigos....",
+    "originalPrice": 115.0,
+    "currentPrice": 44.0,
+    "discountPercentage": 62,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B08VBXJY7P?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b31be7b1.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T16:25:57.204200+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-eb4cb6da",
     "title": "Kit 3 Shorts Masculino Bermuda Linho Vero",
     "description": "🔥 **Kit 3 Shorts Masculino Bermuda Linho Vero**  Renove seu visual com muito estilo, conforto e sofisticação! Perfeito para os dias mais quentes, garantindo um caimento impecável e...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T13:43:00.515920+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-c19f6d4f",
-    "title": "Creatina Growth Supplements Monohidratada em Pó Sem Sabor 250g",
-    "description": "💪 **Creatina Growth Supplements Monohidratada em Pó Sem Sabor 250g**  Potencialize seus treinos, aumente sua força e ganhe muito mais desempenho com um dos suplementos mais puros e...",
-    "originalPrice": 64.9,
-    "currentPrice": 39.9,
-    "discountPercentage": 39,
-    "couponCode": "FRIDAY",
-    "affiliateUrl": "https://www.mercadolivre.com.br/creatina-growth-supplements-monohidratada-em-po-sem-sabor-x-250g/p/MLB19603205?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c19f6d4f.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T13:42:58.911354+00:00",
     "likesCount": 1
   }
 ]
