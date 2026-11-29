@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-6d545c53",
+    "title": "Máquina de Acabamento e Aparador de Pelos Kemei 032 Prateado",
+    "description": "✂️ **Máquina de Acabamento e Aparador de Pelos Kemei 032 Prateado**  Quer manter o visual sempre em dia e o corte na régua sem gastar muito? Essa é a oportunidade perfeita para gar...",
+    "originalPrice": 99.0,
+    "currentPrice": 37.0,
+    "discountPercentage": 63,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/maquina-acabamento-cortar-cabelo-barba-aparador-de-pelos-itluig-tech-032/p/MLB80856827?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6d545c53.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T19:00:15.427404+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-5dac8531",
     "title": "Molho Barbecue Defumado Hellmann's Supreme Squeeze 380g",
     "description": "🔥 **Molho Barbecue Defumado Hellmann's Supreme Squeeze 380g**  O verdadeiro queridinho dos churrascos e lanches com aquele toque defumado irresistível que transforma qualquer recei...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T15:33:58.828015+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f569394b",
-    "title": "Mochila Grande Alça Reforçada Resistente Faculdade Trabalho",
-    "description": "🔥 **Mochila Grande Alça Reforçada Resistente Faculdade Trabalho**  Procurando uma mochila espaçosa, durável e com excelente custo-benefício? Esta opção é perfeita para o seu dia a...",
-    "originalPrice": 69.0,
-    "currentPrice": 28.0,
-    "discountPercentage": 59,
-    "couponCode": "OFERTAS35",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4212353409-mochila-grande-alca-reforcada-resistente-faculdade-trabalho-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f569394b.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T15:31:59.700816+00:00",
     "likesCount": 1
   }
 ]
