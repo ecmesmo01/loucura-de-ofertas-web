@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e66415dc",
+    "title": "Como aproveitar",
+    "description": "🔥 **Cupom de Desconto R$ 15 OFF em Compras na Amazon**  Aproveite essa oportunidade para economizar ainda mais em seus produtos favoritos vendidos e entregues pela Amazon!   ✨ **Co...",
+    "originalPrice": null,
+    "currentPrice": 60.0,
+    "discountPercentage": null,
+    "couponCode": "15OFFDOMINGO",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CLDRS18S?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e66415dc.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": true,
+    "installment": null,
+    "createdAt": "2026-11-29T21:33:07.838392+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-4d013134",
     "title": "Extratora Portátil WAP Spot Cleaner W3 3 em 1 127V",
     "description": "🔥 **Extratora Portátil WAP Spot Cleaner W3 3 em 1 127V**  Limpeza profunda e prática direto na sua casa com um preço simplesmente imbatível! Perfeita para remover manchas difíceis...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T18:07:03.548931+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-c8f024fe",
-    "title": "Lavadora de Alta Pressão Electrolux EWS11 1650 PSI 1400W 110V",
-    "description": "🔥 **Lavadora de Alta Pressão Electrolux EWS11 1650 PSI 1400W 110V**  Deixe sua casa, quintal e carro impecáveis com muito mais praticidade e economia de água! Essa lavadora da Elec...",
-    "originalPrice": null,
-    "currentPrice": 292.4,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DD5LLFRY?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c8f024fe.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T18:04:54.457394+00:00",
     "likesCount": 1
   }
 ]
