@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-8de221c2",
+    "title": "Kit Braé Stages Nutrition Shampoo, Condicionador, Máscara + Essential 60ml",
+    "description": "✨ **Kit Braé Stages Nutrition Shampoo, Condicionador, Máscara + Essential 60ml**  O tratamento profissional que o seu cabelo merece está com um super desconto! Garanta fios nutrido...",
+    "originalPrice": 149.0,
+    "currentPrice": 116.0,
+    "discountPercentage": 22,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/kit-brae-stages-nutrition-shampoocondmasc-essential-60ml/p/MLB50949075?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8de221c2.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T20:57:14.332044+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-be1bdca7",
     "title": "Jaqueta Corta Vento Masculino Casaco Impermeável",
     "description": "🔥 **Jaqueta Corta Vento Masculino Casaco Impermeável**  Corre que o preço despencou demais! Garanta a sua proteção contra o vento e a chuva por um valor absurdo de barato. Estoque...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T17:16:01.300152+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-ff143af7",
-    "title": "Achocolatado em Pó Nescau Lata 2,01kg",
-    "description": "🔥 **Achocolatado em Pó Nescau Lata 2,01kg**  Garanta o estoque de Nescau para a família toda com aquele preço que vale muito a pena! A embalagem econômica de 2kg rende muito mais e...",
-    "originalPrice": null,
-    "currentPrice": 32.9,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FPRGYFCL?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ff143af7.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T17:15:58.657483+00:00",
     "likesCount": 1
   }
 ]
