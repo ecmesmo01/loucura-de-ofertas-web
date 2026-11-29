@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-4a14a23c",
+    "title": "Gift Card Uber R$ 50 Digital",
+    "description": "🔥 **Gift Card Uber R$ 50 Digital**  ⚠️ **ATENÇÃO: Cupons relâmpago liberados hoje às 19h no Mercado Livre!**   Prepare seu carrinho agora mesmo para garantir os melhores descontos...",
+    "originalPrice": null,
+    "currentPrice": 50.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/uber-gift-card-r50-digital/p/MLB63220587?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-4a14a23c.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T21:35:12.333177+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-e66415dc",
     "title": "Como aproveitar",
     "description": "🔥 **Cupom de Desconto R$ 15 OFF em Compras na Amazon**  Aproveite essa oportunidade para economizar ainda mais em seus produtos favoritos vendidos e entregues pela Amazon!   ✨ **Co...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T18:09:05.397273+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-8417a81d",
-    "title": "NIVEA Desodorante Aerossol Protect & Care 150ml – Kit com 2 Unidades",
-    "description": "🔥 **NIVEA Desodorante Aerossol Protect & Care 150ml – Kit com 2 Unidades**  Cuidar da pele com proteção prolongada e aquele cuidado que você já conhece agora ficou muito mais econô...",
-    "originalPrice": null,
-    "currentPrice": 17.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B08W3H6D56?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8417a81d.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T18:07:03.548931+00:00",
     "likesCount": 1
   }
 ]
