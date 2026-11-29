@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-ea6eb062",
+    "title": "Bicicleta Spinning com Roda de Inércia de 13kg WCT Fitness Original - Preto/Amarelo",
+    "description": "🚴 **Bicicleta Spinning com Roda de Inércia de 13kg WCT Fitness Original - Preto/Amarelo**  Chegou a hora de transformar sua rotina de treinos sem sair de casa! Perfeita para quem b...",
+    "originalPrice": null,
+    "currentPrice": 854.0,
+    "discountPercentage": null,
+    "couponCode": "ESPORTES10",
+    "affiliateUrl": "https://www.mercadolivre.com.br/bicicleta-spinning-com-roda-de-inercia-de-13kg-wct-fitness-original-cor-preto-pretoamarelo/p/MLB34219371?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ea6eb062.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T19:22:10.680025+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-81414b5e",
     "title": "Filtro de Nylon Fino Coador Mel Saída Centrífuga Decantador",
     "description": "🔥 **Filtro de Nylon Fino Coador Mel Saída Centrífuga Decantador**  Garanta um mel muito mais puro e livre de impurezas! Essa peneira/filtro de alta qualidade é o acessório indispen...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T15:45:02.703047+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-babdff84",
-    "title": "Furadeira Parafusadeira a Bateria Vonder PFV120 12V Bivolt",
-    "description": "⚙️ **Furadeira Parafusadeira a Bateria Vonder PFV120 12V Bivolt**  Procurando praticidade para os seus reparos e projetos? Essa é a oportunidade perfeita para garantir uma ferramen...",
-    "originalPrice": 224.0,
-    "currentPrice": 108.0,
-    "discountPercentage": 52,
-    "couponCode": "IMPERDIVEL30",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07B2XB9D4?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-babdff84.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T15:45:01.222512+00:00",
     "likesCount": 1
   }
 ]
