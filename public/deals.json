@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-ff143af7",
+    "title": "Achocolatado em Pó Nescau Lata 2,01kg",
+    "description": "🔥 **Achocolatado em Pó Nescau Lata 2,01kg**  Garanta o estoque de Nescau para a família toda com aquele preço que vale muito a pena! A embalagem econômica de 2kg rende muito mais e...",
+    "originalPrice": null,
+    "currentPrice": 32.9,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FPRGYFCL?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ff143af7.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T17:15:58.657483+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-4b3f33d7",
     "title": "Kit 3 Unidades Pasta de Dente Oral-B 3D White Brilliant Fresh 70g",
     "description": "🪥 **Kit 3 Unidades Pasta de Dente Oral-B 3D White Brilliant Fresh 70g**  Garanta o estoque de cuidados diários com aquele preço que vale muito a pena! Deixe seu sorriso mais branco...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T14:36:00.147622+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-4563cd60",
-    "title": "Short Lupo Attack Para Esporte Fitness Compressão Original",
-    "description": "🔥 **Short Lupo Attack Para Esporte Fitness Compressão Original**  Eleve o nível dos seus treinos com o máximo de conforto, suporte e tecnologia que só a Lupo oferece! Ideal para co...",
-    "originalPrice": 119.0,
-    "currentPrice": 67.0,
-    "discountPercentage": 44,
-    "couponCode": "MODAHOJE",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4617058936-short-lupo-attack-para-esporte-fitness-compresso-original-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-4563cd60.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T14:34:58.080790+00:00",
     "likesCount": 1
   }
 ]
