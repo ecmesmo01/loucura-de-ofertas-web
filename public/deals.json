@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-67e0bd37",
+    "title": "Impressora Multifuncional Epson EcoTank Wi-Fi L4360 Frente e Verso Automático Bivolt",
+    "description": "🔥 **Impressora Multifuncional Epson EcoTank Wi-Fi L4360 Frente e Verso Automático Bivolt**  Procurando economia e alta produtividade para o seu home office ou escritório? Essa é a...",
+    "originalPrice": 1879.0,
+    "currentPrice": 1091.0,
+    "discountPercentage": 42,
+    "couponCode": "DOMINGO150",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GJ7H8WLW?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-67e0bd37.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T22:13:08.339121+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-303dd3b4",
     "title": "Lavadora de Alta Pressão Compacta WAP WL 1800 1400W 1500PSI 360L/h 220V",
     "description": "🔥 **Lavadora de Alta Pressão Compacta WAP WL 1800 1400W 1500PSI 360L/h 220V**  Deixe sua casa, calçada e carro brilhando sem esforço! Essa lavadora da WAP entrega muita potência, e...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T18:38:57.528030+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-d2081cf0",
-    "title": "Pack Ração Úmida Pedigree Sachê Carne ao Molho para Cães Adultos de Raças Pequenas - Leve 18 Pague 1",
-    "description": "🐶 **Pack Ração Úmida Pedigree Sachê Carne ao Molho para Cães Adultos de Raças Pequenas - Leve 18 Pague 15**  Olha que economia incrível para garantir o estoque de carinho e sabor p...",
-    "originalPrice": null,
-    "currentPrice": 23.0,
-    "discountPercentage": null,
-    "couponCode": "DOMINGO30OFF",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DPXSDD9R?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d2081cf0.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T18:38:56.067345+00:00",
     "likesCount": 1
   }
 ]
