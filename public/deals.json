@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-3ef86ed7",
+    "title": "Micro-ondas Panasonic 21L Branco 220V NN-ST25LWRU",
+    "description": "🔥 **Micro-ondas Panasonic 21L Branco 220V NN-ST25LWRU**  Procurando praticidade e economia na hora de preparar suas refeições? Esse modelo da Panasonic é compacto, super fácil de l...",
+    "originalPrice": null,
+    "currentPrice": 394.0,
+    "discountPercentage": null,
+    "couponCode": "DOMINGO30",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B08JNNH1HK?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3ef86ed7.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T19:58:52.314086+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-6dd399c4",
     "title": "Perfume Nautica Blue Eau de Toilette Masculino 100ml",
     "description": "🌊 **Perfume Nautica Blue Eau de Toilette Masculino 100ml**  Procurando uma fragrância marcante, fresca e com aquele preço imbatível? O clássico Nautica Blue está com um desconto fa...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T16:35:59.153348+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-af40f15e",
-    "title": "Apple iPhone 16e 128GB Preto",
-    "description": "📱 **Apple iPhone 16e 128GB Preto**  Menos de 3K em um iPhone atual? Essa é a oportunidade perfeita para você garantir o seu com um desconto gigante!   📉 De R$ 5.740 💥 **Por apenas:...",
-    "originalPrice": 5740.0,
-    "currentPrice": 2933.0,
-    "discountPercentage": 49,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DXR7GNWJ?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-af40f15e.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T16:32:51.934285+00:00",
     "likesCount": 1
   }
 ]
