@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-4d013134",
+    "title": "Extratora Portátil WAP Spot Cleaner W3 3 em 1 127V",
+    "description": "🔥 **Extratora Portátil WAP Spot Cleaner W3 3 em 1 127V**  Limpeza profunda e prática direto na sua casa com um preço simplesmente imbatível! Perfeita para remover manchas difíceis...",
+    "originalPrice": 849.0,
+    "currentPrice": 398.0,
+    "discountPercentage": 53,
+    "couponCode": "BLACK60OFF",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CH3WBKN6?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-4d013134.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T21:31:33.536628+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-a0bbb206",
     "title": "Micro-ondas Electrolux Prata 23L Efficient 220V",
     "description": "🔥 **Micro-ondas Electrolux Prata 23L Efficient 220V**  Procurando praticidade e design moderno para a sua cozinha? O Micro-ondas Efficient da Electrolux é a escolha perfeita para o...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T18:04:54.457394+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-fac13b89",
-    "title": "Secador de Cabelos Black Purple com Tourmaline 2000W Mondial",
-    "description": "🔥 **Secador de Cabelos Black Purple com Tourmaline 2000W Mondial**  Cabelos secos mais rápido e com muito mais brilho no dia a dia! Com 2000W de potência, design moderno e tecnolog...",
-    "originalPrice": 119.0,
-    "currentPrice": 88.0,
-    "discountPercentage": 26,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/secador-de-cabelos-mondial-2000w-scn-01/p/MLB18638650?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-fac13b89.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T18:04:06.140191+00:00",
     "likesCount": 1
   }
 ]
