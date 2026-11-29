@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-611c28c1",
+    "title": "Relógio Masculino Invicta Pro Diver Stratus 45 mm, Azul (40001)",
+    "description": "🔥 **Relógio Masculino Invicta Pro Diver Stratus 45 mm, Azul (40001)**  Para quem busca presença, estilo e robustez no pulso, este modelo da Invicta é a escolha perfeita. Design imp...",
+    "originalPrice": null,
+    "currentPrice": 199.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0C9XKXLPJ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-611c28c1.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T21:23:07.093938+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-18722eff",
     "title": "Climatizador de Ar 16L 127V Branco/Cinza 130W CLIN16",
     "description": "🔥 **Climatizador de Ar 16L 127V Branco/Cinza 130W CLIN16-01, Ventisol**  O calor está apertando por aí? Garanta já o seu climatizador e deixe o ambiente muito mais fresco, umidific...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T17:51:59.212346+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-5895b2f2",
-    "title": "Alfajor Dr. Peanut Sabor Leite em Pó com Whey Protein 12un 35g",
-    "description": "🍫 **Alfajor Dr. Peanut Sabor Leite em Pó com Whey Protein 12un 35g**  Para quem não abre mão de um docinho delicioso sem sair da dieta! Essa é a oportunidade perfeita para garantir...",
-    "originalPrice": 155.0,
-    "currentPrice": 74.0,
-    "discountPercentage": 52,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/alfajor-dr-peanut-sabor-leite-em-po-com-whey-protein-12un-35g/p/MLB43762774?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5895b2f2.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T17:50:04.992750+00:00",
     "likesCount": 1
   }
 ]
