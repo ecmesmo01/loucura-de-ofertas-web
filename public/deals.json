@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-da6bd01a",
+    "title": "Camisa Gola Polo Masculina Reserva Brasileira Piquet Premium",
+    "description": "🔥 **Camisa Gola Polo Masculina Reserva Brasileira Piquet Premium**  Eleve seu estilo com uma peça clássica e sofisticada! Apolo da Reserva traz o conforto do piquet premium com o t...",
+    "originalPrice": 299.0,
+    "currentPrice": 100.0,
+    "discountPercentage": 67,
+    "couponCode": "MERCADOLIVRE",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5521238731-camisa-gola-polo-masculina-reserva-brasileira-piquet-premium-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-da6bd01a.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T20:07:11.731139+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-28c6849a",
     "title": "Varal de Chão Epsilon 3 Andares Dobrável com Rodas",
     "description": "🔥 **Varal de Chão Epsilon 3 Andares Dobrável com Rodas**  Perfeito para otimizar espaço na sua lavanderia ou apartamento! Super prático, resistente e com excelente capacidade para...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T16:41:02.729619+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-0d992a78",
-    "title": "Smartphone Samsung Galaxy S26 5G 256GB",
-    "description": "🔥 **Smartphone Samsung Galaxy S26 5G 256GB**  O topo de linha da Samsung que você esperava está com um preço imperdível! Garanta o seu com tecnologia de ponta, super desempenho e m...",
-    "originalPrice": null,
-    "currentPrice": 3798.0,
-    "discountPercentage": null,
-    "couponCode": "SAMSUNG200",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GKQTCXL8?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-0d992a78.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T16:40:57.404586+00:00",
     "likesCount": 1
   }
 ]
