@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-7eb768aa",
+    "title": "Catan o Jogo - Devir",
+    "description": "🎲 **Catan o Jogo - Devir**  O clássico jogo de tabuleiro que revolucionou o mundo está com um super desconto para você garantir as melhores negociações de ovelhas, tijolos e madeir...",
+    "originalPrice": 379.0,
+    "currentPrice": 259.0,
+    "discountPercentage": 32,
+    "couponCode": "DOMINGO30",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07SPGRB71?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-7eb768aa.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-29T19:46:04.443581+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-6a5be5a0",
     "title": "Bisglicinato De Magnésio Plus Vitafor 90 Cápsulas",
     "description": "💊 **Bisglicinato De Magnésio Plus Vitafor 90 Cápsulas**  Garanta mais disposição, relaxamento muscular e saúde para o seu dia a dia com um dos melhores suplementos do mercado com u...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T16:16:59.382464+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-7c842ad3",
-    "title": "Webcam 1080p HP 320",
-    "description": "🔥 **Webcam 1080p HP 320**  Melhor preço para dar um upgrade na sua imagem em reuniões, aulas online ou transmissões!   De R$ 252,00 Por apenas: **R$ 94,00 no Pix**   💡 **Como garan...",
-    "originalPrice": 252.0,
-    "currentPrice": 94.0,
-    "discountPercentage": 63,
-    "couponCode": "25IMPERDIVEL",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B09SBNSFR5?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-7c842ad3.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T16:12:59.172446+00:00",
     "likesCount": 1
   }
 ]
