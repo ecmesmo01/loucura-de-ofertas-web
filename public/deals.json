@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e1804619",
+    "title": "Lavadora de Alta Pressão Kärcher Prática Black 1500 PSI 127V",
+    "description": "🔥 **Lavadora de Alta Pressão Kärcher Prática Black 1500 PSI 127V**  Procurando potência e economia para a limpeza do dia a dia? Essa é a oportunidade perfeita para garantir a sua c...",
+    "originalPrice": 449.0,
+    "currentPrice": 249.0,
+    "discountPercentage": 45,
+    "couponCode": "DOMINGO30",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DYQD8CN1?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e1804619.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T19:34:07.491454+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-b6406666",
     "title": "Philips Walita Fritadeira Airfryer Forno 12L",
     "description": "🔥 **Philips Walita Fritadeira Airfryer Forno 12L**  Procurando versatilidade e praticidade de verdade na sua cozinha? A queridinha do momento está com um desconto espetacular que v...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T15:52:13.385928+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-aebf5056",
-    "title": "Short Gkd Sem Costura Na Frente Zero Transparência Original",
-    "description": "🔥 **Short Gkd Sem Costura Na Frente Zero Transparência Original**  Procurando o short perfeito para treinar ou para o dia a dia com total segurança e conforto? Esse modelo é sucess...",
-    "originalPrice": 39.0,
-    "currentPrice": 22.0,
-    "discountPercentage": 44,
-    "couponCode": "SUPERDESCONTO",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-6258109596-short-gkd-sem-costura-na-frente-zero-transparncia-original-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-aebf5056.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T15:52:11.989096+00:00",
     "likesCount": 1
   }
 ]
