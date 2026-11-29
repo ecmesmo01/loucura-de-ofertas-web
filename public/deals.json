@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-dd172ef3",
+    "title": "Liquidificador Maxis L-MX",
+    "description": "🔥 **Liquidificador Maxis L-MX-01 2.2L 127V**  Praticidade e potência para a sua cozinha por um preço imbatível! Esse modelo super bem avaliado conta com jarra espaçosa de 2,2 litro...",
+    "originalPrice": 119.0,
+    "currentPrice": 69.0,
+    "discountPercentage": 42,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/liquidificador-maxis-l-mx-01-22-l-preto-e-vermelho-com-jarra-de-san/p/MLB22767153?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-dd172ef3.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T01:21:49.153880+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-62d6ff20",
     "title": "Smartphone Samsung Galaxy A57 5G 128GB 8GB RAM (Lilás)",
     "description": "📱 **Smartphone Samsung Galaxy A57 5G 128GB 8GB RAM (Lilás)**  Uma das melhores opções de custo-benefício da Samsung em super oferta! Ele entrega tela Super AMOLED de 6.7\", resistên...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T21:18:52.371654+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b8848168",
-    "title": "Carregador Universal Ultra Rápido Duo Geonav CH20PDQC Branco (20W USB-C PD / 18W USB QC)",
-    "description": "🔥 **Carregador Universal Ultra Rápido Duo Geonav CH20PDQC Branco (20W USB-C PD / 18W USB QC)**  Precisa carregar seus dispositivos com máxima velocidade e segurança? O carregador d...",
-    "originalPrice": null,
-    "currentPrice": 35.9,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B08ZBK7Q8N?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b8848168.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T21:18:51.127791+00:00",
     "likesCount": 1
   }
 ]
