@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-303ed0d4",
+    "title": "Ventilador WAP de Mesa e Parede 50cm Flow Turbo 220V",
+    "description": "🔥 **Ventilador WAP de Mesa e Parede 50cm Flow Turbo 220V**  Procurando por um fluxo de ar potente para espantar o calor de vez? Esse modelo da WAP entrega muita potência com versat...",
+    "originalPrice": 179.0,
+    "currentPrice": 149.0,
+    "discountPercentage": 17,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0BT52CP9B?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-303ed0d4.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-29T18:13:02.962648+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-493c6d23",
     "title": "Máquina de Cortar Cabelo Kemei KM",
     "description": "🔥 **Máquina de Cortar Cabelo Kemei KM-1845 Sem Fio Recarregável**  Quer garantir o visual em dia com praticidade e precisão? Essa é a oportunidade perfeita para renovar seus cortes...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T15:02:25.680590+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-815a440b",
-    "title": "Cooktop Safanelli de Vidro Preto com 2 Bocas para Gás GLP",
-    "description": "🔥 **Cooktop Safanelli de Vidro Preto com 2 Bocas para Gás GLP**  Procurando praticidade e sofisticação para a sua cozinha sem gastar uma fortuna? Esse modelo em vidro preto é compa...",
-    "originalPrice": null,
-    "currentPrice": 183.14,
-    "discountPercentage": null,
-    "couponCode": "BATEUDESCONTO",
-    "affiliateUrl": "https://www.mercadolivre.com.br/cooktop-safanelli-de-vidro-preto-com-2-bocas-para-gas-glp/p/MLB11754229?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-815a440b.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T15:02:24.270667+00:00",
     "likesCount": 1
   }
 ]
