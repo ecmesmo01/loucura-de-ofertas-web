@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-8caa469a",
+    "title": "Proteína Dark Lab One Whey Sabor Baunilha 900g",
+    "description": "🔥 **Proteína Dark Lab One Whey Sabor Baunilha 900g**  Garanta o aporte proteico da sua rotina com um excelente custo-benefício! Ideal para auxiliar no ganho de massa magra e na rec...",
+    "originalPrice": 78.0,
+    "currentPrice": 56.0,
+    "discountPercentage": 28,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/proteina-dark-lab-one-whey-em-po-sabor-baunilha-x-900g/p/MLB26212139?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8caa469a.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T01:00:25.489289+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ff8a6ec8",
     "title": "Tênis Reserva Go Horizon Social Elegante",
     "description": "👟 **Tênis Reserva Go Horizon Social Elegante**  O modelo ideal para quem busca o equilíbrio perfeito entre estilo casual, sofisticação e máximo conforto! Um tênis extremamente vers...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T21:00:50.536035+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-a69dc1b5",
-    "title": "Mercusys MC210 Câmera Segurança Wifi 2K 3MP 360° por TP-Link",
-    "description": "🔥 **Mercusys MC210 Câmera Segurança Wifi 2K 3MP 360° por TP-Link**  Sua casa mais segura e monitorada na palma da mão! Imagens em alta definição 2K, visão 360° para não perder nenh...",
-    "originalPrice": null,
-    "currentPrice": 67.42,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/mercusys-mc210-camera-seguranca-wifi-2k-3mp-360-por-tp-link/p/MLB65352564?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a69dc1b5.jpg",
-    "store": "mercadolivre",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T20:56:52.026928+00:00",
     "likesCount": 1
   }
 ]
