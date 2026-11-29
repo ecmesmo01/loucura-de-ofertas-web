@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-78ba4f84",
+    "title": "Kit 2x Gel de Limpeza Facial Principia GL",
+    "description": "✨ **Kit 2x Gel de Limpeza Facial Principia GL-01 ou GL-02**  Cuide da sua pele com o queridinho dos dermatologistas pagando muito menos! Aproveite essa super promoção para garantir...",
+    "originalPrice": 108.0,
+    "currentPrice": 55.0,
+    "discountPercentage": 49,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FJ9FTKRQ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-78ba4f84.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T20:50:08.766465+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-66089a2d",
     "title": "Kit Jogo De Ferramentas Aço Carbono Titanium 11 Peças",
     "description": "🧰 **Kit Jogo De Ferramentas Aço Carbono Titanium 11 Peças**  Essencial para ter em casa e resolver qualquer reparo rápido com praticidade! Kit completo e resistente para manutençõe...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T17:13:57.477567+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-0f045233",
-    "title": "Maionese Hellmann's Squeeze Sabor Queijo 335g",
-    "description": "🧀 **Maionese Hellmann's Squeeze Sabor Queijo 335g**  Dê um toque irresistível de queijo nos seus lanches e receitas favoritas de um jeito prático e rápido!   🔥 Por apenas: **R$ 5,7...",
-    "originalPrice": null,
-    "currentPrice": 5.7,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0G23Q9P1L?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-0f045233.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T17:12:58.226034+00:00",
     "likesCount": 1
   }
 ]
