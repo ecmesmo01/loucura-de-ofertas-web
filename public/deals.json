@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-af40f15e",
+    "title": "Apple iPhone 16e 128GB Preto",
+    "description": "📱 **Apple iPhone 16e 128GB Preto**  Menos de 3K em um iPhone atual? Essa é a oportunidade perfeita para você garantir o seu com um desconto gigante!   📉 De R$ 5.740 💥 **Por apenas:...",
+    "originalPrice": 5740.0,
+    "currentPrice": 2933.0,
+    "discountPercentage": 49,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DXR7GNWJ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-af40f15e.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T16:32:51.934285+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-2e2b7904",
     "title": "Fone de Ouvido Sem Fio TWS Philips com Cancelamento Ativo de Ruído ANC",
     "description": "🎧 **Fone de Ouvido Sem Fio TWS Philips com Cancelamento Ativo de Ruído ANC**  Procurando o melhor custo-benefício em áudio? Esse modelo da Philips entrega som de alta qualidade, co...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T13:45:32.492953+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-2e90f373",
-    "title": "Tênis Nike Air Max Alpha Trainer 6 Masculino",
-    "description": "🔥 **Tênis Nike Air Max Alpha Trainer 6 Masculino**  Procurando o tênis perfeito para treinar com máximo estilo e conforto? O queridinho da Nike está com um super desconto que você...",
-    "originalPrice": 699.0,
-    "currentPrice": 359.0,
-    "discountPercentage": 49,
-    "couponCode": "MELIHOE",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4962090958-tnis-nike-air-max-alpha-trainer-6-masculino-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2e90f373.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T13:45:02.456695+00:00",
     "likesCount": 1
   }
 ]
