@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-2ebca5a5",
+    "title": "Suplemento alimentar Whey Fort 3W Cookies & Cream 900g Vitafor",
+    "description": "🔥 **Suplemento alimentar Whey Fort 3W Cookies & Cream 900g Vitafor**  Quer elevar seus treinos com um dos melhores suplementos do mercado sem gastar uma fortuna? Aproveite essa opo...",
+    "originalPrice": 299.0,
+    "currentPrice": 173.0,
+    "discountPercentage": 42,
+    "couponCode": "MELIHOE",
+    "affiliateUrl": "https://www.mercadolivre.com.br/whey-fort-3w-cookies-cream-900g-vitafor/p/MLB26683686?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2ebca5a5.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T13:10:01.945886+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-23e7f50f",
     "title": "Parafusadeira Furadeira de Impacto a Bateria 21v 38 Bivolt 1400 Rpm com Acessorios e Maleta Tb 21pzw",
     "description": "🔥 **Parafusadeira Furadeira De Impacto A Bateria 21V 3/8 Bivolt 1400 RPM com Acessórios e Maleta TB-21PZW The Black Tools**  Procurando a ferramenta ideal para reparos, montagem de...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T22:49:53.668387+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-551bfd9e",
-    "title": "LEGO Technic Carro Ferrari SF",
-    "description": "🔥 **LEGO Technic Carro Ferrari SF-24 F1 42207 (1.361 Peças)**  Para os fãs de automobilismo e construção, este é o item definitivo para a sua coleção! Monte cada detalhe da lendári...",
-    "originalPrice": null,
-    "currentPrice": 1059.0,
-    "discountPercentage": null,
-    "couponCode": "SONHOSABADO",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DHLG5BTD?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-551bfd9e.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T22:48:51.308790+00:00",
     "likesCount": 1
   }
 ]
