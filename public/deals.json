@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-18722eff",
+    "title": "Climatizador de Ar 16L 127V Branco/Cinza 130W CLIN16",
+    "description": "🔥 **Climatizador de Ar 16L 127V Branco/Cinza 130W CLIN16-01, Ventisol**  O calor está apertando por aí? Garanta já o seu climatizador e deixe o ambiente muito mais fresco, umidific...",
+    "originalPrice": null,
+    "currentPrice": 285.0,
+    "discountPercentage": null,
+    "couponCode": "BLACK60OFF",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CCBGXKLP?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-18722eff.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T21:17:07.137522+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-76ee53e6",
     "title": "Jogo de Banho 4 Pçs Fio Cardado 100% Algodão Empire Urbano Cinza Karsten",
     "description": "🛁 **Jogo de Banho 4 Pçs Fio Cardado 100% Algodão Empire Urbano Cinza Karsten**  Renove seu banheiro com o máximo de conforto e maciez! Este jogo de banho da Karsten é confeccionado...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T17:50:04.992750+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1eddb0e0",
-    "title": "Smartwatch Samsung Galaxy Watch8 40mm BT (Branco)",
-    "description": "🔥 **Smartwatch Samsung Galaxy Watch8 40mm BT (Branco)**  O queridinho da Samsung está com um preço simplesmente imperdível para garantir o seu hoje! Monitoramento de saúde avançado...",
-    "originalPrice": 979.0,
-    "currentPrice": 843.0,
-    "discountPercentage": 14,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FDX8YCRH?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1eddb0e0.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T17:48:00.442804+00:00",
     "likesCount": 1
   }
 ]
