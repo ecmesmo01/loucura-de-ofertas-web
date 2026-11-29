@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-a221ba3b",
+    "title": "20x Ração Úmida Whiskas Sachê Carne ao Molho para Gatos Adultos 85g",
+    "description": "🐱 **20x Ração Úmida Whiskas Sachê Carne ao Molho para Gatos Adultos 85g**  Seu gatinho merece o melhor sabor e nutrição todos os dias! Garanta o estoque de sachês com aquele super...",
+    "originalPrice": 71.0,
+    "currentPrice": 35.0,
+    "discountPercentage": 51,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DPXVL7LK?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a221ba3b.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T20:42:06.991361+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-5f6f5c34",
     "title": "Nobreak Intelbras ATTIV Preto 1200VA Bivolt",
     "description": "🔥 **Nobreak Intelbras ATTIV Preto 1200VA Bivolt**  Garanta a segurança e a estabilidade dos seus equipamentos eletrônicos contra quedas de energia e oscilações da rede! Um item ind...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-29T16:55:08.014235+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-7ab006ab",
-    "title": "Bicicleta Elétrica Scooter Bikelete Mt2 500w Bateria 48v",
-    "description": "🔥 **Bicicleta Elétrica Scooter Bikelete Mt2 500w Bateria 48v**  BAIXOU MAIS! Garanta sua mobilidade urbana com muito estilo, economia e zero emissão de poluentes. Uma oportunidade...",
-    "originalPrice": 5199.0,
-    "currentPrice": 2859.0,
-    "discountPercentage": 45,
-    "couponCode": "MERCADOLIVRE",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5453920876-bicicleta-eletrica-scooter-bikelete-mt2-500w-bateria-48v-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-7ab006ab.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T16:55:06.504168+00:00",
     "likesCount": 1
   }
 ]
