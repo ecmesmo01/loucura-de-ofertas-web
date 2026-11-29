@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-f1241fb3",
+    "title": "Óculos Escuro Retangular Unissex UV400",
+    "description": "🕶️ **Óculos Escuro Retangular Unissex UV400**  Quer elevar o seu estilo sem gastar muito? O acessório que faltava para compor seus melhores looks acabou de entrar em oferta! Com pr...",
+    "originalPrice": 121.0,
+    "currentPrice": 47.0,
+    "discountPercentage": 61,
+    "couponCode": null,
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3248437720-oculos-escuro-retangular-unissex-uv400-frete-gratis-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f1241fb3.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": true,
+    "installment": null,
+    "createdAt": "2026-11-29T21:08:08.405407+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-73dc8837",
     "title": "Pré Treino Sem Cafeína Beast 300g Sabor Frutas Vermelhas",
     "description": "🔥 **Pré Treino Sem Cafeína Beast 300g Sabor Frutas Vermelhas**  Treino insano sem aceleração! Fórmula exclusiva com citrulina, beta-alanina, creatina, água de coco, arginina, tauri...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-29T17:39:59.739749+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-5c2cb749",
-    "title": "Kit Camisetas Masculinas Oversized Básica",
-    "description": "🔥 **Kit Camisetas Masculinas Oversized Básica**  Quer dar aquele upgrade no estilo com o máximo de conforto? Chegou o kit perfeito para o seu dia a dia, rolê ou treino! Com modelag...",
-    "originalPrice": 70.0,
-    "currentPrice": 35.0,
-    "discountPercentage": 50,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-2018944686-kit-camisetas-masculinas-oversized-basica-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5c2cb749.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T17:39:01.613574+00:00",
     "likesCount": 1
   }
 ]
