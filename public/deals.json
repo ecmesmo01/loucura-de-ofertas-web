@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-8db014a3",
+    "title": "Relógio Masculino Invicta de Aço Inoxidável",
+    "description": "🔥 **Relógio Masculino Invicta de Aço Inoxidável**  Elegância e robustez para o seu dia a dia. Um acessório de presença marcante que eleva qualquer visual com muito estilo.  ✨ Por a...",
+    "originalPrice": null,
+    "currentPrice": 166.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B085T72YJX?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8db014a3.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T19:03:05.814294+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-43477d45",
     "title": "Camiseta Básica Lupo Masculina Fitness Academia Confortável",
     "description": "🔥 **Camiseta Básica Lupo Masculina Fitness Academia Confortável**  Procurando o máximo de conforto e tecnologia para o seu treino? A linha Dry Fit da Lupo é a escolha perfeita para...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T15:35:12.029077+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-5b76504d",
-    "title": "Kit 3 Cuecas Masculinas Calvin Klein Low Rise Trunk Algodão",
-    "description": "🔥 **Kit 3 Cuecas Masculinas Calvin Klein Low Rise Trunk Algodão**  Atualize suas gavetas com conforto e qualidade de grife pagando muito pouco! Esse kit essencial da Calvin Klein e...",
-    "originalPrice": 149.0,
-    "currentPrice": 82.0,
-    "discountPercentage": 45,
-    "couponCode": "MODAHOJE",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-7328176034-kit-3-cuecas-masculina-calvin-klein-low-rise-trunk-algodo-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5b76504d.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T15:35:10.504720+00:00",
     "likesCount": 1
   }
 ]
