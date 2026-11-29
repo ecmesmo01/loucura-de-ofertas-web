@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1eddb0e0",
+    "title": "Smartwatch Samsung Galaxy Watch8 40mm BT (Branco)",
+    "description": "🔥 **Smartwatch Samsung Galaxy Watch8 40mm BT (Branco)**  O queridinho da Samsung está com um preço simplesmente imperdível para garantir o seu hoje! Monitoramento de saúde avançado...",
+    "originalPrice": 979.0,
+    "currentPrice": 843.0,
+    "discountPercentage": 14,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FDX8YCRH?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1eddb0e0.jpg",
+    "store": "amazon",
+    "category": "informatica",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T17:48:00.442804+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-cc8ca400",
     "title": "Kit 2 Bermudas Short Térmico com Bolso Lateral Usee Brasil",
     "description": "🔥 **Kit 2 Bermudas Short Térmico com Bolso Lateral Usee Brasil**  Procurando o máximo de conforto e praticidade para os seus treinos e corridas? Este kit conta com duas bermudas té...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T14:46:03.444236+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-a1346201",
-    "title": "Kit 2 Legging Grossa Feminina Cintura Alta Fitness Academia",
-    "description": "🔥 **Kit 2 Legging Grossa Feminina Cintura Alta Fitness Academia**  Procurando o equilíbrio perfeito entre conforto e sustentação para seus treinos ou para o dia a dia? Garanta agor...",
-    "originalPrice": 65.0,
-    "currentPrice": 39.0,
-    "discountPercentage": 40,
-    "couponCode": "MLCOMPRANDO",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4258109581-kit-2-legging-grossa-feminina-cintura-alta-fitness-academia-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a1346201.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T14:46:01.778293+00:00",
     "likesCount": 1
   }
 ]
