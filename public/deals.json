@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-8e10efb7",
+    "title": "Cooktop 4 Bocas de Indução Electrolux Experience com Unicook e Timer (IE60P)",
+    "description": "🔥 **Cooktop 4 Bocas de Indução Electrolux Experience com Unicook e Timer (IE60P)**  Modernidade, segurança e precisão para a sua cozinha! O cooktop por indução da Electrolux entreg...",
+    "originalPrice": null,
+    "currentPrice": 1999.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B082FQD17H?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8e10efb7.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T00:36:20.219645+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-8af31299",
     "title": "Kit 6 Pares Meias Zhamaro Algodão Cano Longo Atoalhada",
     "description": "🔥 **Kit 6 Pares Meias Zhamaro Algodão Cano Longo Atoalhada**  Renove suas gavetas com conforto e qualidade! Garanta seu kit com um super desconto por tempo limitado.  💰 De R$ 129,0...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T20:16:51.752636+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f58b3d2a",
-    "title": "Conjunto Moletom Masculino com Casaco com Capuz e Calças",
-    "description": "🔥 **Conjunto Moletom Masculino com Casaco com Capuz e Calças**  Chegou a hora de garantir seu conforto e estilo para os dias mais frios com aquele precinho que a gente ama! Um conj...",
-    "originalPrice": 198.0,
-    "currentPrice": 56.0,
-    "discountPercentage": 72,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-6628276288-conjunto-moletom-masculinoincluir-casaco-com-capuz-e-calcas-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f58b3d2a.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T20:16:26.930539+00:00",
     "likesCount": 1
   }
 ]
