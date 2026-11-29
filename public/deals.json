@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-2a04f57b",
+    "title": "Perfume Masculino Homme Eau de Toilette 200ml Joop!",
+    "description": "🔥 **Perfume Masculino Homme Eau de Toilette 200ml Joop!**  Procurando aquela fragrância marcante, de alta fixação e com um tamanho gigante que dura muito? O clássico **Joop! Homme*...",
+    "originalPrice": 469.0,
+    "currentPrice": 160.0,
+    "discountPercentage": 66,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/perfume-masculino-homme-eau-de-toilette-200ml-joop/p/MLB6165848?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2a04f57b.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T20:36:10.718516+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-c4f5a198",
     "title": "Booster Firmador Celimax Retinal Shot Tightening 15ml",
     "description": "✨ **Booster Firmador Celimax Retinal Shot Tightening 15ml**  O segredo das coreanas para uma pele incrivelmente firme e rejuvenescida agora com um desconto absurdo!   📉 De R$ 169,0...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T16:51:09.120943+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-85f61517",
-    "title": "Kit Tênis Feminino Academia + Relógio Digital LED + Meia",
-    "description": "🔥 **Kit Tênis Feminino Academia + Relógio Digital LED + Meia**  Procurando o combo perfeito para dar aquele gás nos treinos com estilo e economia? Esse kit completo traz tudo o que...",
-    "originalPrice": 119.9,
-    "currentPrice": 96.52,
-    "discountPercentage": 19,
-    "couponCode": "MERCADOLIVRE",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3193016334-kit-tenis-feminino-academia-relogio-digital-led-meia-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-85f61517.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T16:51:07.722365+00:00",
     "likesCount": 1
   }
 ]
