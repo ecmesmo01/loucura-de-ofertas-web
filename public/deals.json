@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-785bbae1",
+    "title": "Controle sem fio Sony PlayStation DualSense Starlight Blue",
+    "description": "🎮 **Controle sem fio Sony PlayStation DualSense Starlight Blue**  Procurando aquele upgrade na sua jogatina com muito estilo? Essa é a hora! O DualSense na cor Starlight Blue está...",
+    "originalPrice": 499.0,
+    "currentPrice": 332.0,
+    "discountPercentage": 33,
+    "couponCode": "CCOMELI",
+    "affiliateUrl": "https://www.mercadolivre.com.br/controle-sem-fio-sony-playstation-dualsense-starlight-blue/p/MLB26783200?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-785bbae1.jpg",
+    "store": "mercadolivre",
+    "category": "games",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T13:03:24.667481+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-f70a0988",
     "title": "Jogo de Toalhas 4 Pcs Fio Cardado 100% Algodão Bosco Karsten Cinza Bosco",
     "description": "🔥 **Jogo de Toalhas 4 Pcs Fio Cardado 100% Algodão Bosco Karsten Cinza Bosco**  Renove o seu banheiro com muito conforto e qualidade! Esse jogo da Karsten é 100% algodão, super mac...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T22:36:20.606657+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-02c3b358",
-    "title": "Fone de Ouvido Samsung Galaxy Buds3 FE com Galaxy AI - Preto",
-    "description": "🔥 **Fone de Ouvido Samsung Galaxy Buds3 FE com Galaxy AI - Preto**  O som inteligente e potente que você esperava acabou de entrar em oferta! Desfrute de áudio imersivo, cancelamen...",
-    "originalPrice": null,
-    "currentPrice": 488.0,
-    "discountPercentage": null,
-    "couponCode": "SONHOSABADO",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FSGL8YCN?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-02c3b358.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T22:28:01.642628+00:00",
     "likesCount": 1
   }
 ]
