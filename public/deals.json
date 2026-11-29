@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-2e784720",
+    "title": "Creatina Monohidratada 100% Pura 3VS Nutrition 300g",
+    "description": "💪 **Creatina Monohidratada 100% Pura 3VS Nutrition 300g**  Oportunidade absurda para garantir o seu estoque! Creatina 100% pura da loja oficial direto no Mercado Livre com um desco...",
+    "originalPrice": null,
+    "currentPrice": 89.0,
+    "discountPercentage": null,
+    "couponCode": "OFERTAS35",
+    "affiliateUrl": "https://www.mercadolivre.com.br/creatina-monohidratada-300g-100-pura-3vs-nutrition/p/MLB22463592?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2e784720.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T15:25:06.295036+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-09322e7e",
     "title": "Cafeina Caffeine Army Supercoffee Classic Size em Po Sabor Lajotinha X 380g",
     "description": "🔥 **SuperCoffee Classic Sabor Lajotinha 380g Caffeine Army**  Quer mais energia, foco e alta performance na sua rotina? O queridinho do momento está com um super desconto para você...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T11:07:00.534145+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1887e5d4",
-    "title": "Cadeira de Escritório Diretor Jadel Preta Healer",
-    "description": "🔥 **Cadeira de Escritório Diretor Jadel Preta Healer**  Trabalhe ou estude com muito mais conforto e ergonomia! Renove seu espaço com essa super oferta de Black Friday.  ~De R$ 359...",
-    "originalPrice": 359.0,
-    "currentPrice": 199.4,
-    "discountPercentage": 44,
-    "couponCode": "MERCADOLIVRE",
-    "affiliateUrl": "https://www.mercadolivre.com.br/cadeira-de-escritorio-diretor-jadel-preta-healer/p/MLB22857151?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1887e5d4.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-29T11:06:13.471235+00:00",
     "likesCount": 1
   }
 ]
