@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1be33c67",
+    "title": "Micro-ondas 20L Branco MasterCook Midea 220V",
+    "description": "🔥 **Micro-ondas 20L Branco MasterCook Midea 220V**  Procurando praticidade para o seu dia a dia na cozinha? Esse modelo da Midea conta com excelente capacidade, design moderno na c...",
+    "originalPrice": null,
+    "currentPrice": 283.0,
+    "discountPercentage": null,
+    "couponCode": "BLACK60OFF",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FGZH1DJS?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1be33c67.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T21:10:07.032777+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-f1241fb3",
     "title": "Óculos Escuro Retangular Unissex UV400",
     "description": "🕶️ **Óculos Escuro Retangular Unissex UV400**  Quer elevar o seu estilo sem gastar muito? O acessório que faltava para compor seus melhores looks acabou de entrar em oferta! Com pr...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-29T17:40:49.915756+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-030f09ee",
-    "title": "Air Fryer Philco Visor Glass Redstone 1800W 9,5L",
-    "description": "🔥 **Air Fryer Philco Visor Glass Redstone 1800W 9,5L**  Quer praticidade de sobra na cozinha? Essa Air Fryer gigante da Philco tem capacidade de 9,5 litros, visor iluminado para vo...",
-    "originalPrice": 503.0,
-    "currentPrice": 314.0,
-    "discountPercentage": 38,
-    "couponCode": "IMPERDIVEL30",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GHZ4VBHD?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-030f09ee.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-29T17:39:59.739749+00:00",
     "likesCount": 1
   }
 ]
