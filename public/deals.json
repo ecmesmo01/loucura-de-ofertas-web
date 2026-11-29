@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-747e09f5",
+    "title": "Caixa com 12 Unidades Barra de Proteína Integralmédica Crisp Bar Cookies 30g",
+    "description": "🔥 **Caixa com 12 Unidades Barra de Proteína Integralmédica Crisp Bar Cookies 30g**  A sobremesa perfeita e saudável para o seu dia a dia ficou muito mais barata! Garanta seu kit co...",
+    "originalPrice": 89.0,
+    "currentPrice": 41.0,
+    "discountPercentage": 54,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07G815MDJ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-747e09f5.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T17:34:04.917167+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-0455e255",
     "title": "Camiseta Básica Masculina Algodão Lisa Malha Peruana Premium",
     "description": "🔥 **Camiseta Básica Masculina Algodão Lisa Malha Peruana Premium**  Estilo, conforto e qualidade premium com um super desconto que você nunca viu! Renove seu guarda-roupa com peças...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T14:39:00.841581+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-80c4b148",
-    "title": "Monitor Gamer LG 24\" IPS 144Hz 1ms",
-    "description": "🔥 **Monitor Gamer LG 24\" IPS 144Hz 1ms**  Quer dar aquele gás no seu setup com fluidez de sobra e cores incríveis? Esse monitor da LG entrega tudo o que você precisa para jogar e t...",
-    "originalPrice": null,
-    "currentPrice": 424.15,
-    "discountPercentage": null,
-    "couponCode": "CUPOMAMAZON",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0HCVW2HPS?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-80c4b148.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T14:39:00.045863+00:00",
     "likesCount": 1
   }
 ]
