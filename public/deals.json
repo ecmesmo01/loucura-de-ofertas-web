@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-2f5c6d06",
+    "title": "Mochila Grande Tática Militar Impermeável Reforçada 50 Litros",
+    "description": "🔥 **Mochila Grande Tática Militar Impermeável Reforçada 50 Litros**  Procurando espaço, resistência e durabilidade para suas trilhas, viagens ou camping? Essa mochila de 50L aguent...",
+    "originalPrice": 189.0,
+    "currentPrice": 68.0,
+    "discountPercentage": 64,
+    "couponCode": "MODAHOJE",
+    "affiliateUrl": "https://www.mercadolivre.com.br/mochila-grande-tatica-militar-impermeavel-reforcada-50-litros-de-trilhas-viagens-camping-cor-verde/p/MLB70652968?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2f5c6d06.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T14:29:02.673952+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-4fcff420",
     "title": "Kit 4 Shorts Rock Saints 2 em 1 Masculino Preto",
     "description": "🔥 **Kit 4 Shorts Rock Saints 2 em 1 Masculino Preto**  Aproveite essa super oportunidade com cupom de desconto aplicado!   💰 De R$ 8,00 por Apenas: R$ 1,72 🏷️ Cupons aplicáveis: `7...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T00:04:54.927502+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-650f8519",
-    "title": "Novo Amazon Kindle 16GB - Roxo Ube (Modelo Mais Recente)",
-    "description": "📚 **Novo Amazon Kindle 16GB - Roxo Ube (Modelo Mais Recente)**  Procurando a leitura perfeita para qualquer lugar? O novo Kindle está ainda mais fino, leve e rápido, com uma tela a...",
-    "originalPrice": null,
-    "currentPrice": 709.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0G4SMGD8C?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-650f8519.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-29T00:03:51.723965+00:00",
     "likesCount": 1
   }
 ]
