@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e7391dd2",
+    "title": "Micro-ondas Electrolux Efficient 34L 220V",
+    "description": "🔥 **Micro-ondas Electrolux Efficient 34L 220V**  Procurando mais praticidade e espaço para a sua cozinha? Esse modelo da Electrolux é completo, moderno e vai facilitar o seu dia a...",
+    "originalPrice": 759.0,
+    "currentPrice": 539.0,
+    "discountPercentage": 29,
+    "couponCode": "DOMINGO30",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07CGFC3MG?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e7391dd2.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T20:14:09.878850+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-b34b7220",
     "title": "Biscoito Pedigree Biscrok Para Cães Adultos Raças Grandes 1Kg",
     "description": "🐶 **Biscoito Pedigree Biscrok Para Cães Adultos Raças Grandes 1Kg**  Quer ver seu doguinho feliz e ainda economizar muito? Esse pacotão de 1kg é perfeito para garantir o petisco fa...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T16:46:09.192461+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b84b4269",
-    "title": "Sabão Líquido Brilhante Limpeza Total 3L",
-    "description": "🔥 **Sabão Líquido Brilhante Limpeza Total 3L** / **Sabão Líquido Brilhante Perfume e Cuidado Extraordinário 3L**  Menor preço histórico garantido para você abastecer a dispensa com...",
-    "originalPrice": 39.0,
-    "currentPrice": 19.0,
-    "discountPercentage": 51,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07DTN9W36?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b84b4269.jpg",
-    "store": "amazon",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T16:42:59.956286+00:00",
     "likesCount": 1
   }
 ]
