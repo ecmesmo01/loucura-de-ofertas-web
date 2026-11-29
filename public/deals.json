@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-fac13b89",
+    "title": "Secador de Cabelos Black Purple com Tourmaline 2000W Mondial",
+    "description": "🔥 **Secador de Cabelos Black Purple com Tourmaline 2000W Mondial**  Cabelos secos mais rápido e com muito mais brilho no dia a dia! Com 2000W de potência, design moderno e tecnolog...",
+    "originalPrice": 119.0,
+    "currentPrice": 88.0,
+    "discountPercentage": 26,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/secador-de-cabelos-mondial-2000w-scn-01/p/MLB18638650?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-fac13b89.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T18:04:06.140191+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-13faf1c2",
     "title": "Caixa de Som Bluetooth INOVA 5.4 12H RGB IPX6",
     "description": "🎵 **Caixa de Som Bluetooth INOVA 5.4 12H RGB IPX6**  Procurando uma experiência sonora potente e cheia de estilo para acompanhar você em qualquer lugar? Esta caixa de som da INOVA...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T14:54:24.154109+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-0c3328e5",
-    "title": "Mala de Viagem Pequena 10kg para Cabine de Avião (55x35x23)",
-    "description": "🧳 **Mala de Viagem Pequena 10kg para Cabine de Avião (55x35x23)**  Vai viajar e precisa de uma mala prática, resistente e que passe sem problemas na cabine? Encontramos o modelo pe...",
-    "originalPrice": 281.0,
-    "currentPrice": 117.0,
-    "discountPercentage": 58,
-    "couponCode": "MODAHOJE",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5743752222-mala-de-viagem-pequena-55x35x23-para-levar-na-cabine-avio-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-0c3328e5.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T14:49:01.647941+00:00",
     "likesCount": 1
   }
 ]
