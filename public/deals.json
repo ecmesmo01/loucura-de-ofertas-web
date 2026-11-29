@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-ea8fbcaa",
+    "title": "Smart TV LG NANO UHD AI 4K 55\" NanoCell 55NANO85 (Modelo 2026)",
+    "description": "🔥 **Smart TV LG NANO UHD AI 4K 55\" NanoCell 55NANO85 (Modelo 2026)**  Quer transformar sua sala em um verdadeiro cinema com imagens cristalinas e cores impressionantes? Essa é a op...",
+    "originalPrice": null,
+    "currentPrice": 2317.05,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0H5FY21W9?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ea8fbcaa.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T00:42:50.190821+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-22b6a6f2",
     "title": "Smart TV Philco 58\" P58Vik 4K UHD LED Roku Dolby Audio Wi-Fi HDR10",
     "description": "🔥 **Smart TV Philco 58\" P58Vik 4K UHD LED Roku Dolby Audio Wi-Fi HDR10**  Quer transformar a sua sala em um verdadeiro cinema? Com 58 polegadas, essa TV entrega uma imagem impecáve...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T20:20:51.442527+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-e60daad9",
-    "title": "Suplemento em Pó Darkness Pré-Treino Évora Sabor Laranja 300g",
-    "description": "🔥 **Suplemento em Pó Darkness Pré-Treino Évora Sabor Laranja 300g**  Quer dar aquele gás extra nos seus treinos e alcançar seus objetivos muito mais rápido? O Pré-Treino Évora da D...",
-    "originalPrice": null,
-    "currentPrice": 79.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/suplemento-em-po-darkness-pre-treino-evora-sabor-laranja-x-300g/p/MLB52963289?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e60daad9.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T20:20:49.588951+00:00",
     "likesCount": 1
   }
 ]
