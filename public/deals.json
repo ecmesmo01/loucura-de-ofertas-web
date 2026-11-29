@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b293a9f6",
+    "title": "Fritadeira Airfryer Philips Walita Série 1000 XL 6,2L Preta 220V",
+    "description": "🔥 **Fritadeira Airfryer Philips Walita Série 1000 XL 6,2L Preta 220V**  Procurando o melhor para a sua cozinha? A queridinha do momento está com um desconto surreal para você garan...",
+    "originalPrice": 549.0,
+    "currentPrice": 248.0,
+    "discountPercentage": 55,
+    "couponCode": "DOMINGO30",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0D98VXWXB?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b293a9f6.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T19:28:27.849120+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ea6eb062",
     "title": "Bicicleta Spinning com Roda de Inércia de 13kg WCT Fitness Original - Preto/Amarelo",
     "description": "🚴 **Bicicleta Spinning com Roda de Inércia de 13kg WCT Fitness Original - Preto/Amarelo**  Chegou a hora de transformar sua rotina de treinos sem sair de casa! Perfeita para quem b...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T15:51:08.835024+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-6b235898",
-    "title": "Testo Essencial Fórmula Exclusiva com Feno-Grego Boro Arginina ZMA Vitamina B6 60 Cápsulas",
-    "description": "🔥 **Testo Essencial Fórmula Exclusiva com Feno-Grego Boro Arginina ZMA Vitamina B6 60 Cápsulas**  Quer dar um gás nos seus treinos e na sua rotina com um suplemento completo? O **T...",
-    "originalPrice": null,
-    "currentPrice": 31.0,
-    "discountPercentage": null,
-    "couponCode": "SUPERPROMO35",
-    "affiliateUrl": "https://www.mercadolivre.com.br/testo-essencial-formula-exclusiva-com-feno-grego-boro-arginina-zma-vitamina-b6-60-capsulas/p/MLB58582424?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6b235898.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T15:45:02.703047+00:00",
     "likesCount": 1
   }
 ]
