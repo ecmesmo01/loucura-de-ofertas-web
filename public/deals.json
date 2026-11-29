@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-3ea1d832",
+    "title": "Barbie Casa dos Sonhos, Casa de Bonecas, 3+ Anos",
+    "description": "✨ **Barbie Casa dos Sonhos, Casa de Bonecas, 3+ Anos**  A mansão mais famosa do mundo está com um super desconto para fazer a alegria da garotada! Com três andares, escorregador, á...",
+    "originalPrice": null,
+    "currentPrice": 679.99,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0H1T7241Z?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3ea1d832.jpg",
+    "store": "amazon",
+    "category": "games",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T00:45:51.195348+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ea8fbcaa",
     "title": "Smart TV LG NANO UHD AI 4K 55\" NanoCell 55NANO85 (Modelo 2026)",
     "description": "🔥 **Smart TV LG NANO UHD AI 4K 55\" NanoCell 55NANO85 (Modelo 2026)**  Quer transformar sua sala em um verdadeiro cinema com imagens cristalinas e cores impressionantes? Essa é a op...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T20:23:50.572736+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-bc33d386",
-    "title": "Tênis Puma RBD Game Low",
-    "description": "🔥 **Tênis Puma RBD Game Low**  Estilo esportivo e casual para o seu dia a dia com a qualidade Puma! Garanta o seu com um super desconto direto na Loja Oficial.  💰 De R$ 399,00 por...",
-    "originalPrice": 399.0,
-    "currentPrice": 227.0,
-    "discountPercentage": 43,
-    "couponCode": "BLACKFRIDAY",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5365327772-tnis-rbd-game-low-puma-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-bc33d386.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T20:20:51.442527+00:00",
     "likesCount": 1
   }
 ]
