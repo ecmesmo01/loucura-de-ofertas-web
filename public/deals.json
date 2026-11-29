@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-af86a272",
+    "title": "Apple iPhone 16e 128GB - Preto",
+    "description": "📱 **Apple iPhone 16e 128GB - Preto**  O novo lançamento da Apple com desempenho surpreendente, câmeras incríveis e a eficiência que você precisa para o dia a dia! Oportunidade espe...",
+    "originalPrice": null,
+    "currentPrice": 2933.1,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DXR7GNWJ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-af86a272.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T01:04:33.739606+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-d1551730",
     "title": "Smartphone Motorola Razr 60 256GB 12GB RAM Tela Dobrável - Azul Marinho",
     "description": "📱 **Smartphone Motorola Razr 60 256GB 12GB RAM Tela Dobrável - Azul Marinho**  O dobrável dos seus sonhos por um preço inacreditável! Um smartphone super estiloso que combina telas...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-28T21:04:52.463459+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-d099ec46",
-    "title": "Sabonete Francis Brasilidades Manga Rosa 80g com 6 Unidades",
-    "description": "🌸 **Sabonete Francis Brasilidades Manga Rosa 80g com 6 Unidades**  Deixe seu banho ainda mais perfumado e relaxante com a fragrância marcante da manga rosa! Leve o kit com 6 unidad...",
-    "originalPrice": 23.9,
-    "currentPrice": 16.69,
-    "discountPercentage": 30,
-    "couponCode": "MERCADOLIVRE",
-    "affiliateUrl": "https://www.mercadolivre.com.br/sabonete-francis-brasilidades-manga-rosa-80g-com-6-unidades/p/MLB31048426?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d099ec46.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T21:03:51.260690+00:00",
     "likesCount": 1
   }
 ]
