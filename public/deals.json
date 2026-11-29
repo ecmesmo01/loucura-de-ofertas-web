@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-c8f024fe",
+    "title": "Lavadora de Alta Pressão Electrolux EWS11 1650 PSI 1400W 110V",
+    "description": "🔥 **Lavadora de Alta Pressão Electrolux EWS11 1650 PSI 1400W 110V**  Deixe sua casa, quintal e carro impecáveis com muito mais praticidade e economia de água! Essa lavadora da Elec...",
+    "originalPrice": null,
+    "currentPrice": 292.4,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DD5LLFRY?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c8f024fe.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T18:04:54.457394+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-fac13b89",
     "title": "Secador de Cabelos Black Purple com Tourmaline 2000W Mondial",
     "description": "🔥 **Secador de Cabelos Black Purple com Tourmaline 2000W Mondial**  Cabelos secos mais rápido e com muito mais brilho no dia a dia! Com 2000W de potência, design moderno e tecnolog...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T14:59:21.525003+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-063b506f",
-    "title": "Kit Com 4 Cuecas Boxer Microfibra Mash Sem Costura",
-    "description": "🔥 **Kit Com 4 Cuecas Boxer Microfibra Mash Sem Costura**  Chegou a hora de renovar as gavetas com o máximo de conforto! Leve este kit premium da Mash com um super desconto por temp...",
-    "originalPrice": 154.0,
-    "currentPrice": 53.0,
-    "discountPercentage": 66,
-    "couponCode": "MODAHOJE",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5186402308-kit-com-4-cuecas-boxer-microfibra-mash-box-sem-costura-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-063b506f.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T14:54:24.154109+00:00",
     "likesCount": 1
   }
 ]
