@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-66f685c5",
+    "title": "apenas R$ 48,00",
+    "description": "🔥 **Filtro de Linha PowerCube Multiplicador 4 Tomadas Bivolt com 2 Portas USB 2.4A Disjuntor Integrado de 10A**  Organize seus cabos e proteja seus eletrônicos de forma prática e m...",
+    "originalPrice": 147.0,
+    "currentPrice": 48.0,
+    "discountPercentage": 67,
+    "couponCode": "25IMPERDIVEL",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B077719JMJ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-66f685c5.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T16:05:58.212711+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-f2201460",
     "title": "Kit Sortido 10 Peças Roupas Infantil Menino Verão 5 Conjuntos",
     "description": "🔥 **Kit Sortido 10 Peças Roupas Infantil Menino Verão 5 Conjuntos**  Renove o guarda-roupa dos pequenos gastando super pouco! Aproveite essa super oferta para garantir looks fresqu...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T13:11:05.716192+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-a9d6d824",
-    "title": "Kit 2 Sutiã Top Alça Fina Regulável Com Bojo Poliamida",
-    "description": "🔥 **Kit 2 Sutiã Top Alça Fina Regulável Com Bojo Poliamida**  Procurando conforto e sustentação para o dia a dia? Esse kit é perfeito para garantir máxima maciez e versatilidade na...",
-    "originalPrice": 69.0,
-    "currentPrice": 28.0,
-    "discountPercentage": 59,
-    "couponCode": "SUPERDESCONTO",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4571576135-kit-2-suti-top-alca-fina-regulavel-com-bojo-poliamida-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a9d6d824.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T13:11:02.464935+00:00",
     "likesCount": 1
   }
 ]
