@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-4fbb153c",
+    "title": "Máquina De Lavar Branca Consul 12kg Com Dosagem Econômica E Cor Branco 110v",
+    "description": "🔥 **Máquina De Lavar Branca Consul 12kg Com Dosagem Econômica E Cor Branco 110v**  Suas roupas limpas e cuidadas com muito mais praticidade e economia no dia a dia! Essa é a oportu...",
+    "originalPrice": 1900.0,
+    "currentPrice": 1529.0,
+    "discountPercentage": 20,
+    "couponCode": "MERCADOLIVRE",
+    "affiliateUrl": "https://www.mercadolivre.com.br/maquina-de-lavar-branca-consul-12kg-com-dosagem-economica-e-cor-branco-110v/p/MLB59322248?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-4fbb153c.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-29T11:15:30.735176+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-c13ea05a",
     "title": "Jogo De Panelas Indução Antiaderente Cerâmica 10 Peças PPG PFOA Free Baunilha",
     "description": "🍳 **Jogo De Panelas Indução Antiaderente Cerâmica 10 Peças PPG PFOA Free Baunilha**  Renove sua cozinha com elegância, praticidade e muita sofisticação! Este jogo completo conta co...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-28T21:41:53.816921+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-6f26e807",
-    "title": "Perfume Nautica For Her Jasmine Coast Eau de Parfum Feminino 50ml",
-    "description": "✨ **Perfume Nautica For Her Jasmine Coast Eau de Parfum Feminino 50ml**  Procurando uma fragrância feminina refrescante, sofisticada e perfeita para o dia a dia? O Nautica Jasmine...",
-    "originalPrice": 229.0,
-    "currentPrice": 77.0,
-    "discountPercentage": 66,
-    "couponCode": "MELINAFINAL",
-    "affiliateUrl": "https://www.mercadolivre.com.br/perfume-nautica-for-her-jasmine-coast-eau-de-parfum-feminino-50ml/p/MLB54151700?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6f26e807.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T21:40:25.536130+00:00",
     "likesCount": 1
   }
 ]
