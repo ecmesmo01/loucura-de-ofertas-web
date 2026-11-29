@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-a017f87b",
+    "title": "OMO Sabão Em Pó Todo Ciclo 4Kg",
+    "description": "🧼 **OMO Sabão Em Pó Todo Ciclo 4Kg**  Chega de sofrer na hora de lavar as roupas! Garanta o sabão em pó queridinho da sua lavanderia com um super desconto para economizar de verdad...",
+    "originalPrice": 54.18,
+    "currentPrice": 43.84,
+    "discountPercentage": 19,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0HD2T6BZZ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a017f87b.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T20:39:07.125048+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-2a04f57b",
     "title": "Perfume Masculino Homme Eau de Toilette 200ml Joop!",
     "description": "🔥 **Perfume Masculino Homme Eau de Toilette 200ml Joop!**  Procurando aquela fragrância marcante, de alta fixação e com um tamanho gigante que dura muito? O clássico **Joop! Homme*...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-29T16:52:00.924150+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-24d535a6",
-    "title": "Fone De Ouvido Jbl Wave Buds 2 Cancell Ruido Cor Branco",
-    "description": "🔥 **Fone De Ouvido Jbl Wave Buds 2 Cancell Ruido Cor Branco**  Procurando o som perfeito com isolamento de verdade? O **Jbl Wave Buds 2** na cor branca chegou com um super desconto...",
-    "originalPrice": 388.78,
-    "currentPrice": 346.01,
-    "discountPercentage": 11,
-    "couponCode": "ESTOQUE",
-    "affiliateUrl": "https://www.mercadolivre.com.br/fone-de-ouvido-jbl-wave-buds-2-cancell-ruido-cor-branco/p/MLB50169006?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-24d535a6.jpg",
-    "store": "mercadolivre",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T16:51:09.120943+00:00",
     "likesCount": 1
   }
 ]
