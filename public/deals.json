@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-5b5f87d2",
+    "title": "Lavadora de Alta Pressão Electrolux PowerWash 1850PSI 1500W",
+    "description": "💧 **Lavadora de Alta Pressão Electrolux PowerWash 1850PSI 1500W**  Procurando potência e economia de água na hora da limpeza? Essa é a sua chance! A PowerWash da Electrolux entrega...",
+    "originalPrice": 599.0,
+    "currentPrice": 348.0,
+    "discountPercentage": 42,
+    "couponCode": "DOMINGO30",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DD5C5MJZ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5b5f87d2.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T19:39:43.109295+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-03c183d5",
     "title": "Purificador de Água Electrolux PE15P, Gelada, Fria e Natural",
     "description": "🔥 **Purificador de Água Electrolux PE15P, Gelada, Fria e Natural**  Tenha água pura, fresquinha e na temperatura ideal direto na sua casa a qualquer momento do dia! Com o design mo...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-29T15:59:58.754918+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-820393b8",
-    "title": "Parafusadeira Recarregável Mondial 4,8V Bivolt - FPF",
-    "description": "🛠️ **Parafusadeira Recarregável Mondial 4,8V Bivolt - FPF-05**  Menos de 50 conto nessa ferramenta essencial para o dia a dia! Prática, sem fio e bivolt, perfeita para pequenos rep...",
-    "originalPrice": 129.0,
-    "currentPrice": 49.0,
-    "discountPercentage": 62,
-    "couponCode": "IMPERDIVEL30",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B076MFFR5Y?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-820393b8.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T15:56:58.102553+00:00",
     "likesCount": 1
   }
 ]
