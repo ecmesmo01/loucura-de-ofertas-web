@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-c8d109ca",
+    "title": "SSD M.2 NVMe 512GB Western Digital SN740 Gen4 PCIe",
+    "description": "🔥 **SSD M.2 NVMe 512GB Western Digital SN740 Gen4 PCIe**  Dê um upgrade de respeito na sua máquina! Esse SSD de altíssimo desempenho da Western Digital garante carregamentos instan...",
+    "originalPrice": null,
+    "currentPrice": 332.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CKRX3WDH?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c8d109ca.jpg",
+    "store": "amazon",
+    "category": "informatica",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T23:03:08.988833+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-a9f8cf68",
     "title": "Óculos Esportivo Pace Premium Proteção UV400 Baixa Ciclismo",
     "description": "🔥 **Óculos Esportivo Pace Premium Proteção UV400 Baixa Ciclismo**  Garanta máxima proteção e estilo para o seu pedal com o modelo ideal para ciclistas exigentes! Aproveite o precin...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-29T18:49:05.361024+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-bba37697",
-    "title": "Air Cooler DeepCool AK400 GamerStorm (ou compatível)",
-    "description": "🔥 **Air Cooler DeepCool AK400 GamerStorm (ou compatível)**  Procurando a temperatura ideal para manter o seu setup gamer rodando no máximo desempenho e sem travamentos? Esse cooler...",
-    "originalPrice": null,
-    "currentPrice": 126.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0G5RDXV7N?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-bba37697.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T18:48:07.520629+00:00",
     "likesCount": 1
   }
 ]
