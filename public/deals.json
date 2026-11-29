@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-8159286c",
+    "title": "Cafeteira Espresso e Multibebida 3 Corações Passione 127V",
+    "description": "☕ **Cafeteira Espresso e Multibebida 3 Corações Passione 127V**  Sua rotina merece a praticidade de cafés expressos perfeitos, bebidas cremosas e chás ao toque de um botão! Modelo...",
+    "originalPrice": 499.0,
+    "currentPrice": 287.0,
+    "discountPercentage": 42,
+    "couponCode": "MELINAFINAL",
+    "affiliateUrl": "https://www.mercadolivre.com.br/cafeteira-passione-automatica-multipressao-tres-coracoes-preto-brilhante/p/MLB18025158?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8159286c.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T01:32:01.938774+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ed08144e",
     "title": "Caixa de Som Speaker Philco Connection Bluetooth V.5.3 50W PBS56",
     "description": "🔊 **Caixa de Som Speaker Philco Connection Bluetooth V.5.3 50W PBS56**  Garanta um som potente de 50W com alta fidelidade sonora e conexão Bluetooth 5.3 super estável. Perfeita par...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T21:19:52.596627+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-68f6f78f",
-    "title": "Kit Relogio Feminino Champion Digital Ch40086v Dourado Pulseira em Elos em Aco Inoxidavel com Colar",
-    "description": "✨ **Kit Relógio Feminino Champion Digital CH40086V Dourado Pulseira em Elos em Aço Inoxidável com Colar e Brincos**  Quer elevar o seu visual com um toque clássico e sofisticado? E...",
-    "originalPrice": 429.0,
-    "currentPrice": 143.99,
-    "discountPercentage": 66,
-    "couponCode": "MERCADOLIVRE",
-    "affiliateUrl": "https://www.mercadolivre.com.br/kit-relogio-feminino-champion-digital-ch40086v-dourado-pulseira-em-elos-em-aco-inoxidavel-com-colar-e-brincos/p/MLB27790011?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-68f6f78f.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-28T21:18:53.963283+00:00",
     "likesCount": 1
   }
 ]
