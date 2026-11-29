@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1bc3d84b",
+    "title": "Smart TV LG 65\" Qned Evo Ai Qned70",
+    "description": "🔥 **Smart TV LG 65\" Qned Evo Ai Qned70**  Essa é para transformar sua sala em um verdadeiro cinema! Qualidade de imagem impressionante, cores vibrantes e inteligência artificial pa...",
+    "originalPrice": 4649.0,
+    "currentPrice": 3041.0,
+    "discountPercentage": 35,
+    "couponCode": "DOMINGO150",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0HCRCQ1F3?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1bc3d84b.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T22:14:53.231394+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-67e0bd37",
     "title": "Impressora Multifuncional Epson EcoTank Wi-Fi L4360 Frente e Verso Automático Bivolt",
     "description": "🔥 **Impressora Multifuncional Epson EcoTank Wi-Fi L4360 Frente e Verso Automático Bivolt**  Procurando economia e alta produtividade para o seu home office ou escritório? Essa é a...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T18:38:59.058654+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-9207facc",
-    "title": "Kit com 5 Potes de Vidro Gato Panda, 640 ml, Retangular, com Tampa Hermética, Azul",
-    "description": "🔥 **Kit com 5 Potes de Vidro Gato Panda, 640 ml, Retangular, com Tampa Hermética, Azul**  Procurando a solução perfeita para organizar a sua geladeira e conservar seus alimentos co...",
-    "originalPrice": null,
-    "currentPrice": 29.0,
-    "discountPercentage": null,
-    "couponCode": "DOMINGO30OFF",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B08CPW5BR2?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9207facc.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T18:38:57.528030+00:00",
     "likesCount": 1
   }
 ]
