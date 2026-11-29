@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e4264ea9",
+    "title": "Smart TV 43\" AOC LED Roku Full HD Wi-Fi 60Hz",
+    "description": "📺 **Smart TV 43\" AOC LED Roku Full HD Wi-Fi 60Hz**  Procurando a TV perfeita para transformar o seu quarto ou ambiente compacto em um verdadeiro cinema? Este modelo da AOC entrega...",
+    "originalPrice": 1899.0,
+    "currentPrice": 1324.0,
+    "discountPercentage": 30,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/smart-tv-43-aoc-led-roku-full-hd-wi-fi-60hz-hdmi-usb-43s515578g/p/MLB59090080?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e4264ea9.jpg",
+    "store": "mercadolivre",
+    "category": "eletronicos",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T14:17:18.003944+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-fd0434c7",
     "title": "Óculos de Sol Quadrado Mizu Champagne UV400 Unissex",
     "description": "🕶️ **Óculos de Sol Quadrado Mizu Champagne UV400 Unissex**  Para quem tem atitude e não abre mão de estilo, esse modelo é o toque final perfeito para qualquer look! Proteção e sofi...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T23:43:53.924302+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-331d517e",
-    "title": "Echo Dot Smart Speaker com Alexa Cor Preta",
-    "description": "🔥 **Echo Dot Smart Speaker com Alexa Cor Preta**  Leve mais inteligência e praticidade para a sua casa com a assistente virtual mais famosa do mundo! Desfrute de um som vibrante e...",
-    "originalPrice": null,
-    "currentPrice": 289.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-331d517e.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T23:43:51.562844+00:00",
     "likesCount": 1
   }
 ]
