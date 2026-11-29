@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1fba097e",
+    "title": "Headset Gamer Havit Fuxi-H3 Black (Com e Sem Fio, Tri-Mode 2.4GHz/Bluetooth/Cabo USB-C)",
+    "description": "🔥 **Headset Gamer Havit Fuxi-H3 Black (Com e Sem Fio, Tri-Mode 2.4GHz/Bluetooth/Cabo USB-C)**  Procurando versatilidade e som de alta qualidade para suas jogatinas ou rotina? O **H...",
+    "originalPrice": null,
+    "currentPrice": 114.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CHJXCJTW?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1fba097e.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-29T18:49:05.361024+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-bba37697",
     "title": "Air Cooler DeepCool AK400 GamerStorm (ou compatível)",
     "description": "🔥 **Air Cooler DeepCool AK400 GamerStorm (ou compatível)**  Procurando a temperatura ideal para manter o seu setup gamer rodando no máximo desempenho e sem travamentos? Esse cooler...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T15:29:14.056208+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-dc5259f8",
-    "title": "Garrafa Térmica De Água Inox 800ml Preto",
-    "description": "🔥 **Garrafa Térmica De Água Inox 800ml Preto**  Quer manter sua água gelada por muito mais tempo na academia ou no trabalho? Essa garrafa térmica é a escolha perfeita para acompanh...",
-    "originalPrice": 42.0,
-    "currentPrice": 24.0,
-    "discountPercentage": 43,
-    "couponCode": "MERCADOLIVRE",
-    "affiliateUrl": "https://www.mercadolivre.com.br/garrafa-termica-800ml-agua-inox-academia-quente-e-frio-preto/p/MLB75634986?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-dc5259f8.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T15:29:12.685550+00:00",
     "likesCount": 1
   }
 ]
