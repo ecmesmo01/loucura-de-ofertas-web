@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-7c842ad3",
+    "title": "Webcam 1080p HP 320",
+    "description": "🔥 **Webcam 1080p HP 320**  Melhor preço para dar um upgrade na sua imagem em reuniões, aulas online ou transmissões!   De R$ 252,00 Por apenas: **R$ 94,00 no Pix**   💡 **Como garan...",
+    "originalPrice": 252.0,
+    "currentPrice": 94.0,
+    "discountPercentage": 63,
+    "couponCode": "25IMPERDIVEL",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B09SBNSFR5?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-7c842ad3.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T16:12:59.172446+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-33795795",
     "title": "Tênis Kappa Run 200 Original Caminhada Academia",
     "description": "🔥 **Tênis Kappa Run 200 Original Caminhada Academia**  Procurando um tênis confortável e versátil para o dia a dia, caminhada ou academia por um preço absurdo? O modelo da Loja Ofi...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T13:27:59.323338+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-fb47acd7",
-    "title": "Mixer De Mão 200W Compacto Leve e Ergonômico MIX1001 Elgin",
-    "description": "⚡ **Mixer De Mão 200W Compacto Leve e Ergonômico MIX1001 Elgin**  O queridinho da cozinha voltou em promoção relâmpago! Prático, leve e potente, ele facilita o preparo de vitaminas...",
-    "originalPrice": 100.0,
-    "currentPrice": 49.0,
-    "discountPercentage": 51,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/mixer-de-mao-200w-compacto-leve-e-ergonomico-mix1001-elgin/p/MLB18425328?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-fb47acd7.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T13:14:00.234490+00:00",
     "likesCount": 1
   }
 ]
