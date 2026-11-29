@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-5f6f5c34",
+    "title": "Nobreak Intelbras ATTIV Preto 1200VA Bivolt",
+    "description": "🔥 **Nobreak Intelbras ATTIV Preto 1200VA Bivolt**  Garanta a segurança e a estabilidade dos seus equipamentos eletrônicos contra quedas de energia e oscilações da rede! Um item ind...",
+    "originalPrice": null,
+    "currentPrice": 388.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B09MCXZVKN?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5f6f5c34.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-29T20:39:50.152035+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-a017f87b",
     "title": "OMO Sabão Em Pó Todo Ciclo 4Kg",
     "description": "🧼 **OMO Sabão Em Pó Todo Ciclo 4Kg**  Chega de sofrer na hora de lavar as roupas! Garanta o sabão em pó queridinho da sua lavanderia com um super desconto para economizar de verdad...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T16:55:06.504168+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-86de0580",
-    "title": "Cafeteira Nescafé Dolce Gusto Genio S Basic Branca 110v",
-    "description": "☕ **Cafeteira Nescafé Dolce Gusto Genio S Basic Branca 110v**  🔥 A queridinha dos amantes de café despencou de preço! Garanta bebidas incríveis com padrão de cafeteria na sua casa...",
-    "originalPrice": 814.8,
-    "currentPrice": 396.73,
-    "discountPercentage": 51,
-    "couponCode": "MERCADOLIVRE",
-    "affiliateUrl": "https://www.mercadolivre.com.br/cafeteira-nescafe-dolce-gusto-genio-s-basic-branca-110v/p/MLB44389497?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-86de0580.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-29T16:52:00.924150+00:00",
     "likesCount": 1
   }
 ]
