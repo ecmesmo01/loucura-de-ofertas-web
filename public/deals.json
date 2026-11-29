@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-71647fb5",
+    "title": "100% Creatine Nutrify 120 Cápsulas",
+    "description": "💪 **100% Creatine Nutrify 120 Cápsulas**  Praticidade e alta performance para o seu treino! A queridinha dos atletas agora em formato cápsula, super fácil de incluir na sua rotina...",
+    "originalPrice": 74.0,
+    "currentPrice": 41.0,
+    "discountPercentage": 45,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/100-creatine-nutrify-120-capsulas/p/MLB35819939?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-71647fb5.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T22:30:13.124566+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-3a8ef416",
     "title": "Smartphone Samsung Galaxy A17 256GB Azul",
     "description": "🔥 **Smartphone Samsung Galaxy A17 256GB Azul**  Procurando um celular com muito espaço e excelente custo-benefício? O momento é agora! Garanta o seu com um SUPER desconto por tempo...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T18:41:55.210872+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-27a898a5",
-    "title": "Monitor Gamer LG 24\" IPS 144Hz 1ms 24U411B-B.AWZM",
-    "description": "🔥 **Monitor Gamer LG 24\" IPS 144Hz 1ms 24U411B-B.AWZM**  Procurando o upgrade perfeito para o seu setup? Esse monitor entrega a fluidez que você precisa para jogar e trabalhar com...",
-    "originalPrice": null,
-    "currentPrice": 419.0,
-    "discountPercentage": null,
-    "couponCode": "DOMINGO30OFF",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0HCVW2HPS?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-27a898a5.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T18:40:08.188106+00:00",
     "likesCount": 1
   }
 ]
