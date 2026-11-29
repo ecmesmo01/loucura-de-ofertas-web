@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-65b58691",
+    "title": "Power Bank Geonav 20.000mAh 20W",
+    "description": "⚡ **Power Bank Geonav 20.000mAh 20W**  Nunca mais fique sem bateria na hora mais importante! Esse modelo da Geonav entrega alta capacidade e carregamento rápido para o seu dia a di...",
+    "originalPrice": 212.0,
+    "currentPrice": 104.0,
+    "discountPercentage": 51,
+    "couponCode": "25IMPERDIVEL",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0F6B7569S?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-65b58691.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-29T15:59:58.754918+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-820393b8",
     "title": "Parafusadeira Recarregável Mondial 4,8V Bivolt - FPF",
     "description": "🛠️ **Parafusadeira Recarregável Mondial 4,8V Bivolt - FPF-05**  Menos de 50 conto nessa ferramenta essencial para o dia a dia! Prática, sem fio e bivolt, perfeita para pequenos rep...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T13:10:59.715849+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-2ebca5a5",
-    "title": "Suplemento alimentar Whey Fort 3W Cookies & Cream 900g Vitafor",
-    "description": "🔥 **Suplemento alimentar Whey Fort 3W Cookies & Cream 900g Vitafor**  Quer elevar seus treinos com um dos melhores suplementos do mercado sem gastar uma fortuna? Aproveite essa opo...",
-    "originalPrice": 299.0,
-    "currentPrice": 173.0,
-    "discountPercentage": 42,
-    "couponCode": "MELIHOE",
-    "affiliateUrl": "https://www.mercadolivre.com.br/whey-fort-3w-cookies-cream-900g-vitafor/p/MLB26683686?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2ebca5a5.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T13:10:01.945886+00:00",
     "likesCount": 1
   }
 ]
