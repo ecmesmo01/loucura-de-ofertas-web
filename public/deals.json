@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-793cff35",
+    "title": "Creatina Monohidratada Pouch 500g Growth Supplements",
+    "description": "💪 **Creatina Monohidratada Pouch 500g Growth Supplements**  Garanta o estoque do seu suplemento favorito com aquele super desconto! Ideal para potencializar seus treinos, dar mais...",
+    "originalPrice": 84.0,
+    "currentPrice": 53.0,
+    "discountPercentage": 37,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0HDFV9XDD?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-793cff35.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T16:56:00.510206+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-1bf76df3",
     "title": "Jogo de Chaves Isoladas 1000V Lotus Mecânico Profissional",
     "description": "🔥 **Jogo de Chaves Isoladas 1000V Lotus Mecânico Profissional**  Segurança em dobro e precisão para os seus trabalhos! Garanta o seu kit profissional isolado por um preço imperdíve...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T14:30:00.515184+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-2f5c6d06",
-    "title": "Mochila Grande Tática Militar Impermeável Reforçada 50 Litros",
-    "description": "🔥 **Mochila Grande Tática Militar Impermeável Reforçada 50 Litros**  Procurando espaço, resistência e durabilidade para suas trilhas, viagens ou camping? Essa mochila de 50L aguent...",
-    "originalPrice": 189.0,
-    "currentPrice": 68.0,
-    "discountPercentage": 64,
-    "couponCode": "MODAHOJE",
-    "affiliateUrl": "https://www.mercadolivre.com.br/mochila-grande-tatica-militar-impermeavel-reforcada-50-litros-de-trilhas-viagens-camping-cor-verde/p/MLB70652968?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2f5c6d06.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T14:29:02.673952+00:00",
     "likesCount": 1
   }
 ]
