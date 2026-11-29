@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-6e0cfdf0",
+    "title": "Calça Jeans Masculina Azul Escuro Slim Com Elastano",
+    "description": "🔥 **Calça Jeans Masculina Azul Escuro Slim Com Elastano**  Procurando o equilíbrio perfeito entre estilo e conforto para o dia a dia? Essa calça jeans é a escolha certa! Conta com...",
+    "originalPrice": null,
+    "currentPrice": 48.4,
+    "discountPercentage": null,
+    "couponCode": "BATEUDESCONTO",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-6167226418-calca-jeans-masculina-azul-escuro-slim-com-elastano-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6e0cfdf0.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T15:01:22.600105+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-84643bc0",
     "title": "Caixa com 12 Barras de Proteína Protein Crisp Bar Sabor Ovomaltine Integralmédica",
     "description": "🔥 **Caixa com 12 Barras de Proteína Protein Crisp Bar Sabor Ovomaltine Integralmédica**  Aquela combinação perfeita de sabor e nutrição para o seu pré ou pós-treino ficou ainda mai...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T00:54:06.338846+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-0acb584d",
-    "title": "Churrasqueira Elétrica Elgin BBQ Show 2000W CHU20 Preto",
-    "description": "🔥 **Churrasqueira Elétrica Elgin BBQ Show 2000W CHU20 Preto**  O churrasco perfeito no conforto da sua casa e sem complicação com fumaça! Super potente, prática de limpar e ideal p...",
-    "originalPrice": 78.0,
-    "currentPrice": 40.0,
-    "discountPercentage": 49,
-    "couponCode": "SUPERDESCONTO",
-    "affiliateUrl": "https://www.mercadolivre.com.br/churrasqueira-eletrica-elgin-bbq-show-2000w-chu20-preto/p/MLB23860429?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-0acb584d.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T00:54:02.972842+00:00",
     "likesCount": 1
   }
 ]
