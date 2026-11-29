@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1906e806",
+    "title": "Micro-ondas Midea MasterCook 20L Branco",
+    "description": "🔥 **Micro-ondas Midea MasterCook 20L Branco**  Procurando aquele eletrodoméstico essencial para facilitar sua rotina na cozinha? Este modelo da Midea une praticidade, potência e um...",
+    "originalPrice": 569.0,
+    "currentPrice": 287.0,
+    "discountPercentage": 50,
+    "couponCode": "BLACK60OFF",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FGZ6FCGY?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1906e806.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T21:11:50.948806+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-1be33c67",
     "title": "Micro-ondas 20L Branco MasterCook Midea 220V",
     "description": "🔥 **Micro-ondas 20L Branco MasterCook Midea 220V**  Procurando praticidade para o seu dia a dia na cozinha? Esse modelo da Midea conta com excelente capacidade, design moderno na c...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T17:40:52.589459+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-3125b470",
-    "title": "Notebook Acer Aspire Go 15 Core i5 8GB 256GB SSD Linux AG15",
-    "description": "🔥 **Notebook Acer Aspire Go 15 Core i5 8GB 256GB SSD Linux AG15-71P-54PD**  Precisa de mais velocidade e produtividade para o seu dia a dia? O Acer Aspire Go 15 é a escolha certa p...",
-    "originalPrice": null,
-    "currentPrice": 2859.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GQMVCQQ5?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3125b470.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-29T17:40:49.915756+00:00",
     "likesCount": 1
   }
 ]
