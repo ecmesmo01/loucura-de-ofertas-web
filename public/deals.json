@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-efca7baf",
+    "title": "Creatina +Mu em Pó Sabor Melancia 500g",
+    "description": "💪 **Creatina +Mu em Pó Sabor Melancia 500g**  Garanta mais força e desempenho para os seus treinos com um super desconto na Loja Oficial!   📉 De R$ 124,00 💥 **Por apenas: R$ 50,00*...",
+    "originalPrice": 124.0,
+    "currentPrice": 50.0,
+    "discountPercentage": 60,
+    "couponCode": "GARANTIR",
+    "affiliateUrl": "https://www.mercadolivre.com.br/creatina-mu-em-po-sabor-melancia-x-500g/p/MLB49217710?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-efca7baf.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T20:59:10.452832+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-8d2c3b30",
     "title": "Mochila Unissex Change The World Umbro Azul",
     "description": "🔥 **Mochila Unissex Change The World Umbro Azul**  Procurando uma mochila estilosa, resistente e com aquele preço que cabe no bolso para o seu dia a dia? A **Mochila Umbro Change T...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T17:31:50.158343+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-2947e6d5",
-    "title": "Eletrificador Aparelho de Choque Cerca Elétrica Rural Sentinela ST",
-    "description": "🔥 **Eletrificador Aparelho de Choque Cerca Elétrica Rural Sentinela ST-300km Bivolt Automático 25J**  ⚡ Oportunidade imperdível no Mercado Livre para garantir máxima segurança e ef...",
-    "originalPrice": null,
-    "currentPrice": 326.0,
-    "discountPercentage": null,
-    "couponCode": "LIMITE",
-    "affiliateUrl": "https://www.mercadolivre.com.br/eletrificador-aparelho-de-choque-cerca-eletrica-rural-sentinela-st-300km-bivolt-automatico-25j/p/MLB28247455?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2947e6d5.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T17:16:58.003999+00:00",
     "likesCount": 1
   }
 ]
