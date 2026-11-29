@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-10e106c6",
+    "title": "Kindle 16 GB (modelo mais recente)",
+    "description": "🔥 **Kindle 16 GB (modelo mais recente)** e o aguardado **Kindle Colorsoft 16 GB** estão com preços espetaculares por tempo limitado! Se você quer elevar sua experiência de leitura...",
+    "originalPrice": 899.0,
+    "currentPrice": 709.0,
+    "discountPercentage": 21,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0G4SL3W21?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-10e106c6.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T23:25:49.037245+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ba810378",
     "title": "Kit 2 Unidades: Freecô Bloqueador De Odores Sanitários Original 60ml",
     "description": "🔥 **Kit 2 Unidades: Freecô Bloqueador De Odores Sanitários Original 60ml**  Adeus, constrangimento! Garanta o seu bloqueador de odores queridinho com um super preço selecionando a...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T19:00:15.427404+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-5dac8531",
-    "title": "Molho Barbecue Defumado Hellmann's Supreme Squeeze 380g",
-    "description": "🔥 **Molho Barbecue Defumado Hellmann's Supreme Squeeze 380g**  O verdadeiro queridinho dos churrascos e lanches com aquele toque defumado irresistível que transforma qualquer recei...",
-    "originalPrice": null,
-    "currentPrice": 15.1,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FPMD9Z6X?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5dac8531.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T19:00:09.355431+00:00",
     "likesCount": 1
   }
 ]
