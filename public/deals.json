@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-03c183d5",
+    "title": "Purificador de Água Electrolux PE15P, Gelada, Fria e Natural",
+    "description": "🔥 **Purificador de Água Electrolux PE15P, Gelada, Fria e Natural**  Tenha água pura, fresquinha e na temperatura ideal direto na sua casa a qualquer momento do dia! Com o design mo...",
+    "originalPrice": 556.0,
+    "currentPrice": 454.0,
+    "discountPercentage": 18,
+    "couponCode": "DOMINGO30",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0D6LTDPYB?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-03c183d5.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T19:37:05.933429+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-1a404d78",
     "title": "Chinelo Havaianas Top Branca Original",
     "description": "🔥 **Chinelo Havaianas Top Branca Original**  O queridinho do Brasil com um super desconto que você não pode perder! Garanta já o seu clássico para o dia a dia com conforto e durabi...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T15:56:58.102553+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-7240d199",
-    "title": "Martelete Perfurador Rompedor Bosch GBH 2",
-    "description": "🔥 **Martelete Perfurador Rompedor Bosch GBH 2-24 D 820W 220V com Maleta**  Procurando potência e durabilidade para suas obras e reformas? O famoso martelete da Bosch está com um pr...",
-    "originalPrice": 899.0,
-    "currentPrice": 503.0,
-    "discountPercentage": 44,
-    "couponCode": "IMPERDIVEL30",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B076KRB8LP?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-7240d199.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-29T15:53:58.651162+00:00",
     "likesCount": 1
   }
 ]
