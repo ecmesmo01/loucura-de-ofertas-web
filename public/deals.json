@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-5c561da3",
+    "title": "Smartphone Samsung Galaxy S26 Ultra 5G 256GB 12GB RAM",
+    "description": "📱 **Smartphone Samsung Galaxy S26 Ultra 5G 256GB 12GB RAM**  O topo de linha mais desejado está de volta com uma condição simplesmente imperdível! Potência extrema, tela espetacula...",
+    "originalPrice": 4520.0,
+    "currentPrice": 1500.0,
+    "discountPercentage": 67,
+    "couponCode": "ESCOLH",
+    "affiliateUrl": "https://www.mercadolivre.com.br/celular-samsung-galaxy-s26-ultra-5g-256gb-12gb-ram-camera-quadrupla-tela-grande-de-69-violeta/p/MLB65503990?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5c561da3.jpg",
+    "store": "mercadolivre",
+    "category": "eletronicos",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T04:19:59.088251+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-77ad3566",
     "title": "Chinelo Havaianas Top Branco Original",
     "description": "🩴 **Chinelo Havaianas Top Branco Original**  O clássico indispensável do dia a dia com aquele conforto inconfundível que todo mundo ama! Garanta o seu modelo original com preço imp...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T21:25:50.376873+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-df94e606",
-    "title": "Teclado Mecânico Gamer Redragon Valheim, Switch Brown, Iluminação Rainbow, Preto - K608-R",
-    "description": "🔥 **Teclado Mecânico Gamer Redragon Valheim, Switch Brown, Iluminação Rainbow, Preto - K608-R**  Procurando mais precisão e durabilidade para as suas partidas ou para o home office...",
-    "originalPrice": null,
-    "currentPrice": 148.17,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DG6HGF93?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-df94e606.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T21:23:50.895046+00:00",
     "likesCount": 1
   }
 ]
