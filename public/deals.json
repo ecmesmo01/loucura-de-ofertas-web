@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-a0bbb206",
+    "title": "Micro-ondas Electrolux Prata 23L Efficient 220V",
+    "description": "🔥 **Micro-ondas Electrolux Prata 23L Efficient 220V**  Procurando praticidade e design moderno para a sua cozinha? O Micro-ondas Efficient da Electrolux é a escolha perfeita para o...",
+    "originalPrice": 549.0,
+    "currentPrice": 439.0,
+    "discountPercentage": 20,
+    "couponCode": "BLACK60OFF",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0B8P2FLSR?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a0bbb206.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T21:28:06.071745+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-611c28c1",
     "title": "Relógio Masculino Invicta Pro Diver Stratus 45 mm, Azul (40001)",
     "description": "🔥 **Relógio Masculino Invicta Pro Diver Stratus 45 mm, Azul (40001)**  Para quem busca presença, estilo e robustez no pulso, este modelo da Invicta é a escolha perfeita. Design imp...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T18:04:06.140191+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-13faf1c2",
-    "title": "Caixa de Som Bluetooth INOVA 5.4 12H RGB IPX6",
-    "description": "🎵 **Caixa de Som Bluetooth INOVA 5.4 12H RGB IPX6**  Procurando uma experiência sonora potente e cheia de estilo para acompanhar você em qualquer lugar? Esta caixa de som da INOVA...",
-    "originalPrice": null,
-    "currentPrice": 112.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0G2H43MQF?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-13faf1c2.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T17:51:59.212346+00:00",
     "likesCount": 1
   }
 ]
