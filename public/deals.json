@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-071a852d",
+    "title": "Tênis de Corrida Masculino Mizuno Goya",
+    "description": "🏃 **Tênis de Corrida Masculino Mizuno Goya**  Garanta o seu Mizuno original direto da loja oficial com um super desconto! Perfeito para treinos, caminhadas ou para o dia a dia com...",
+    "originalPrice": 319.0,
+    "currentPrice": 179.0,
+    "discountPercentage": 44,
+    "couponCode": "MELIHOE",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3445834951-tnis-de-corrida-masculino-mizuno-goya-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-071a852d.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T13:07:00.104192+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-785bbae1",
     "title": "Controle sem fio Sony PlayStation DualSense Starlight Blue",
     "description": "🎮 **Controle sem fio Sony PlayStation DualSense Starlight Blue**  Procurando aquele upgrade na sua jogatina com muito estilo? Essa é a hora! O DualSense na cor Starlight Blue está...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T22:37:46.466119+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-bc819517",
-    "title": "Gallo Azeitonas Verdes Fatiadas 24x160g",
-    "description": "oliveira **Gallo Azeitonas Verdes Fatiadas 24x160g**  Praticidade e sabor garantidos para acompanhar suas receitas, saladas e petiscos favoritos! Um estoque completo com a qualidad...",
-    "originalPrice": null,
-    "currentPrice": 9.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/gallo-azeitonas-verdes-fatiadas-24x160g/p/MLB74824005?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-bc819517.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T22:36:20.606657+00:00",
     "likesCount": 1
   }
 ]
