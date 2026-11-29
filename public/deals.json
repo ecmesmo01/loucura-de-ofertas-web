@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-d0ec8701",
+    "title": "Camiseta Light T-shirt Insider Masculino",
+    "description": "🔥 **Camiseta Light T-shirt Insider Masculino**  A queridinha do conforto e tecnologia anti-odor com um desconto histórico direto na Loja Oficial do Mercado Livre!   De ~~R$ 189,00~...",
+    "originalPrice": 189.0,
+    "currentPrice": 52.0,
+    "discountPercentage": 72,
+    "couponCode": "MODAHOJE",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4085597457-camiseta-light-t-shirt-insider-masculino-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d0ec8701.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T14:48:00.988050+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-f99099ff",
     "title": "Testo Essencial - Precursor da Testosterona 60 Cápsulas",
     "description": "🔥 **Testo Essencial - Precursor da Testosterona 60 Cápsulas**  Quer mais energia, disposição para o dia a dia e suporte para os seus treinos? Fórmula exclusiva com Feno-grego, Boro...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-29T00:49:55.335117+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-478de053",
-    "title": "Fone de Ouvido Bluetooth Over-Ear JBL Tune 530BT Preto",
-    "description": "🎧 **Fone de Ouvido Bluetooth Over-Ear JBL Tune 530BT Preto**  Procurando som de alta qualidade, conforto e bateria que dura de verdade? O JBL Tune 530BT entrega graves profundos co...",
-    "originalPrice": null,
-    "currentPrice": 158.64,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GM1LSHQF?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-478de053.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T00:49:52.446940+00:00",
     "likesCount": 1
   }
 ]
