@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-820393b8",
+    "title": "Parafusadeira Recarregável Mondial 4,8V Bivolt - FPF",
+    "description": "🛠️ **Parafusadeira Recarregável Mondial 4,8V Bivolt - FPF-05**  Menos de 50 conto nessa ferramenta essencial para o dia a dia! Prática, sem fio e bivolt, perfeita para pequenos rep...",
+    "originalPrice": 129.0,
+    "currentPrice": 49.0,
+    "discountPercentage": 62,
+    "couponCode": "IMPERDIVEL30",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B076MFFR5Y?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-820393b8.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T15:56:58.102553+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-7240d199",
     "title": "Martelete Perfurador Rompedor Bosch GBH 2",
     "description": "🔥 **Martelete Perfurador Rompedor Bosch GBH 2-24 D 820W 220V com Maleta**  Procurando potência e durabilidade para suas obras e reformas? O famoso martelete da Bosch está com um pr...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T13:10:01.945886+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-23e7f50f",
-    "title": "Parafusadeira Furadeira de Impacto a Bateria 21v 38 Bivolt 1400 Rpm com Acessorios e Maleta Tb 21pzw",
-    "description": "🔥 **Parafusadeira Furadeira De Impacto A Bateria 21V 3/8 Bivolt 1400 RPM com Acessórios e Maleta TB-21PZW The Black Tools**  Procurando a ferramenta ideal para reparos, montagem de...",
-    "originalPrice": 259.0,
-    "currentPrice": 89.0,
-    "discountPercentage": 66,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-a-bateria-21v-38-bivolt-1400-rpm-com-acessorios-e-maleta-tb-21pzw-the-black-tools/p/MLB60012839?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-23e7f50f.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T13:08:03.340099+00:00",
     "likesCount": 1
   }
 ]
