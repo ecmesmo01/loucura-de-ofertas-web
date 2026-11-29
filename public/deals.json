@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-5dac8531",
+    "title": "Molho Barbecue Defumado Hellmann's Supreme Squeeze 380g",
+    "description": "🔥 **Molho Barbecue Defumado Hellmann's Supreme Squeeze 380g**  O verdadeiro queridinho dos churrascos e lanches com aquele toque defumado irresistível que transforma qualquer recei...",
+    "originalPrice": null,
+    "currentPrice": 15.1,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FPMD9Z6X?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5dac8531.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T19:00:09.355431+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ce94c0b1",
     "title": "Kit 9 Pares Meias Wilson Cano Médio Masculino Adulto",
     "description": "🔥 **Kit 9 Pares Meias Wilson Cano Médio Masculino Adulto**  Renove suas meias com qualidade e conforto para o dia a dia e para os treinos! Garanta já o seu kit com excelente custo-...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T15:31:59.700816+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f296298b",
-    "title": "Perfume Banderas The Secret Absolu Eau de Parfum 100ml",
-    "description": "🔥 **Perfume Banderas The Secret Absolu Eau de Parfum 100ml**  Procurando uma fragrância marcante e sofisticada? Com uma pegada intensa e muito elogiada (frequentemente comparada ao...",
-    "originalPrice": 259.0,
-    "currentPrice": 139.0,
-    "discountPercentage": 46,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/perfume-banderas-the-secret-absolu-eau-de-parfum-100-ml/p/MLB38135756?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f296298b.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-29T15:30:59.723809+00:00",
     "likesCount": 1
   }
 ]
