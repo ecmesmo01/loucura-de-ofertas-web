@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-acbe62e6",
+    "title": "Tênis Kappa Pulse Rx Unissex Corrida Conforto",
+    "description": "👟 **Tênis Kappa Pulse Rx Unissex Corrida Conforto**  Para quem busca o melhor custo-benefício para correr ou para o dia a dia, o Kappa Pulse Rx é a escolha perfeita! Conforto, esti...",
+    "originalPrice": 289.0,
+    "currentPrice": 113.0,
+    "discountPercentage": 61,
+    "couponCode": "MERCADOLIVR",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5532075156-tnis-kappa-pulse-rx-unissex-corrida-conforto-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T12:30:59.820454+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-4923172f",
     "title": "Tênis Nike SB Force 58 Masculino",
     "description": "🔥 **Tênis Nike SB Force 58 Masculino**  Estilo e durabilidade para o seu dia a dia! Garanta o seu tênis original com um super desconto por tempo limitado. 🛹  📉 De R$ 399,00 ⚡ **Por...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T22:15:24.917871+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-6c6ba6c4",
-    "title": "Kit 3 Samba Canção de Liganete / Cueca Short Malha Fria Pijama",
-    "description": "🔥 **Kit 3 Samba Canção de Liganete / Cueca Short Malha Fria Pijama**  Conforto absoluto para o seu dia a dia ou para relaxar! Feitas em malha fria de liganete, essas peças garantem...",
-    "originalPrice": null,
-    "currentPrice": 33.91,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3280323716-kit-3-samba-canco-de-liganete-cueca-short-malha-fria-pijama-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6c6ba6c4.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T22:07:53.296520+00:00",
     "likesCount": 1
   }
 ]
