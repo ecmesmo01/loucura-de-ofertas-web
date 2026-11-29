@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-087ea92c",
+    "title": "Tênis Nike Terra Manta Masculino",
+    "description": "👟 **Tênis Nike Terra Manta Masculino**  Visual autêntico e máximo conforto para o seu dia a dia direto da Loja Oficial da Nike! Aproveite essa oportunidade incrível com mais de 50%...",
+    "originalPrice": 649.0,
+    "currentPrice": 296.0,
+    "discountPercentage": 54,
+    "couponCode": "MELIHOE",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4029709655-tnis-nike-terra-manta-masculino-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-087ea92c.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-29T12:51:01.682804+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-351b1759",
     "title": "Deo Parfum Feminino Essencial Supreme Natura 100 ml",
     "description": "🔥 **Deo Parfum Feminino Essencial Supreme Natura 100 ml**  O menor preço já visto para garantir o seu perfume favorito da Natura com selo de Loja Oficial no Mercado Livre! Sofistic...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T22:23:53.618837+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-2d0b2948",
-    "title": "Kit com 2 Limpa Estofados Sofá, Carro e Colchão Remove Sujeira e Mancha",
-    "description": "🧼 **Kit com 2 Limpa Estofados Sofá, Carro e Colchão Remove Sujeira e Mancha**  Deixe sua casa e seu carro com aspecto de novos! Esse produto é altamente eficaz na remoção daquela s...",
-    "originalPrice": 36.5,
-    "currentPrice": 32.5,
-    "discountPercentage": 11,
-    "couponCode": "MERCADOLIVRE",
-    "affiliateUrl": "https://www.mercadolivre.com.br/2-limpa-estofado-sofa-carro-colchao-remove-sujeira-e-mancha/p/MLB55620410?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2d0b2948.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T22:22:53.389520+00:00",
     "likesCount": 1
   }
 ]
