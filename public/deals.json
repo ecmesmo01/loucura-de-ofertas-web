@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-48b80d79",
+    "title": "Pasta de Amendoim Dr. Peanut Leite em Pó 600g",
+    "description": "🥜 **Pasta de Amendoim Dr. Peanut Leite em Pó 600g**  Para os fãs de um docinho saudável e irresistível, essa é a hora de garantir o estoque! A queridinha do Brasil com aquele sabor...",
+    "originalPrice": 69.0,
+    "currentPrice": 37.0,
+    "discountPercentage": 46,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/dr-peanut-pasta-de-amendoim-600g-sabor-leite-em-po/p/MLB50887746?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-48b80d79.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T23:59:13.476329+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-dca21cd1",
     "title": "Aparador de Pelos Philips All-in-One 9 em 1 Série 3000",
     "description": "🔥 **Aparador de Pelos Philips All-in-One 9 em 1 Série 3000**  Procurando versatilidade na hora de cuidar do visual? Esse aparador completão faz tudo: cabelo, barba, pelos do corpo...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T19:18:58.560311+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-44eae657",
-    "title": "Tênis Nike Uplift Sc Masculino (4 Cores)",
-    "description": "🔥 **Tênis Nike Uplift Sc Masculino (4 Cores)**  Estilo, conforto e versatilidade para o seu dia a dia! O queridinho da Nike está com um super desconto que você não pode perder. Gar...",
-    "originalPrice": 499.0,
-    "currentPrice": 299.0,
-    "discountPercentage": 40,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5286342618-tnis-nike-uplift-sc-masculino-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-44eae657.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-29T19:15:08.979919+00:00",
     "likesCount": 1
   }
 ]
