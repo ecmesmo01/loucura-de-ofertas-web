@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-d5162c94",
+    "title": "Kit Vichy Dercos: Shampoo Kera Solutions 300ml + Condicionador Kera Solutions 200ml",
+    "description": "✨ **Kit Vichy Dercos: Shampoo Kera Solutions 300ml + Condicionador Kera Solutions 200ml**  Tratamento de alta performance e restauração intensiva para cabelos danificados! A linha...",
+    "originalPrice": 196.0,
+    "currentPrice": 151.0,
+    "discountPercentage": 23,
+    "couponCode": "MELINAFINAL",
+    "affiliateUrl": "https://www.mercadolivre.com.br/shampoo-repositor-dercos-kera-solutions-pro-keratin-complex-300ml-vichy/p/MLB19506295?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d5162c94.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T01:08:28.006714+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-d0efa188",
     "title": "Pré-Treino Dilabol Pump Diabo Verde Sem Cafeína 300g FTW",
     "description": "🔥 **Pré-Treino Dilabol Pump Diabo Verde Sem Cafeína 300g FTW**  Potencialize seus treinos com máxima vasodilatação e um pump surreal! Por ser zero cafeína, é ideal para treinar em...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T21:08:52.717479+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-7c2da3e8",
-    "title": "Camiseta Dry-Fit Preta Caveira Unissex Dark Lab",
-    "description": "🔥 **Camiseta Dry-Fit Preta Caveira Unissex Dark Lab**  Para quem busca máximo desempenho nos treinos sem abrir mão do estilo, essa é a escolha certa! Confeccionada com tecnologia d...",
-    "originalPrice": 68.0,
-    "currentPrice": 28.0,
-    "discountPercentage": 59,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3800842215-camiseta-dry-fit-preta-caveira-unisex-dark-lab-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-7c2da3e8.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T21:06:53.059796+00:00",
     "likesCount": 1
   }
 ]
