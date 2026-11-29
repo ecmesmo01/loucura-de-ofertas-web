@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-d1551730",
+    "title": "Smartphone Motorola Razr 60 256GB 12GB RAM Tela Dobrável - Azul Marinho",
+    "description": "📱 **Smartphone Motorola Razr 60 256GB 12GB RAM Tela Dobrável - Azul Marinho**  O dobrável dos seus sonhos por um preço inacreditável! Um smartphone super estiloso que combina telas...",
+    "originalPrice": null,
+    "currentPrice": 2899.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0F8LJSC9B?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d1551730.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T01:00:46.602306+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-8caa469a",
     "title": "Proteína Dark Lab One Whey Sabor Baunilha 900g",
     "description": "🔥 **Proteína Dark Lab One Whey Sabor Baunilha 900g**  Garanta o aporte proteico da sua rotina com um excelente custo-benefício! Ideal para auxiliar no ganho de massa magra e na rec...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T21:03:51.260690+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f20c20aa",
-    "title": "Lavadora de Alta Pressão WAP Ousada Plus 2200 1500W 127V",
-    "description": "🔥 **Lavadora de Alta Pressão WAP Ousada Plus 2200 1500W 127V**  Procurando potência e economia de água para aquela limpeza pesada? Essa é a oportunidade perfeita para garantir a su...",
-    "originalPrice": null,
-    "currentPrice": 367.42,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B077PT41YL?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f20c20aa.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T21:00:50.536035+00:00",
     "likesCount": 1
   }
 ]
