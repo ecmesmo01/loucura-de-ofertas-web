@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-3f90cedb",
+    "title": "Tênis Asics Gel-Cumulus 27 Masculino",
+    "description": "🔥 **Tênis Asics Gel-Cumulus 27 Masculino**  O queridinho da Asics para corrida e treinos pesados desabou de preço! Máximo amortecimento e conforto absoluto para os seus pés.  <s>De...",
+    "originalPrice": 1100.0,
+    "currentPrice": 563.0,
+    "discountPercentage": 49,
+    "couponCode": "MELIHOE",
+    "affiliateUrl": "https://www.mercadolivre.com.br/tenis-asics-gel-cumulus-27-masculino/p/MLB65925521?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3f90cedb.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T13:45:32.492953+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-2e90f373",
     "title": "Tênis Nike Air Max Alpha Trainer 6 Masculino",
     "description": "🔥 **Tênis Nike Air Max Alpha Trainer 6 Masculino**  Procurando o tênis perfeito para treinar com máximo estilo e conforto? O queridinho da Nike está com um super desconto que você...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T23:21:20.803348+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-aecbcc55",
-    "title": "Mesa Dobrável Alumínio 60x45 cm Vira Maleta Palisad com Alça Portátil",
-    "description": "🏕️ **Mesa Dobrável Alumínio 60x45 cm Vira Maleta Palisad com Alça Portátil**  Praticidade e versatilidade garantidas para o seu camping, churrasco ou momentos de lazer! Leve, fácil...",
-    "originalPrice": 149.0,
-    "currentPrice": 70.0,
-    "discountPercentage": 53,
-    "couponCode": "MELINAFINAL",
-    "affiliateUrl": "https://www.mercadolivre.com.br/mesa-dobravel-aluminio-60x45-cm-vira-maleta-palisad-com-alca-portatil-camping-churrasco/p/MLB35851696?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-aecbcc55.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T23:19:54.801412+00:00",
     "likesCount": 1
   }
 ]
