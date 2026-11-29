@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-3790452f",
+    "title": "Camiseta Nike Dri-Fit Legend Masculina",
+    "description": "🔥 **Camiseta Nike Dri-Fit Legend Masculina**  Atualize seu visual com o máximo de conforto e tecnologia para o seu treino ou dia a dia! A clássica camiseta da Nike com tecido de al...",
+    "originalPrice": 169.0,
+    "currentPrice": 79.0,
+    "discountPercentage": 53,
+    "couponCode": null,
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3797986470-camiseta-nike-dri-fit-legend-masculina-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3790452f.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T18:46:05.866412+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-7595791b",
     "title": "Whisky Johnnie Walker Black Label 12 Anos 1L",
     "description": "🥃 **Whisky Johnnie Walker Black Label 12 Anos 1L**  Preço histórico para garantir o seu rótulo de respeito! O clássico escocês encorpado e sofisticado com um desconto imperdível pa...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T15:25:06.295036+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-09322e7e",
-    "title": "Cafeina Caffeine Army Supercoffee Classic Size em Po Sabor Lajotinha X 380g",
-    "description": "🔥 **SuperCoffee Classic Sabor Lajotinha 380g Caffeine Army**  Quer mais energia, foco e alta performance na sua rotina? O queridinho do momento está com um super desconto para você...",
-    "originalPrice": 159.0,
-    "currentPrice": 122.94,
-    "discountPercentage": 23,
-    "couponCode": "ACHEIOFF",
-    "affiliateUrl": "https://www.mercadolivre.com.br/cafeina-caffeine-army-supercoffee-classic-size-em-po-sabor-lajotinha-x-380g/p/MLB62049612?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-09322e7e.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T15:25:03.974955+00:00",
     "likesCount": 1
   }
 ]
