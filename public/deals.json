@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-c4f5a198",
+    "title": "Booster Firmador Celimax Retinal Shot Tightening 15ml",
+    "description": "✨ **Booster Firmador Celimax Retinal Shot Tightening 15ml**  O segredo das coreanas para uma pele incrivelmente firme e rejuvenescida agora com um desconto absurdo!   📉 De R$ 169,0...",
+    "originalPrice": 169.0,
+    "currentPrice": 81.08,
+    "discountPercentage": 52,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DK4Y2YP3?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c4f5a198.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-29T20:36:08.307878+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-cc67903e",
     "title": "Caixa de Som Bluetooth JBL Partybox Club 130 160W RMS",
     "description": "🔥 **Caixa de Som Bluetooth JBL Partybox Club 130 160W RMS**  O novo modelo da caixona da JBL chegou com tudo para transformar qualquer rolê em um verdadeiro festival! Som potente d...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T16:51:07.722365+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-43db059b",
-    "title": "Limpador Cremoso Cif Milagroso 450ml (Laranja ou Limão)",
-    "description": "🔥 **Limpador Cremoso Cif Milagroso 450ml (Laranja ou Limão)**  O queridinho da limpeza pesada com preço de liquidação! Deixe sua casa brilhando sem esforço e economizando muito....",
-    "originalPrice": 22.0,
-    "currentPrice": 11.0,
-    "discountPercentage": 50,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07P5FHQGQ?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-43db059b.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T16:51:06.037689+00:00",
     "likesCount": 1
   }
 ]
