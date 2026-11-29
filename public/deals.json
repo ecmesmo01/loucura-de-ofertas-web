@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-889a16bf",
+    "title": "Perfume Masculino Armani Code Eau de Toilette Recarregável 200 ml",
+    "description": "🔥 **Perfume Masculino Armani Code Eau de Toilette Recarregável 200 ml**  O queridinho da perfumaria mundial com um super desconto que você não pode perder! Uma fragrância sofistica...",
+    "originalPrice": 1149.0,
+    "currentPrice": 622.0,
+    "discountPercentage": 46,
+    "couponCode": "GARANTIR",
+    "affiliateUrl": "https://www.mercadolivre.com.br/perfume-masculino-armani-code-eau-de-toilette-recarregavel-200-ml/p/MLB34024939?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=600&auto=format&fit=crop&q=80",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T13:10:59.715849+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-2ebca5a5",
     "title": "Suplemento alimentar Whey Fort 3W Cookies & Cream 900g Vitafor",
     "description": "🔥 **Suplemento alimentar Whey Fort 3W Cookies & Cream 900g Vitafor**  Quer elevar seus treinos com um dos melhores suplementos do mercado sem gastar uma fortuna? Aproveite essa opo...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-28T22:53:53.749887+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-659fe558",
-    "title": "Cesto de Roupa Bambu Retangular de 72L com Tampa e Forro de Linho",
-    "description": "🧺 **Cesto de Roupa Bambu Retangular de 72L com Tampa e Forro de Linho**  Chega de roupas espalhadas pela casa! Deixe sua lavanderia ou banheiro muito mais organizados e elegantes c...",
-    "originalPrice": null,
-    "currentPrice": 55.99,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/cesto-de-roupa-bambu-retangular-de-72l-com-tampa-e-forro-de-linho/p/MLB66267207?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-659fe558.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T22:49:53.668387+00:00",
     "likesCount": 1
   }
 ]
