@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-bec99352",
+    "title": "Relógio Tommy Hilfiger Pippa Lê Em Borracha Azul Feminino",
+    "description": "🔥 **Relógio Tommy Hilfiger Pippa Lê Em Borracha Azul Feminino**  Procurando o acessório perfeito para elevar o visual ou presentear quem você ama? Este modelo incrível da Tommy Hil...",
+    "originalPrice": 990.0,
+    "currentPrice": 389.0,
+    "discountPercentage": 61,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/relogio-tommy-hilfiger-pippa-le-feminino-em-borracha-azul-1782732/p/MLB34230269?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-bec99352.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T12:53:59.476774+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-087ea92c",
     "title": "Tênis Nike Terra Manta Masculino",
     "description": "👟 **Tênis Nike Terra Manta Masculino**  Visual autêntico e máximo conforto para o seu dia a dia direto da Loja Oficial da Nike! Aproveite essa oportunidade incrível com mais de 50%...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-28T22:23:54.931107+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-c04422a9",
-    "title": "Frigideira Grande Wok Lyor Revestimento Cerâmico Vermelha 28cm",
-    "description": "🍳 **Frigideira Grande Wok Lyor Revestimento Cerâmico Vermelha 28cm**  Cansado de comida grudando na panela? Chegou a hora de dar um upgrade na sua cozinha com essa frigideira Wok e...",
-    "originalPrice": null,
-    "currentPrice": 50.65,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/frigideira-grande-de-inducao-wok-revestimento-ceramico-vermelha-28cm-lyor/p/MLB47435778?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c04422a9.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-28T22:23:53.618837+00:00",
     "likesCount": 1
   }
 ]
