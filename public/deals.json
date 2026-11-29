@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-a1d4700b",
+    "title": "Cortador de Cabelos Hair Stylo Mondial 220V - Preto/Prata CR",
+    "description": "✂️ **Cortador de Cabelos Hair Stylo Mondial 220V - Preto/Prata CR-02**  Para manter o visual sempre em dia com praticidade e economia em casa! 💈✨  🔹 De: R$ 77,00 🔹 **Por apenas: R$...",
+    "originalPrice": 77.0,
+    "currentPrice": 38.0,
+    "discountPercentage": 51,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/cortador-de-cabelos-hair-stylo-mondial-pretoprata-cr-02/p/MLB25424659?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a1d4700b.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-29T16:29:00.265803+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-b31be7b1",
     "title": "Whisky Johnnie Walker Blonde 750ml",
     "description": "🔥 **Whisky Johnnie Walker Blonde 750ml**  O queridinho do momento está com um desconto absurdamente imperdível! Perfeito para preparar drinks refrescantes ou curtir com os amigos....",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-29T13:43:06.913236+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-ce0f46b7",
-    "title": "Aparador de Pelos Kemei KM",
-    "description": "🔥 **Aparador de Pelos Kemei KM-6776 Preto 3 em 1 Nariz e Barba Sem Fio**  Praticidade e versatilidade para a sua rotina de cuidados pessoais! O modelo 3 em 1 da Kemei é perfeito pa...",
-    "originalPrice": 78.89,
-    "currentPrice": 49.89,
-    "discountPercentage": 37,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/aparador-de-pelos-kemei-km-6776-preto-3-em-1-nariz-e-barba-sem-fio/p/MLB16030232?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ce0f46b7.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T13:43:00.515920+00:00",
     "likesCount": 1
   }
 ]
