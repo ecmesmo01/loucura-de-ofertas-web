@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-65dfa281",
+    "title": "Notebook ASUS Vivobook 15 AMD Ryzen 7, 8GB, 512GB SSD, KeepOS/Linux, 15.6'' FHD, Cool Silver - M1502",
+    "description": "🎁 Notebook ASUS Vivobook 15 AMD Ryzen 7, 8GB, 512GB SSD, KeepOS/Linux, 15.6'' FHD, Cool Silver - M1502YA-NJ611  🔥 Por R$ 2.814,16 💳 ou em 12x no cartão 🎟️ Cupom: 25IMPERDIVEL  🛒 Co...",
+    "originalPrice": null,
+    "currentPrice": 2814.16,
+    "discountPercentage": null,
+    "couponCode": "25IMPERDIVEL",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0F84PXR9V?tag=loucuradeo0dc-20",
+    "imageUrl": "/images/deals/deal-65dfa281.jpg",
+    "store": "amazon",
+    "category": "informatica",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T20:48:21.043228+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-73456e03",
     "title": "Kit 10 Cuecas Masculinas Boxer Microfibra Polo Wear Sortido",
     "description": "TÁ DADA AS CUECAS DA POLO WEAR  Kit com 10 Cuecas Boxer Microfibra Polo Wear  De R$ 329 por R$ 76 no Pix Use o Cupom: CYBERMODA 🎟️ + Selecione Pix  Vendido por Loja Oficial no ML...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T11:32:01.751492+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-e769c343",
-    "title": "Aparador de Pelos Britânia 6 em 1 BAPEO1 Multigroom Azul",
-    "description": "🪒 **Aparador de Pelos Britânia 6 em 1 BAPEO1 Multigroom Azul**  Praticidade total para o seu dia a dia! Mantenha o visual sempre em dia com esse aparador versátil, ideal para cabel...",
-    "originalPrice": 125.9,
-    "currentPrice": 69.9,
-    "discountPercentage": 44,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/aparador-de-pelos-britania-6-em-1-bape01-multigroom-cor-azul/p/MLB38480489?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e769c343.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-29T11:26:00.615651+00:00",
     "likesCount": 1
   }
 ]
