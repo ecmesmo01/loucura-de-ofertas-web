@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-f6e6b766",
+    "title": "Sabão Líquido Omo 5 Litros (Omo Lavagem Perfeita / Puro Cuidado)",
+    "description": "🧼 **Sabão Líquido Omo 5 Litros (Omo Lavagem Perfeita / Puro Cuidado)**  Garante economia de verdade para a sua lavanderia com o queridinho das casas brasileiras! Garanta seu galão...",
+    "originalPrice": 50.33,
+    "currentPrice": 49.07,
+    "discountPercentage": 3,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B08XMB1XFJ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f6e6b766.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T10:43:22.623120+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-eb760498",
     "title": "Bloqueador de Odores Freecô 60ml Original",
     "description": "🚽 **Bloqueador de Odores Freecô 60ml Original**  Adequando o banheiro para qualquer situação com total discrição e fragrância agradável!   📋 **Como garantir esse super desconto:**...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T23:47:16.855190+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-52349044",
-    "title": "Kit com 2 Copos Térmicos em Inox 1200ml e 600ml com Tampa e Canudo",
-    "description": "🔥 **Kit com 2 Copos Térmicos em Inox 1200ml e 600ml com Tampa e Canudo**  Procurando a dupla perfeita para manter suas bebidas na temperatura ideal o dia todo? Este kit completo em...",
-    "originalPrice": 149.0,
-    "currentPrice": 78.0,
-    "discountPercentage": 48,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4308562565-garrafa-termica-copo-inox-900ml-alca-tampa-t-flip-canudo-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-52349044.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T23:47:15.281689+00:00",
     "likesCount": 1
   }
 ]
