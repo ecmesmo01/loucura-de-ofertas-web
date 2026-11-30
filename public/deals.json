@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-357a2e1f",
+    "title": "Smartphone Samsung Galaxy S26 Ultra 256GB Preto",
+    "description": "📱 **Smartphone Samsung Galaxy S26 Ultra 256GB Preto**  Praticamente pela METADE DO PREÇO! O topo de linha supremo da Samsung com um desconto surreal para você garantir o melhor em...",
+    "originalPrice": 11499.0,
+    "currentPrice": 5798.0,
+    "discountPercentage": 50,
+    "couponCode": "25IMPERDIVEL",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GKQTTCMM?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-357a2e1f.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T03:25:51.969521+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-b3b30b5e",
     "title": "Suporte de Mesa Articulado para Monitor de 17\" a 32\" Ergofirst, Ajuste com Pistão a Gás, Preto G16-C",
     "description": "➡️ Suporte de Mesa Articulado para Monitor de 17\" a 32\" Ergofirst, Ajuste com Pistão a Gás, Preto G16-C012  ✅ R$ 66 😱😱  🛒 Compre com desconto aqui: https://shopee.com.br/opaanlp/19...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T21:13:59.323123+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1906e806",
-    "title": "Micro-ondas Midea MasterCook 20L Branco",
-    "description": "🔥 **Micro-ondas Midea MasterCook 20L Branco**  Procurando aquele eletrodoméstico essencial para facilitar sua rotina na cozinha? Este modelo da Midea une praticidade, potência e um...",
-    "originalPrice": 569.0,
-    "currentPrice": 287.0,
-    "discountPercentage": 50,
-    "couponCode": "BLACK60OFF",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FGZ6FCGY?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1906e806.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T21:11:50.948806+00:00",
     "likesCount": 1
   }
 ]
