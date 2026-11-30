@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-db39f37f",
+    "title": "Colchão Casal Emma Original 25cm 138x188cm Espuma Viscoelástica 3 Camadas",
+    "description": "🔥 **Colchão Casal Emma Original 25cm 138x188cm Espuma Viscoelástica 3 Camadas**  Procurando a noite de sono perfeita? O colchão mais premiado do Brasil está com o **menor preço his...",
+    "originalPrice": 2559.0,
+    "currentPrice": 1675.0,
+    "discountPercentage": 35,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B081NL5R39?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-db39f37f.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T12:51:05.911764+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-29af79e5",
     "title": "Sony PlayStation Store Gift Card R$ 550 (Digital)",
     "description": "🎮 **Sony PlayStation Store Gift Card R$ 550 (Digital)**  Quer garantir seus jogos, DLCs e expansões favoritas na PSN economizando de verdade? Aproveite esse desconto especial para...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T11:05:19.064141+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-7e395c6d",
-    "title": "Ração Pedigree Nutrição Essencial Carne Para Cães Adultos 10,1kg",
-    "description": "🐕 **Ração Pedigree Nutrição Essencial Carne Para Cães Adultos 10,1kg**  Seu pet merece o melhor, e esse precinho é imperdível para garantir o estoque de ração por mais tempo!   💰 D...",
-    "originalPrice": 109.9,
-    "currentPrice": 61.23,
-    "discountPercentage": 44,
-    "couponCode": "FECHAR",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B098P6Z38R?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-7e395c6d.jpg",
-    "store": "amazon",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T11:04:16.633595+00:00",
     "likesCount": 1
   }
 ]
