@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-41f0ffba",
+    "title": "Play-Doh Massinha de Modelar Brincando de Dentista com 9 Acessórios e 6 Potes",
+    "description": "🦷 **Play-Doh Massinha de Modelar Brincando de Dentista com 9 Acessórios e 6 Potes**  A diversão e a imaginação estão garantidas com um dos brinquedos favoritos da criançada! Perfei...",
+    "originalPrice": null,
+    "currentPrice": 61.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B08T1KT63Y?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-41f0ffba.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T11:25:22.270574+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-cb720f3c",
     "title": "2x Lâminas de Reposição Phillips OneBlade Intimate Skin Protect",
     "description": "🔥 **2x Lâminas de Reposição Phillips OneBlade Intimate Skin Protect**  Menor preço histórico para garantir suas lâminas de reposição com máxima economia e cuidado para as áreas sen...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T01:04:21.124283+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-6cb85869",
-    "title": "Balança Digital de Bioimpedância Medição Corporal por App Bluetooth Até 180Kg",
-    "description": "⚖️ **Balança Digital de Bioimpedância Medição Corporal por App Bluetooth Até 180Kg**  Monitorar sua saúde e evolução física ficou muito mais prático e inteligente! Com conexão via...",
-    "originalPrice": 32.99,
-    "currentPrice": 24.69,
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0F8C4M33R?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6cb85869.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T01:04:17.466745+00:00",
     "likesCount": 1
   }
 ]
