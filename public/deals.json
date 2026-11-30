@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-cb5a5966",
+    "title": "Echo Show 5 (Geração mais recente) | Smart Display com Alexa Cor Preta",
+    "description": "🔥 **Echo Show 5 (Geração mais recente) | Smart Display com Alexa Cor Preta**  Transforme sua casa em um ambiente inteligente! O novo Echo Show 5 traz som ainda mais potente, graves...",
+    "originalPrice": null,
+    "currentPrice": 649.99,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B09B2TSNNN?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-cb5a5966.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T13:33:46.332162+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-03f8b44f",
     "title": "Placa Mãe Asrock B450m-hdv R4.0 B450 Amd Am4 Matx Ddr4",
     "description": "🔥 **Placa Mãe Asrock B450m-hdv R4.0 B450 Amd Am4 Matx Ddr4**  Upgrade garantido para o seu setup! A escolha perfeita para quem busca estabilidade, ótimo custo-benefício e compatibi...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T12:07:22.847075+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-caff9ec7",
-    "title": "Mochila Prova D'água Reforçada Expansível para Viagens e Dia a Dia Preto",
-    "description": "🎒 **Mochila Prova D'água Reforçada Expansível para Viagens e Dia a Dia Preto**  Procurando a companheira ideal para o trabalho, faculdade ou aquela viagem de fim de semana? Essa mo...",
-    "originalPrice": null,
-    "currentPrice": 79.0,
-    "discountPercentage": null,
-    "couponCode": "PROMOFASHION",
-    "affiliateUrl": "https://www.mercadolivre.com.br/mochila-prova-dagua-reforcada-expansivel-para-viagens-dia-preto/p/MLB80077601?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-caff9ec7.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T12:06:23.777502+00:00",
     "likesCount": 1
   }
 ]
