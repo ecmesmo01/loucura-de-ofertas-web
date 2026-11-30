@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-46a9a4d5",
+    "title": "Óleo Capilar Pinga Cenoura e Oliva 50ml - Lola Cosmetics",
+    "description": "✨ **Óleo Capilar Pinga Cenoura e Oliva 50ml - Lola Cosmetics**  Cuide dos seus cabelos com nutrição intensa e aquele brilho radiante que você ama! Aproveite o desconto selecionando...",
+    "originalPrice": null,
+    "currentPrice": 15.81,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07QHKCG9N?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-46a9a4d5.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T10:53:14.445171+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-b1668ad7",
     "title": "Papel Toalha Multiuso Snob Folha Dupla 360 Folhas",
     "description": "🧻 **Papel Toalha Multiuso Snob Folha Dupla 360 Folhas - 3 Rolos**  O queridinho da limpeza com um desconto absurdo que você não pode perder! Estoque garantido pelo menor preço.  📉...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T00:19:27.765007+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-48b80d79",
-    "title": "Pasta de Amendoim Dr. Peanut Leite em Pó 600g",
-    "description": "🥜 **Pasta de Amendoim Dr. Peanut Leite em Pó 600g**  Para os fãs de um docinho saudável e irresistível, essa é a hora de garantir o estoque! A queridinha do Brasil com aquele sabor...",
-    "originalPrice": 69.0,
-    "currentPrice": 37.0,
-    "discountPercentage": 46,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/dr-peanut-pasta-de-amendoim-600g-sabor-leite-em-po/p/MLB50887746?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-48b80d79.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T23:59:13.476329+00:00",
     "likesCount": 1
   }
 ]
