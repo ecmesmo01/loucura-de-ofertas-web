@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-05d679a5",
+    "title": "Philips OneBlade Pro Barbeador e Aparador Elétrico 12 Tamanhos em 1 Pente",
+    "description": "🔥 **Philips OneBlade Pro Barbeador e Aparador Elétrico 12 Tamanhos em 1 Pente**  O suprassumo das OneBlades atingiu simplesmente o seu menor valor histórico! A ferramenta definitiv...",
+    "originalPrice": 341.0,
+    "currentPrice": 220.0,
+    "discountPercentage": 35,
+    "couponCode": "15OFFPRIME",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0F3BKFZR7?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-05d679a5.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-30T11:34:16.950308+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-e0e70f50",
     "title": "Bolsa Transversal Tommy Hilfiger Reporter Bag Preto",
     "description": "🔥 **Bolsa Transversal Tommy Hilfiger Reporter Bag Preto**  Procurando estilo e praticidade para o seu dia a dia? Esse modelo icônico da Tommy Hilfiger está com um preço imperdível...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T03:03:02.236876+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-74ca78de",
-    "title": "Fita LED Neon Flex 8W 120 Leds/m 25m 12V IP65 Azul",
-    "description": "💡 **Fita LED Neon Flex 8W 120 Leds/m 25m 12V IP65 Azul**  Transforme e modernize qualquer ambiente com um efeito luminoso incrível, profissional e super charmoso! Ideal para decora...",
-    "originalPrice": null,
-    "currentPrice": 31.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B09Z76HCH7?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-74ca78de.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T03:01:09.511967+00:00",
     "likesCount": 1
   }
 ]
