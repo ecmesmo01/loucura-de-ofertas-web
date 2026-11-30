@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-603c149a",
+    "title": "Aspirador de Pó Philco Vertical 2 em 1 1450W (127V/220V)",
+    "description": "🧹 **Aspirador de Pó Philco Vertical 2 em 1 1450W (127V/220V)**  Facilite a sua faxina diária com muito mais praticidade e potência! Um modelo versátil que funciona tanto na vertica...",
+    "originalPrice": 241.0,
+    "currentPrice": 129.9,
+    "discountPercentage": 46,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0C44K7N7G?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-603c149a.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-30T10:32:19.662452+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-4301de2d",
     "title": "Gaveteiro Maia 3 Gavetas com Rodízios Preto Politorno",
     "description": "🔥 **Gaveteiro Maia 3 Gavetas com Rodízios Preto Politorno**  Organize seu escritório, quarto ou home office com muito estilo e praticidade! Este gaveteiro da Politorno conta com ro...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T23:25:49.037245+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-ba810378",
-    "title": "Kit 2 Unidades: Freecô Bloqueador De Odores Sanitários Original 60ml",
-    "description": "🔥 **Kit 2 Unidades: Freecô Bloqueador De Odores Sanitários Original 60ml**  Adeus, constrangimento! Garanta o seu bloqueador de odores queridinho com um super preço selecionando a...",
-    "originalPrice": 10.8,
-    "currentPrice": 5.4,
-    "discountPercentage": 50,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B075NMMDPN?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ba810378.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T23:24:12.401508+00:00",
     "likesCount": 1
   }
 ]
