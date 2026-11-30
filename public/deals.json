@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b0822058",
+    "title": "POLO OGOCHI",
+    "description": "POLO OGOCHI várias cores disponíveis  Camisa Gola Polo Ogochi Slim  De R$ 119 por R$ 92 Use o Cupom: CYBERMODA 🎟️  🛒 Compre com desconto aqui: https://produto.mercadolivre.com.br/M...",
+    "originalPrice": 119.0,
+    "currentPrice": 92.0,
+    "discountPercentage": 23,
+    "couponCode": "CYBERMODA",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5065672850?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b0822058.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T20:55:52.283555+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-d95128a5",
     "title": "70 CONTO EM UM TÊNIS É LOUCURA",
     "description": "70 CONTO EM UM TÊNIS É LOUCURA  Tênis Kappa Run 200 (4 cores)  De R$ 169 por R$ 71 no Pix Use o Cupom: CYBERMODA  🎟️ + Selecione Pix  Loja Oficial Kappa no ML  🛒 Compre com descont...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T12:35:02.075257+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-63c6ea2a",
-    "title": "Camiseta Dry-fit Preta Caveira Unisex Dark Lab",
-    "description": "🔥 **Camiseta Dry-fit Preta Caveira Unisex Dark Lab**  Para turbinar seus treinos com máximo conforto, estilo e alta respirabilidade! Perfeita para qualquer atividade física, unindo...",
-    "originalPrice": 79.0,
-    "currentPrice": 29.0,
-    "discountPercentage": 63,
-    "couponCode": "GARANTIR",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3800842215-camiseta-dry-fit-preta-caveira-unisex-dark-lab-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-63c6ea2a.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T12:34:58.950949+00:00",
     "likesCount": 1
   }
 ]
