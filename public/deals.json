@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-a023ec5b",
+    "title": "CADEIRA POR 80 CONTO 😱",
+    "description": "CADEIRA POR 80 CONTO 😱  Cadeira de Escritório Diretor Jadel Preta Healer  De R$ 339 por R$ 81 no Pix Use o Cupom: ULTIMOBLACK 🎟️ + Selecione Pix  🛒 Compre com desconto aqui: https:...",
+    "originalPrice": 339.0,
+    "currentPrice": 81.0,
+    "discountPercentage": 76,
+    "couponCode": "ULTIMOBLACK",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0D9MSVSSP?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a023ec5b.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T22:12:48.959606+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-55c2e5a4",
     "title": "PRECINHO NO CETAPHILL",
     "description": "PRECINHO NO CETAPHILL  Cetaphil Loção Hidratante Corporal e Facial 473ml  De R$ 109 por R$ 55 no Pix  PARA CHEGAR NO VALOR: - resgate o cupom: ULTIMOBLACK 🎟️ - selecione Pix como p...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T20:24:51.651762+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-032dc095",
-    "title": "OLHA A HORA",
-    "description": "OLHA A HORA  Relógio Casio G-shock Digital  De R$ 599 por R$ 254  Cupom: CYBERMODA 🎟️  🛒 Compre com desconto aqui: https://www.mercadolivre.com.br/p/MLB17803930?matt_word=vpn1234&m...",
-    "originalPrice": 599.0,
-    "currentPrice": 254.0,
-    "discountPercentage": 58,
-    "couponCode": "CYBERMODA",
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB17803930?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-032dc095.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T20:24:34.295120+00:00",
     "likesCount": 1
   }
 ]
