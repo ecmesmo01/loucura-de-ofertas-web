@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-3acfaaed",
+    "title": "L'Oréal Paris Elseve Óleo Extraordinário Finalizador Capilar 100ml",
+    "description": "🔥 **L'Oréal Paris Elseve Óleo Extraordinário Finalizador Capilar 100ml**  O queridinho para salvar o cabelo daquela opacidade voltou por um preço IMPERDÍVEL! Garanta fios nutridos,...",
+    "originalPrice": 59.0,
+    "currentPrice": 18.0,
+    "discountPercentage": 69,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07H113TPQ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3acfaaed.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T02:33:12.799409+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-a0202ffb",
     "title": "Conjunto Sala de Jantar Madesa Evelin Mesa Tampo de Vidro com 4 Cadeiras (Rustic/Crema/Imperial)",
     "description": "🔥 **Conjunto Sala de Jantar Madesa Evelin Mesa Tampo de Vidro com 4 Cadeiras (Rustic/Crema/Imperial)**  Procurando renovar a sua sala de jantar com muito estilo e elegância? Este c...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-29T20:36:08.307878+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-cc67903e",
-    "title": "Caixa de Som Bluetooth JBL Partybox Club 130 160W RMS",
-    "description": "🔥 **Caixa de Som Bluetooth JBL Partybox Club 130 160W RMS**  O novo modelo da caixona da JBL chegou com tudo para transformar qualquer rolê em um verdadeiro festival! Som potente d...",
-    "originalPrice": 1818.0,
-    "currentPrice": 1727.0,
-    "discountPercentage": 5,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0H8QHDDR7?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-cc67903e.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T20:22:13.325443+00:00",
     "likesCount": 1
   }
 ]
