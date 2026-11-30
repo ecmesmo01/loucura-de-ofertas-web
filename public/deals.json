@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-888c8d82",
+    "title": "Smartphone Samsung Galaxy Z Fold6 512GB 5G, 12GB RAM",
+    "description": "🔥 **Smartphone Samsung Galaxy Z Fold6 512GB 5G, 12GB RAM**  O dobrável mais desejado do momento com um preço histórico! Tecnologia de ponta, tela imersiva e desempenho máximo que c...",
+    "originalPrice": null,
+    "currentPrice": 4899.0,
+    "discountPercentage": null,
+    "couponCode": "25IMPERDIVEL",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0D9332XX9?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-888c8d82.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T11:05:19.064141+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-7e395c6d",
     "title": "Ração Pedigree Nutrição Essencial Carne Para Cães Adultos 10,1kg",
     "description": "🐕 **Ração Pedigree Nutrição Essencial Carne Para Cães Adultos 10,1kg**  Seu pet merece o melhor, e esse precinho é imperdível para garantir o estoque de ração por mais tempo!   💰 D...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T00:29:13.176645+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-a1e92f80",
-    "title": "Papel Higiênico Personal Vip Folha Tripla 32 Rolos",
-    "description": "🧻 **Papel Higiênico Personal Vip Folha Tripla 32 Rolos**  O máximo em maciez e absorção para o seu dia a dia! Cada folha sai por apenas R$ 1,29. Qualidade superior que rende muito...",
-    "originalPrice": 41.0,
-    "currentPrice": 1.29,
-    "discountPercentage": 97,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0C75GP7VP?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a1e92f80.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T00:28:12.444222+00:00",
     "likesCount": 1
   }
 ]
