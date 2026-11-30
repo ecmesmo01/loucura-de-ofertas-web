@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-6d2ee5ec",
+    "title": "Quebra-Cabeça Disney Collector's Edition A Bela Adormecida 1000 Peças Ravensburger",
+    "description": "🧩 **Quebra-Cabeça Disney Collector's Edition A Bela Adormecida 1000 Peças Ravensburger**  Para os fãs de clássicos e apaixonados por desafios! Relaxe e monte uma verdadeira obra de...",
+    "originalPrice": null,
+    "currentPrice": 226.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CPFKP7VX?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6d2ee5ec.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T09:21:14.874103+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-3c9a07a9",
     "title": "Fone de Ouvido Bluetooth Sem Fio Basike Tws Gancho Aberto Confortável Antissuor Academia",
     "description": "➡️ Fone de Ouvido Bluetooth Sem Fio Basike Tws Gancho Aberto Confortável Antissuor Academia  ✅ R$ 85 😱😱  🛒 Compre com desconto aqui: https://shopee.com.br/opaanlp/1658183207/235995...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T22:50:13.573256+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-cf2ec5d5",
-    "title": "Perfume Feminino L'Eau de Parfum La Vie Est Belle Lancôme 100ml",
-    "description": "✨ **Perfume Feminino L'Eau de Parfum La Vie Est Belle Lancôme 100ml**  Procurando aquela fragrância marcante, sofisticada e inesquecível? O clássico da Lancôme com notas envolvente...",
-    "originalPrice": 1129.0,
-    "currentPrice": 587.0,
-    "discountPercentage": 48,
-    "couponCode": "GARANTIR",
-    "affiliateUrl": "https://www.mercadolivre.com.br/perfume-feminino-l-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-notas-de-iris-nobre-baunilha-e-praline-la-vie-est-belle-lancome-frasco-com-100ml/p/MLB6140723?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-cf2ec5d5.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-29T22:35:02.693564+00:00",
     "likesCount": 1
   }
 ]
