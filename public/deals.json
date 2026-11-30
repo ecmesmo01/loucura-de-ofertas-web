@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e1c4bf51",
+    "title": "Bolsa Térmica Marmita Transversal 13,5L",
+    "description": "🔥 **Bolsa Térmica Marmita Transversal 13,5L**  Chegou a companheira ideal para a sua rotina! Mantenha suas refeições na temperatura perfeita com muito estilo, praticidade e espaço...",
+    "originalPrice": 78.0,
+    "currentPrice": 26.0,
+    "discountPercentage": 67,
+    "couponCode": "SEMPREML",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB28726333?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e1c4bf51.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T13:57:52.408119+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-02822319",
     "title": "Regata Oversized Masculina / Streetwear Tamanho Grande",
     "description": "🔥 **Regata Oversized Masculina / Streetwear Tamanho Grande**  Atualize o seu estilo com aquela peça indispensável para o streetwear! Modelagem oversized super confortável, ideal pa...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T12:32:20.600897+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-e2d5c539",
-    "title": "Garrafa Térmica Stanley AeroLight Fast Flow Cream Chevron 710ml",
-    "description": "🔥 **Garrafa Térmica Stanley AeroLight Fast Flow Cream Chevron 710ml**  Mantenha sua bebida na temperatura perfeita o dia todo com a qualidade lendária da Stanley! Leve, resistente...",
-    "originalPrice": 309.0,
-    "currentPrice": 146.75,
-    "discountPercentage": 53,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/garrafa-termica-stanley-aerolight-fast-flow-cream-chevron-710ml/p/MLB64540797?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e2d5c539.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-30T12:30:03.785621+00:00",
     "likesCount": 1
   }
 ]
