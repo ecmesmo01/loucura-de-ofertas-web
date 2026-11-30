@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1877bc51",
+    "title": "Smartphone Samsung Galaxy A37 5G 128GB 6GB RAM",
+    "description": "🔥 **Smartphone Samsung Galaxy A37 5G 128GB 6GB RAM**  Garanta já o seu com um super desconto por tempo limitado! Tecnologia 5G, espaço de sobra e desempenho incrível para o seu dia...",
+    "originalPrice": null,
+    "currentPrice": 1203.0,
+    "discountPercentage": null,
+    "couponCode": "SAMSUNGSMART",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GVT89H5W?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1877bc51.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T02:04:11.130295+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-a8ec7b81",
     "title": "Pack 12 Unidades Refrigerante Pepsi Lata Black Zero 350ml",
     "description": "🔥 **Pack 12 Unidades Refrigerante Pepsi Lata Black Zero 350ml**  Para garantir aquele refri geladinho sem sair da dieta e com um super desconto! Aproveite o preço especial no pack...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T20:15:11.647826+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-4fd9659b",
-    "title": "Teclado Sem Fio Logitech K250 Bluetooth com Conectividade Rápida e Fácil, Design Compacto, Teclado N",
-    "description": "🔥 **Teclado Sem Fio Logitech K250 Bluetooth com Conectividade Rápida e Fácil, Design Compacto, Teclado Numérico, Layout ABNT2, Teclas Resistentes a Derramamentos, Compatível com PC...",
-    "originalPrice": 129.9,
-    "currentPrice": 71.91,
-    "discountPercentage": 45,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FJ32RXFV?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-4fd9659b.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T20:15:08.018842+00:00",
     "likesCount": 1
   }
 ]
