@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-c252782d",
+    "title": "Perfume CK One Essence Parfum Intense 100ml - Calvin Klein",
+    "description": "🔥 **Perfume CK One Essence Parfum Intense 100ml - Calvin Klein**  Procurando por uma fragrância marcante com fixação e projeção absurdas? O clássico da Calvin Klein chegou em sua v...",
+    "originalPrice": 589.0,
+    "currentPrice": 305.0,
+    "discountPercentage": 48,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0D8J3GFBS?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c252782d.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-30T13:28:53.517998+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-3642315c",
     "title": "Coqueteleira Shaker Dark Lab 700ml",
     "description": "🔥 **Coqueteleira Shaker Dark Lab 700ml**  Vai começar o ano mantendo o foco nos treinos? Garanta sua garrafinha nova direto da Loja Oficial! Perfeita para preparar seus shakes, sup...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T12:00:16.221803+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-d0922a9c",
-    "title": "Papel Higiênico Personal VIP Folha Tripla 32 Rolos",
-    "description": "🧻 **Papel Higiênico Personal VIP Folha Tripla 32 Rolos**  Estoque limitadíssimo para essa super oferta! Garanta o seu papel higiênico de alta qualidade por um preço incrível, saind...",
-    "originalPrice": 65.0,
-    "currentPrice": 34.0,
-    "discountPercentage": 48,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0C75GP7VP?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d0922a9c.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T11:58:22.114365+00:00",
     "likesCount": 1
   }
 ]
