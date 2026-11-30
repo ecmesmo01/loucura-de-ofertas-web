@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b89f3821",
+    "title": "Smartphone Apple iPhone 15 128GB",
+    "description": "🔥 **Smartphone Apple iPhone 15 128GB**  A oportunidade que faltava para você garantir o seu iPhone novo com um super desconto no pagamento à vista! Aproveite o preço despencado.  📉...",
+    "originalPrice": 4599.0,
+    "currentPrice": 3419.0,
+    "discountPercentage": 26,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CP6CVJSG?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b89f3821.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T13:07:49.262539+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-749ed131",
     "title": "Kit com 9 Pares de Meias Sapatilha Kappa",
     "description": "🧦 **Kit com 9 Pares de Meias Sapatilha Kappa**  O melhor custo-benefício para renovar suas meias com qualidade e economia! Perfeitas para o dia a dia e treinos, garantindo máximo c...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T11:25:59.765958+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-41f0ffba",
-    "title": "Play-Doh Massinha de Modelar Brincando de Dentista com 9 Acessórios e 6 Potes",
-    "description": "🦷 **Play-Doh Massinha de Modelar Brincando de Dentista com 9 Acessórios e 6 Potes**  A diversão e a imaginação estão garantidas com um dos brinquedos favoritos da criançada! Perfei...",
-    "originalPrice": null,
-    "currentPrice": 61.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B08T1KT63Y?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-41f0ffba.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T11:25:22.270574+00:00",
     "likesCount": 1
   }
 ]
