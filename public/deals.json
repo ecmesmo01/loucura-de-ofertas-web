@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-3dd84066",
+    "title": "NexGard Antipulgas e Carrapatos para Cães de 10,1 a 25kg 1 Tablete",
+    "description": "🐾 **NexGard Antipulgas e Carrapatos para Cães de 10,1 a 25kg 1 Tablete**  Proteção completa e de qualidade para o seu melhor amigo pelo menor preço! Garanta o cuidado que ele merec...",
+    "originalPrice": 132.99,
+    "currentPrice": 58.14,
+    "discountPercentage": 56,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07MZZMXPC?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3dd84066.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T10:34:14.957376+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-603c149a",
     "title": "Aspirador de Pó Philco Vertical 2 em 1 1450W (127V/220V)",
     "description": "🧹 **Aspirador de Pó Philco Vertical 2 em 1 1450W (127V/220V)**  Facilite a sua faxina diária com muito mais praticidade e potência! Um modelo versátil que funciona tanto na vertica...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T23:31:08.256080+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-10e106c6",
-    "title": "Kindle 16 GB (modelo mais recente)",
-    "description": "🔥 **Kindle 16 GB (modelo mais recente)** e o aguardado **Kindle Colorsoft 16 GB** estão com preços espetaculares por tempo limitado! Se você quer elevar sua experiência de leitura...",
-    "originalPrice": 899.0,
-    "currentPrice": 709.0,
-    "discountPercentage": 21,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0G4SL3W21?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-10e106c6.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T23:25:49.037245+00:00",
     "likesCount": 1
   }
 ]
