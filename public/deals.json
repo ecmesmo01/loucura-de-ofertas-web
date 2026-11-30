@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-25c1da26",
+    "title": "Chaleira Elétrica Sensacional 1.8L Inox com Preto 1000W com Desligamento Automático",
+    "description": "🔥 **Chaleira Elétrica Sensacional 1.8L Inox com Preto 1000W com Desligamento Automático**  Praticidade na cozinha! Prepare chás, café ou água para receitas em poucos minutos, com t...",
+    "originalPrice": 46.98,
+    "currentPrice": 38.98,
+    "discountPercentage": 17,
+    "couponCode": "MERCADOLIVRE",
+    "affiliateUrl": "https://www.mercadolivre.com.br/chaleira-eletrica-sensacional-18l-inox-com-preto-1000w-com-desligamento-automatico/p/MLB67283841?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-25c1da26.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T11:28:19.608490+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-c1d5609b",
     "title": "Shampoo Fusion Wella Professionals 1000 ml",
     "description": "🔥 **Shampoo Fusion Wella Professionals 1000 ml**  O queridinho dos salões em tamanho profissional com um desconto simplesmente imperdível para o seu cronograma capilar! Recuperação...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T01:59:11.636495+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-dae4bc9e",
-    "title": "Enxaguante Bucal Colgate Plax Soft Mint Sem Álcool 2L",
-    "description": "🔥 **Enxaguante Bucal Colgate Plax Soft Mint Sem Álcool 2L**  Garanta aquela sensação de hálito fresco prolongado e proteção avançada para a sua saúde bucal por um preço excelente!...",
-    "originalPrice": null,
-    "currentPrice": 28.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07Q96TZF2?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-dae4bc9e.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T01:37:48.301644+00:00",
     "likesCount": 1
   }
 ]
