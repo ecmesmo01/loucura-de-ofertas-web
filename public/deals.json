@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-d6f06d9e",
+    "title": "Varal de Chão 3 Andares Dobrável",
+    "description": "🔥 **Varal de Chão 3 Andares Dobrável**  Problema de espaço para secar as roupas? Esse varal vertical é a solução perfeita para otimizar qualquer cantinho da sua casa! Ele é dobráve...",
+    "originalPrice": 129.0,
+    "currentPrice": 54.0,
+    "discountPercentage": 58,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB79501652?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d6f06d9e.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T14:42:50.517113+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-3526818c",
     "title": "Tênis Fila Court 90 Feminino e Masculino",
     "description": "🔥 **Tênis Fila Court 90 Feminino e Masculino**  Estilo clássico, conforto incomparável e aquele preço que você não vai acreditar! Perfeito para acompanhar você em qualquer momento...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T13:03:55.249029+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-89826cce",
-    "title": "Fogão Itatiaia Star New 4 Bocas Mesa Inox Forno 48L Bivolt",
-    "description": "🔥 **Fogão Itatiaia Star New 4 Bocas Mesa Inox Forno 48L Bivolt**  Deixe sua cozinha mais moderna e prática com este super fogão! Conta com mesa em inox resistente, forno espaçoso d...",
-    "originalPrice": null,
-    "currentPrice": 550.9,
-    "discountPercentage": null,
-    "couponCode": "MELIMAIS274G",
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB38478684?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-89826cce.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T13:03:53.346169+00:00",
     "likesCount": 1
   }
 ]
