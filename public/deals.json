@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-5f7db0be",
+    "title": "Caixa de Som Bluetooth JBL Boombox 3 à Prova D'Água Preta",
+    "description": "🔥 **Caixa de Som Bluetooth JBL Boombox 3 à Prova D'Água Preta**  Procurando som potente de verdade para qualquer lugar? A JBL Boombox 3 entrega graves profundos com o poderoso JBL...",
+    "originalPrice": 1979.0,
+    "currentPrice": 1662.0,
+    "discountPercentage": 16,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0BF66H9XW?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5f7db0be.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T11:40:17.687514+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-c05db0b4",
     "title": "Sapateira e Organizador Com Zíper 9 Prateleiras Estante (Cor Preto)",
     "description": "🔥 **Sapateira e Organizador Com Zíper 9 Prateleiras Estante (Cor Preto)**  Chegou a solução perfeita para acabar com a bagunça dos calçados e otimizar o espaço do seu quarto ou clo...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T03:15:17.503389+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-898aaa48",
-    "title": "Fogão Cooktop a Gás 5 Bocas Essencial Vidro Preto Bivolt Itatiaia",
-    "description": "🔥 **Fogão Cooktop a Gás 5 Bocas Essencial Vidro Preto Bivolt Itatiaia**  Transforme o visual da sua cozinha e ganhe muito mais praticidade na hora de cozinhar! Esse cooktop da Itat...",
-    "originalPrice": null,
-    "currentPrice": 281.0,
-    "discountPercentage": null,
-    "couponCode": "DE-DESCONTO",
-    "affiliateUrl": "https://shopee.com.br/opaanlp/333540705/49969597366?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElwAAAAw9g1L52VbmJYVEwVKglX0g-8MWXcuUcA2HeNso6LjTo2A1TvjlRHNtj5Qb7eQFD56PVFRxRLaxqSMZyqPp2UrjF3s2gYXs4Frx63jF1rDnfBvMWAM7wKAYUS0W_npJNBXebuAwcHE3x1hq-5O1L0FJPL9RoEHA3WQnD_wCpk9Ry4tn7u8ChaAem-mn1Na7QapfhxM&mmp_pid=an_18386310690&uls_trackid=578gm88n00c1&utm_source=an_18386310690&utm_medium=affiliates&utm_campaign=id_1I6ZbEiqygj",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-898aaa48.jpg",
-    "store": "shopee",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T03:11:18.828434+00:00",
     "likesCount": 1
   }
 ]
