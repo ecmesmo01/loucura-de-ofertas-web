@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-fd16d914",
+    "title": "Escova Dental Elétrica Soni-k 100 Kess",
+    "description": "🦷 **Escova Dental Elétrica Soni-k 100 Kess**  NUNCA foi tão fácil e prático garantir um sorriso impecável! 🌟 A tecnologia sônica chegou para transformar a sua rotina de higiene buc...",
+    "originalPrice": 70.0,
+    "currentPrice": 61.48,
+    "discountPercentage": 12,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FKBYJS3C?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-fd16d914.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T00:44:09.872794+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-079c284e",
     "title": "Kit Pringles Tripack Festa do Futebol com 3 Sabores",
     "description": "🍿 **Kit Pringles Tripack Festa do Futebol com 3 Sabores**  Quem disse que Pringles não é janta? Garanta o seu estoque do snack mais irresistível com aquele preço que vale a pena! P...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-29T19:46:04.443581+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-6a5be5a0",
-    "title": "Bisglicinato De Magnésio Plus Vitafor 90 Cápsulas",
-    "description": "💊 **Bisglicinato De Magnésio Plus Vitafor 90 Cápsulas**  Garanta mais disposição, relaxamento muscular e saúde para o seu dia a dia com um dos melhores suplementos do mercado com u...",
-    "originalPrice": 121.0,
-    "currentPrice": 71.0,
-    "discountPercentage": 41,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/bisglicinato-de-magnesio-vitafor-magnesio-plus-90-capsulas/p/MLB24160695?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6a5be5a0.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T19:45:10.457650+00:00",
     "likesCount": 1
   }
 ]
