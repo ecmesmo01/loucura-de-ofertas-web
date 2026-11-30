@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-69b3961f",
+    "title": "Smartphone Motorola Moto G17 256GB",
+    "description": "🔥 **Smartphone Motorola Moto G17 256GB**  Bateu aquela dúvida na hora de trocar de celular? O Moto G17 com espaço de sobra de 256GB está com um preço simplesmente inacreditável usa...",
+    "originalPrice": 1079.0,
+    "currentPrice": 789.0,
+    "discountPercentage": 27,
+    "couponCode": "25IMPERDIVEL",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GKPXSZR6?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-69b3961f.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T00:58:17.127525+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-964c8357",
     "title": "Shampoo Anticaspa Head & Shoulders Old Spice 650ml",
     "description": "🔥 **Shampoo Anticaspa Head & Shoulders Old Spice 650ml**  O cuidado que você já conhece com o toque da fragrância que você adora! Garanta o seu com aquele super desconto que vale a...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T19:57:10.669484+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-903841e2",
-    "title": "Aspirador de Pó WAP Automotivo Portátil 180W 12V",
-    "description": "🚗 **Aspirador de Pó WAP Automotivo Portátil 180W 12V**  Deixe seu carro sempre impecável com muita praticidade! Ideal para alcançar cantinhos difíceis, estofados e tapetes, com a p...",
-    "originalPrice": 119.0,
-    "currentPrice": 69.0,
-    "discountPercentage": 42,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0G5Z3PZPW?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-903841e2.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T19:55:12.522388+00:00",
     "likesCount": 1
   }
 ]
