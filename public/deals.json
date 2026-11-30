@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-6e23eae3",
+    "title": "Desinfetante Líquido Lysoform Original 5L",
+    "description": "🔥 **Desinfetante Líquido Lysoform Original 5L**  Garanta a máxima proteção e limpeza profunda da sua casa com o queridinho da higienização pelo menor preço!   💡 **Dica de economia:...",
+    "originalPrice": null,
+    "currentPrice": 32.49,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07N4FX3TC?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6e23eae3.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T12:10:17.167914+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-35948c21",
     "title": "Chinelo Kenner Rakkar Summer Original Masculino",
     "description": "🔥 **Chinelo Kenner Rakkar Summer Original Masculino**  Procurando o máximo de conforto e estilo para o seu dia a dia? Garanta a sua Kenner original direto da loja oficial com um su...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T03:42:31.335514+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-11d1529f",
-    "title": "Placa Mãe Gigabyte Z790 Aorus Elite AX LGA 1700 DDR5 Wi-Fi 6E",
-    "description": "⚡ **Placa Mãe Gigabyte Z790 Aorus Elite AX LGA 1700 DDR5 Wi-Fi 6E**  Para quem busca o máximo de desempenho para processadores Intel de ponta! Equipada com suporte a memórias DDR5,...",
-    "originalPrice": null,
-    "currentPrice": 1244.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0BH9DXY38?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-11d1529f.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T03:42:15.542716+00:00",
     "likesCount": 1
   }
 ]
