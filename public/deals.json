@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-9ddbf475",
+    "title": "Perfume Boticário Quasar Blue 100ml",
+    "description": "🔥 **Perfume Boticário Quasar Blue 100ml**  Procurando aquela fragrância marcante e refrescante para o dia a dia? O clássico Quasar Blue está com um desconto simplesmente imperdível...",
+    "originalPrice": 164.0,
+    "currentPrice": 74.0,
+    "discountPercentage": 55,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB39016247?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9ddbf475.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T13:21:52.590154+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-072ceebc",
     "title": "Kit 12 Potes Herméticos Electrolux com Tampa",
     "description": "📦 **Kit 12 Potes Herméticos Electrolux com Tampa**  Deixe sua cozinha muito mais organizada e seus alimentos conservados por muito mais tempo com este kit completo da Electrolux! P...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T11:43:24.288921+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f2176e79",
-    "title": "Protetor Solar Corporal Sundown Praia e Piscina FPS 50 200ml",
-    "description": "☀️ **Protetor Solar Corporal Sundown Praia e Piscina FPS 50 200ml**  O preço despencou e é a hora certa para garantir a proteção da sua pele com aquele super desconto!   De ~~R$ 66...",
-    "originalPrice": 66.0,
-    "currentPrice": 29.0,
-    "discountPercentage": 56,
-    "couponCode": "PROGRAME",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B079VQJZJR?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f2176e79.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T11:43:22.389751+00:00",
     "likesCount": 1
   }
 ]
