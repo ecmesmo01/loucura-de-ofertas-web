@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-7cf302ec",
+    "title": "G-SHOCK CARBON É O MAIS BRABO",
+    "description": "G-SHOCK CARBON É O MAIS BRABO  Relógio Casio G-Shock Carbon  De R$ 819 por R$ 334 Use o Cupom: CYBERMODA 🎟️    Vendido por Loja Oficial no ML  🛒 Compre com desconto aqui: https://w...",
+    "originalPrice": 819.0,
+    "currentPrice": 334.0,
+    "discountPercentage": 59,
+    "couponCode": "CYBERMODA",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB17822926?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-7cf302ec.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T20:42:33.814075+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-630d2e4b",
     "title": "ARAMIS É DE PATRÃO",
     "description": "ARAMIS É DE PATRÃO  Kit com 2 Camisetas Aramis Basic  De R$ 400 por R$ 184 em 6x Use o Cupom: CYBERMODA 🎟️  Vendido por Loja Oficial no ML  🛒 Compre com desconto aqui: https://prod...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-29T11:06:13.471235+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-be10be32",
-    "title": "Sanduicheira Grill Elétrico Antiaderente Goo&Go 750W Preto",
-    "description": "🔥 **Sanduicheira Grill Elétrico Antiaderente Goo&Go 750W Preto**  Prepare lanches quentinhos, crocantes e saborosos em poucos minutos, sem grudar nada e com muita praticidade no se...",
-    "originalPrice": 89.0,
-    "currentPrice": 52.99,
-    "discountPercentage": 40,
-    "couponCode": "FRIDAY",
-    "affiliateUrl": "https://www.mercadolivre.com.br/sanduicheira-grill-eletrico-antiaderente-googo-750w-preto/p/MLB50358181?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-be10be32.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T11:06:03.428770+00:00",
     "likesCount": 1
   }
 ]
