@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-9076d455",
+    "title": "Jogo de Panelas Black+Decker Creme Marmorizado 9 Peças",
+    "description": "🍳 **Jogo de Panelas Black+Decker Creme Marmorizado 9 Peças**  Renove sua cozinha com muito estilo e sofisticação! Este jogo completo traz o revestimento marmorizado que garante mai...",
+    "originalPrice": 549.0,
+    "currentPrice": 224.38,
+    "discountPercentage": 59,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GV5YJBFM?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9076d455.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-30T12:47:10.908050+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-a3def7e9",
     "title": "Short Legging Gkd Sem Costura na Frente Zero Transparência Original",
     "description": "🔥 **Short Legging Gkd Sem Costura na Frente Zero Transparência Original**  Procurando o conforto perfeito para o treino ou para o dia a dia? Esse shortinho legging é zero transparê...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T10:55:15.082269+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-46a9a4d5",
-    "title": "Óleo Capilar Pinga Cenoura e Oliva 50ml - Lola Cosmetics",
-    "description": "✨ **Óleo Capilar Pinga Cenoura e Oliva 50ml - Lola Cosmetics**  Cuide dos seus cabelos com nutrição intensa e aquele brilho radiante que você ama! Aproveite o desconto selecionando...",
-    "originalPrice": null,
-    "currentPrice": 15.81,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07QHKCG9N?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-46a9a4d5.jpg",
-    "store": "amazon",
-    "category": "moda",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T10:53:14.445171+00:00",
     "likesCount": 1
   }
 ]
