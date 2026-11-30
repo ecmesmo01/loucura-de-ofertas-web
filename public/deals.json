@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-5f2d5bfc",
+    "title": "Smartphone Samsung Galaxy S26 5G 256GB 12GB RAM, Galaxy AI Câmera Tripla",
+    "description": "📱 **Smartphone Samsung Galaxy S26 5G 256GB 12GB RAM, Galaxy AI Câmera Tripla**  O queridinho do momento voltou com força total e com um super desconto para você garantir o seu topo...",
+    "originalPrice": null,
+    "currentPrice": 3798.0,
+    "discountPercentage": null,
+    "couponCode": "SAMSUNG200",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GKQTCXL8?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5f2d5bfc.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T11:35:19.898771+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-05d679a5",
     "title": "Philips OneBlade Pro Barbeador e Aparador Elétrico 12 Tamanhos em 1 Pente",
     "description": "🔥 **Philips OneBlade Pro Barbeador e Aparador Elétrico 12 Tamanhos em 1 Pente**  O suprassumo das OneBlades atingiu simplesmente o seu menor valor histórico! A ferramenta definitiv...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T03:04:59.935991+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-540bb44d",
-    "title": "Câmera IP Prova D'Água Infravermelho Externa WiFi HD 360",
-    "description": "🔥 **Câmera IP Prova D'Água Infravermelho Externa WiFi HD 360**  Garanta mais segurança para sua casa ou comércio com essa super oferta no Mercado Livre! Aproveite o cupom de descon...",
-    "originalPrice": null,
-    "currentPrice": 159.0,
-    "discountPercentage": null,
-    "couponCode": "MELIG11",
-    "affiliateUrl": "https://www.mercadolivre.com.br/camera-ip-prova-dagua-infravermelho-externa-wifi-hd-360/p/MLB50617460?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-540bb44d.jpg",
-    "store": "mercadolivre",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T03:03:02.236876+00:00",
     "likesCount": 1
   }
 ]
