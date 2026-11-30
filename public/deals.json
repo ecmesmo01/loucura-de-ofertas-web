@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-072ceebc",
+    "title": "Kit 12 Potes Herméticos Electrolux com Tampa",
+    "description": "📦 **Kit 12 Potes Herméticos Electrolux com Tampa**  Deixe sua cozinha muito mais organizada e seus alimentos conservados por muito mais tempo com este kit completo da Electrolux! P...",
+    "originalPrice": 129.0,
+    "currentPrice": 64.0,
+    "discountPercentage": 50,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B09XJL4B9H?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-072ceebc.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T13:21:50.423231+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-186ccf01",
     "title": "Árvore De Natal Pinheiro Canadense Luxo 1,80M 800 Galhos + 5 Bolas",
     "description": "🌲 **Árvore De Natal Pinheiro Canadense Luxo 1,80M 800 Galhos + 5 Bolas**  Quer deixar sua casa pronta para as festas com a mais vendida e bem avaliada do momento? Essa é a escolha...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T11:43:22.389751+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-8d3d00d8",
-    "title": "Apple AirPods 4 (com Cancelamento Ativo de Ruído)",
-    "description": "🎧 **Apple AirPods 4 (com Cancelamento Ativo de Ruído)**  Garanta o som impecável da Apple com aquele super desconto que vale a pena! Tecnologia de ponta, conforto incomparável e áu...",
-    "originalPrice": null,
-    "currentPrice": 974.0,
-    "discountPercentage": null,
-    "couponCode": "15IMPERDIVEL",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0HJB9STFM?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8d3d00d8.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T11:43:20.639082+00:00",
     "likesCount": 1
   }
 ]
