@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-37269193",
+    "title": "Sérum Pantene Leave-in Bambu 95ml",
+    "description": "✨ **Sérum Pantene Leave-in Bambu 95ml**  Diga adeus ao frizz e conquiste fios muito mais macios, nutridos e protegidos no seu dia a dia! 💚🌿  📉 De R$ 49,90 ⚡ **Por apenas: R$ 18,75*...",
+    "originalPrice": 49.9,
+    "currentPrice": 18.75,
+    "discountPercentage": 62,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GKCCZ7CY?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-37269193.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T14:17:01.059472+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-115fd6fe",
     "title": "Kit com 5 Camisetas Dry All Black Alpha",
     "description": "🔥 **Kit com 5 Camisetas Dry All Black Alpha**  Renove seu guarda-roupa com muito estilo, conforto e tecnologia para o dia a dia ou para treinar!   📉 De R$ 249,00 por **apenas R$ 11...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T12:41:11.572682+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-aae86571",
-    "title": "Panela de Pressão Elétrica Electrolux por Rita Lobo 6L Preta Experience Digital 110v",
-    "description": "🔥 **Panela de Pressão Elétrica Electrolux por Rita Lobo 6L Preta Experience Digital 110v**  Essa é para quem quer praticidade e sofisticação na cozinha! A queridinha da Rita Lobo e...",
-    "originalPrice": 739.0,
-    "currentPrice": 337.0,
-    "discountPercentage": 54,
-    "couponCode": "MELIMAIS274G",
-    "affiliateUrl": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-electrolux-por-rita-lobo-6l-preta-experience-digital-pcc20/p/MLB15504443?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-aae86571.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T12:41:09.395997+00:00",
     "likesCount": 1
   }
 ]
