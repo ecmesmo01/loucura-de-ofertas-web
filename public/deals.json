@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-6a434782",
+    "title": "Ar Condicionado 9000 Btus Split Inverter Midea Ecomaster",
+    "description": "❄️ **Ar Condicionado 9000 Btus Split Inverter Midea Ecomaster**  Quer clima perfeito o ano todo e economia na conta de luz? Esse modelo da Midea conta com tecnologia Inverter, que...",
+    "originalPrice": null,
+    "currentPrice": 1699.15,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0HK8T1R2R?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6a434782.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T13:02:53.653218+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-64a900aa",
     "title": "Kit 10 Potes Herméticos de Vidro 640ml",
     "description": "🔥 **Kit 10 Potes Herméticos de Vidro 640ml**  O queridinho para organizar a geladeira, marmitas da semana e manter a comida fresca por muito mais tempo! 🥗✨  De R$ 119,90 por apenas...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-30T11:22:19.632405+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-e4e0b355",
-    "title": "Panela de Pressão Elétrica Philco PPP01P 6L",
-    "description": "🍳 **Panela de Pressão Elétrica Philco PPP01P 6L**  Praticidade, rapidez e segurança para transformar o seu dia a dia na cozinha! Prepare feijão, carnes, sopas e muito mais com tota...",
-    "originalPrice": 549.0,
-    "currentPrice": 331.0,
-    "discountPercentage": 40,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-philco-ppp01p-6l/p/MLB16141679?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e4e0b355.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T11:22:17.831218+00:00",
     "likesCount": 1
   }
 ]
