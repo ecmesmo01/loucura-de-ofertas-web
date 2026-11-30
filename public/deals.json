@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b1668ad7",
+    "title": "Papel Toalha Multiuso Snob Folha Dupla 360 Folhas",
+    "description": "🧻 **Papel Toalha Multiuso Snob Folha Dupla 360 Folhas - 3 Rolos**  O queridinho da limpeza com um desconto absurdo que você não pode perder! Estoque garantido pelo menor preço.  📉...",
+    "originalPrice": 25.99,
+    "currentPrice": 10.32,
+    "discountPercentage": 60,
+    "couponCode": "PEDIDO",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CFSDVHFR?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b1668ad7.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T10:52:14.864041+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-7ff0389d",
     "title": "Liquidificador Forza Agratto 1,5L 850W",
     "description": "🔥 **Liquidificador Forza Agratto 1,5L 850W**  O básico essencial para a sua cozinha nunca mais faltar praticidade no preparo de vitaminas, sucos e receitas do dia a dia! Com 850W d...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T23:59:13.476329+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-dca21cd1",
-    "title": "Aparador de Pelos Philips All-in-One 9 em 1 Série 3000",
-    "description": "🔥 **Aparador de Pelos Philips All-in-One 9 em 1 Série 3000**  Procurando versatilidade na hora de cuidar do visual? Esse aparador completão faz tudo: cabelo, barba, pelos do corpo...",
-    "originalPrice": 249.0,
-    "currentPrice": 129.0,
-    "discountPercentage": 48,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FN5DD149?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-dca21cd1.jpg",
-    "store": "amazon",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-29T23:55:16.081701+00:00",
     "likesCount": 1
   }
 ]
