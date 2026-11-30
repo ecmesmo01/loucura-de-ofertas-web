@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-dae4bc9e",
+    "title": "Enxaguante Bucal Colgate Plax Soft Mint Sem Álcool 2L",
+    "description": "🔥 **Enxaguante Bucal Colgate Plax Soft Mint Sem Álcool 2L**  Garanta aquela sensação de hálito fresco prolongado e proteção avançada para a sua saúde bucal por um preço excelente!...",
+    "originalPrice": null,
+    "currentPrice": 28.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07Q96TZF2?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-dae4bc9e.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T01:37:48.301644+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-38587a38",
     "title": "Notebook Gamer ASUS TUF A16 FA607NUQ AMD Ryzen 7 16GB RAM 512GB SSD RTX 4050 144Hz W11",
     "description": "🔥 **Notebook Gamer ASUS TUF A16 FA607NUQ AMD Ryzen 7 16GB RAM 512GB SSD RTX 4050 144Hz W11**  Procurando a máquina definitiva para rodar seus jogos favoritos com máxima performance...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T20:14:09.878850+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b34b7220",
-    "title": "Biscoito Pedigree Biscrok Para Cães Adultos Raças Grandes 1Kg",
-    "description": "🐶 **Biscoito Pedigree Biscrok Para Cães Adultos Raças Grandes 1Kg**  Quer ver seu doguinho feliz e ainda economizar muito? Esse pacotão de 1kg é perfeito para garantir o petisco fa...",
-    "originalPrice": 38.0,
-    "currentPrice": 17.0,
-    "discountPercentage": 55,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07XJW7TKH?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b34b7220.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T20:14:07.579110+00:00",
     "likesCount": 1
   }
 ]
