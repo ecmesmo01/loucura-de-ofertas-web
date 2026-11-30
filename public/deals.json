@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1d70b5d7",
+    "title": "Bloqueador de Odores Sanitários Freecô Pocket 15ml",
+    "description": "🚽 **Bloqueador de Odores Sanitários Freecô Pocket 15ml**  O queridinho do banheiro com um super preço para garantir zero constrangimento onde você estiver! Prático, compacto e cabe...",
+    "originalPrice": null,
+    "currentPrice": 7.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07M73TYGL?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1d70b5d7.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T11:03:14.626071+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-12b4b379",
     "title": "Kit com 8 Unidades de Cargas para Aparelho de Depurar / Barbear Gillette Mach3",
     "description": "🔥 **Kit com 8 Unidades de Cargas para Aparelho de Depurar / Barbear Gillette Mach3**  O estoque do queridinho do barbear voltou com tudo! Garanta suas lâminas com um desconto absur...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T00:24:15.223215+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1f3fc7aa",
-    "title": "Mocassim Masculino Loafer Casual Premium Couro Confortável",
-    "description": "👞 **Mocassim Masculino Loafer Casual Premium Couro Confortável**  O calçado que transmite elegância e atitude em qualquer ocasião, agora com um super desconto para você renovar o v...",
-    "originalPrice": 216.0,
-    "currentPrice": 84.0,
-    "discountPercentage": 61,
-    "couponCode": "SEUCUPOM",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4300122793-mocassim-masculino-loafer-casual-premium-couro-confortavel-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1f3fc7aa.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T00:22:14.502631+00:00",
     "likesCount": 1
   }
 ]
