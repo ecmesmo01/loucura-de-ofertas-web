@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-2ce709b1",
+    "title": "Conjunto de Assadeiras Marinex em Vidro 6 Peças - Loja Oficial Nadir",
+    "description": "🍳 **Conjunto de Assadeiras Marinex em Vidro 6 Peças - Loja Oficial Nadir**  Hora de caprichar ainda mais nas suas receitas com a qualidade e durabilidade que só a Marinex oferece!...",
+    "originalPrice": 199.0,
+    "currentPrice": 126.0,
+    "discountPercentage": 37,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB27411322?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2ce709b1.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T14:27:47.651175+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-e9078509",
     "title": "Copo Térmico Stanley Quencher H2.0 FlowState 1.18L Ash",
     "description": "🔥 **Copo Térmico Stanley Quencher H2.0 FlowState 1.18L Ash**  Procurando o companheiro ideal para manter sua bebida gelada o dia todo? Encontramos o modelo mais desejado do momento...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T12:51:05.911764+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-29af79e5",
-    "title": "Sony PlayStation Store Gift Card R$ 550 (Digital)",
-    "description": "🎮 **Sony PlayStation Store Gift Card R$ 550 (Digital)**  Quer garantir seus jogos, DLCs e expansões favoritas na PSN economizando de verdade? Aproveite esse desconto especial para...",
-    "originalPrice": 550.0,
-    "currentPrice": 495.0,
-    "discountPercentage": 10,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/sony-playstation-store-gift-card-r-550-digital/p/MLB75723827?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-29af79e5.jpg",
-    "store": "mercadolivre",
-    "category": "games",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T12:50:04.417959+00:00",
     "likesCount": 1
   }
 ]
