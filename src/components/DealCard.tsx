@@ -19,7 +19,7 @@ interface DealCardProps {
 }
 
 const CATEGORY_FALLBACK_IMAGES: Record<string, string> = {
-  eletronicos: 'https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600&auto=format&fit=crop&q=80',
+  eletronicos: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&auto=format&fit=crop&q=80',
   informatica: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&auto=format&fit=crop&q=80',
   casa: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&auto=format&fit=crop&q=80',
   games: 'https://images.unsplash.com/photo-1600080972464-8e5f35f63d08?w=600&auto=format&fit=crop&q=80',
@@ -27,11 +27,33 @@ const CATEGORY_FALLBACK_IMAGES: Record<string, string> = {
   cupons: 'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600&auto=format&fit=crop&q=80',
 };
 
-const getCategoryFallbackImage = (category?: string) => {
+const getCategoryFallbackImage = (category?: string, title?: string) => {
+  const t = (title || '').toLowerCase();
+  if (t.includes('power bank') || t.includes('carregador portatil') || t.includes('carregador portátil') || t.includes('bateria portatil') || t.includes('bateria portátil')) {
+    return 'https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=600&auto=format&fit=crop&q=80';
+  }
+  if (t.includes('carregador') || t.includes('cabo usb') || t.includes('cabo type-c') || t.includes('cabo tipo c') || t.includes('cabo lightning')) {
+    return 'https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=600&auto=format&fit=crop&q=80';
+  }
+  if (t.includes('fone') || t.includes('headphone') || t.includes('headset') || t.includes('airpods') || t.includes('earbuds')) {
+    return 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80';
+  }
+  if (t.includes('suporte') || t.includes('articulado')) {
+    return 'https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600&auto=format&fit=crop&q=80';
+  }
+  if (t.includes('air fryer') || t.includes('fritadeira')) {
+    return 'https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?w=600&auto=format&fit=crop&q=80';
+  }
+  if (t.includes('camera') || t.includes('câmera') || t.includes('lampada') || t.includes('lâmpada')) {
+    return 'https://images.unsplash.com/photo-1557597774-9d273605dfa9?w=600&auto=format&fit=crop&q=80';
+  }
+  if (t.includes('chuteira') || t.includes('tenis') || t.includes('tênis')) {
+    return 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=80';
+  }
   if (category && CATEGORY_FALLBACK_IMAGES[category]) {
     return CATEGORY_FALLBACK_IMAGES[category];
   }
-  return 'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600&auto=format&fit=crop&q=80';
+  return 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&auto=format&fit=crop&q=80';
 };
 
 export const DealCard: React.FC<DealCardProps> = ({ deal }) => {
@@ -40,7 +62,7 @@ export const DealCard: React.FC<DealCardProps> = ({ deal }) => {
   const [likeCount, setLikeCount] = useState(deal.likesCount || 0);
 
   const resolveImageUrl = (url?: string | null) => {
-    if (!url) return getCategoryFallbackImage(deal.category);
+    if (!url) return getCategoryFallbackImage(deal.category, deal.title);
     if (url.startsWith('/images/deals/')) {
       // Prioritize raw GitHub CDN for instant sub-second delivery of new telegram photos
       return `https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public${url}`;
@@ -180,12 +202,24 @@ export const DealCard: React.FC<DealCardProps> = ({ deal }) => {
           loading="lazy"
           className="object-contain w-full h-full group-hover:scale-105 transition-transform duration-300 mix-blend-multiply dark:mix-blend-normal"
           onError={() => {
-            const fallback = getCategoryFallbackImage(deal.category);
+            const fallback = getCategoryFallbackImage(deal.category, deal.title);
             if (imgSrc !== fallback) {
               setImgSrc(fallback);
             }
           }}
         />
+
+        {/* Selo Oficial Loucura de Ofertas - Garantido e destacado em 100% dos cards do site */}
+        <div className="absolute bottom-2 right-2 z-10 w-20 sm:w-24 rounded-lg overflow-hidden border border-sky-400/70 shadow-lg pointer-events-none select-none transition-transform group-hover:scale-105">
+          <img 
+            src="/images/logo_badge.jpg" 
+            alt="Loucura de Ofertas" 
+            className="w-full h-auto object-cover block"
+            onError={(e) => {
+              (e.target as HTMLElement).style.display = 'none';
+            }}
+          />
+        </div>
 
         {deal.isVerified && (
           <div className="absolute bottom-2.5 left-3 z-10 inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-white/90 dark:bg-slate-900/90 text-emerald-700 dark:text-emerald-400 backdrop-blur-sm border border-emerald-500/20 shadow-sm pointer-events-none">
