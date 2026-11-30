@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-7ff0389d",
+    "title": "Liquidificador Forza Agratto 1,5L 850W",
+    "description": "🔥 **Liquidificador Forza Agratto 1,5L 850W**  O básico essencial para a sua cozinha nunca mais faltar praticidade no preparo de vitaminas, sucos e receitas do dia a dia! Com 850W d...",
+    "originalPrice": 110.0,
+    "currentPrice": 76.87,
+    "discountPercentage": 30,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07YDW9WDQ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-7ff0389d.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-30T10:50:15.545166+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-346699c5",
     "title": "Ferro a Vapor Mallory Júpiter Maxx 2 em 1 260ml 220v",
     "description": "🔥 **Ferro a Vapor Mallory Júpiter Maxx 2 em 1 260ml 220v**  Para quem não abre mão da praticidade na hora de passar as roupas! O Ferro Mallory Júpiter Maxx garante alta eficiência...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-29T23:55:16.081701+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-5acea5e7",
-    "title": "Ar Condicionado Split Hi Wall Inverter Samsung AI WindFree 12.000 BTU/h Frio",
-    "description": "❄️ **Ar Condicionado Split Hi Wall Inverter Samsung AI WindFree 12.000 BTU/h Frio**  Procurando o clima perfeito para a sua casa com economia e conforto absoluto? O modelo WindFree...",
-    "originalPrice": 2209.0,
-    "currentPrice": 1773.0,
-    "discountPercentage": 20,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0F1HLLKSL?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5acea5e7.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T23:50:09.254423+00:00",
     "likesCount": 1
   }
 ]
