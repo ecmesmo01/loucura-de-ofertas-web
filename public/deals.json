@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-3f6d8806",
+    "title": "Smart TV 55\" LG 4K UHD NanoCell 55NANO80",
+    "description": "🔥 **Smart TV 55\" LG 4K UHD NanoCell 55NANO80**  Uma tela gigante com tecnologia NanoCell para você curtir suas séries, filmes e jogos com cores muito mais puras, vivas e realistas....",
+    "originalPrice": 4999.0,
+    "currentPrice": 1953.0,
+    "discountPercentage": 61,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0HCRPPXB1?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3f6d8806.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T11:10:15.673967+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-aceee3c0",
     "title": "Kit com 3 Creme Dental Colgate Sensitive Pro Alívio 90g",
     "description": "🔥 **Kit com 3 Creme Dental Colgate Sensitive Pro Alívio 90g**  Cuide da sua sensibilidade dental economizando de verdade! Aproveite essa super oportunidade para garantir seu estoqu...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T00:37:12.862037+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b73d5f85",
-    "title": "Kit 3 Pares Meias Fila Cano Alto Macia e Confortável",
-    "description": "🔥 **Kit 3 Pares Meias Fila Cano Alto Macia e Confortável**  Renove suas meias com qualidade e muito conforto! Perfeitas para o dia a dia, treinos ou para compor aquele estilo espor...",
-    "originalPrice": 79.0,
-    "currentPrice": 37.0,
-    "discountPercentage": 53,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-7426885658-kit-meia-fila-macia-3-pares-cano-alto-confortavel-promoco-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b73d5f85.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T00:36:16.736045+00:00",
     "likesCount": 1
   }
 ]
