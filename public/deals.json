@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-09f27987",
+    "title": "Conjunto de Bowls Tigelas de Inox com Tampa Plástica Electrolux",
+    "description": "🥣 **Conjunto de Bowls Tigelas de Inox com Tampa Plástica Electrolux**  Se a sua cozinha precisa de mais praticidade e organização, essa é a hora certa de garantir esse kit indispen...",
+    "originalPrice": 159.0,
+    "currentPrice": 59.0,
+    "discountPercentage": 63,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0C2ZNDWK6?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-09f27987.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T12:23:51.140448+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-0357d9f0",
     "title": "Carregador USB-C de 20W Apple Original",
     "description": "⚡ **Carregador USB-C de 20W Apple Original**  Garanta a máxima velocidade e segurança para carregar o seu iPhone com este carregador original de fábrica! Essencial para o dia a dia...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T04:03:12.767949+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-ad6f19b9",
-    "title": "Wet Brush Escova de cabelo preta desembaraçadora Refresh and Extend Speed Dry Design ventilado e cer",
-    "description": "➡️ Wet Brush Escova de cabelo preta desembaraçadora Refresh and Extend Speed Dry Design ventilado e cerdas HeatFlex ultra macias são seguras para secar no secador Remove o excesso...",
-    "originalPrice": null,
-    "currentPrice": 12.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B08SS6TBW4?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ad6f19b9.jpg",
-    "store": "amazon",
-    "category": "moda",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T03:59:11.123276+00:00",
     "likesCount": 1
   }
 ]
