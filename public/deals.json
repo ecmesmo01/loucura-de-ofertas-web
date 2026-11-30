@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-2aaf319d",
+    "title": "Whey Protein Concentrado 1kg Morango Dark Lab",
+    "description": "💪 **Whey Protein Concentrado 1kg Morango Dark Lab**  Garanta seu estoque de proteína com um super desconto! Ideal para potencializar seus treinos e auxiliar na recuperação muscular...",
+    "originalPrice": 209.0,
+    "currentPrice": 107.0,
+    "discountPercentage": 49,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-morango-dark-lab/p/MLB40182325?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2aaf319d.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T12:32:51.727060+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-28fd2370",
     "title": "Apple iPhone 16 (256GB) – Preto",
     "description": "🔥 **Apple iPhone 16 (256GB) – Preto**  Aproveite essa super oportunidade para garantir o seu iPhone novo com um preço excelente! Equipado com o que há de melhor em tecnologia Apple...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T10:26:16.106648+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-c3229ddd",
-    "title": "Mixer Power Inox 3 em 1 600W Elgin Lunar",
-    "description": "🍳 **Mixer Power Inox 3 em 1 600W Elgin Lunar**  Quer praticidade de verdade na hora de preparar suas receitas? Esse mixer 3 em 1 é potente, versátil e vai transformar sua rotina na...",
-    "originalPrice": 191.9,
-    "currentPrice": 88.96,
-    "discountPercentage": 54,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DCKBMVH9?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c3229ddd.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-30T10:25:15.179434+00:00",
     "likesCount": 1
   }
 ]
