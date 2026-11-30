@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-2cecfa75",
+    "title": "Smart TV 55\" Samsung Vision AI OLED 4K S85H",
+    "description": "📺 **Smart TV 55\" Samsung Vision AI OLED 4K S85H**  Pretos absolutos, contraste infinito e o poder da Inteligência Artificial da Samsung para transformar sua sala em um verdadeiro c...",
+    "originalPrice": 7899.0,
+    "currentPrice": 5499.0,
+    "discountPercentage": 30,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0H7YPY854?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2cecfa75.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T03:21:41.668152+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-c3186f1d",
     "title": "Monitor Gamer Asus Tuf 27\", 255Hz, 0.3ms, Fast Ips, G-Sync Comp, FreeSync Premium, Hdr10, Som Integr",
     "description": "➡️ Monitor Gamer Asus Tuf 27\", 255Hz, 0.3ms, Fast Ips, G-Sync Comp, FreeSync Premium, Hdr10, Som Integrado Vg27aqme5f  ✅ R$ 1.105 😱😱  🛒 Compre com desconto aqui: https://shopee.com...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T21:07:11.856453+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b0ad62e9",
-    "title": "Kit 2 Refletores LED 600W Quantacore Branco Frio IP67 Alumínio",
-    "description": "🔥 **Kit 2 Refletores LED 600W Quantacore Branco Frio IP67 Alumínio**  Ilumine sua casa, garagem ou comércio com máxima potência e economia! Imperdível para garantir a segurança do...",
-    "originalPrice": 157.0,
-    "currentPrice": 57.0,
-    "discountPercentage": 64,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/kit-2-refletores-led-600w-quantacore-branco-frio-ip67-aluminio/p/MLB62415028?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b0ad62e9.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T21:03:14.430672+00:00",
     "likesCount": 1
   }
 ]
