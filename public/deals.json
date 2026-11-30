@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1b99f26c",
+    "title": "Gift Cards Sony PlayStation Store (Digital - Loja Oficial)",
+    "description": "🎮 **Gift Cards Sony PlayStation Store (Digital - Loja Oficial)**  Garanta seus créditos na PlayStation Store com desconto exclusivo direto na loja oficial! Aproveite os valores pro...",
+    "originalPrice": null,
+    "currentPrice": 300.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB50196683?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1b99f26c.jpg",
+    "store": "mercadolivre",
+    "category": "games",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T13:05:01.681753+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-1340e9bb",
     "title": "Geladeira Electrolux Frost Free Duplex 320L",
     "description": "🧊 **Geladeira Electrolux Frost Free Duplex 320L**  Renove sua cozinha com mais espaço, praticidade e tecnologia! Essa super geladeira conta com degelo automático Frost Free e excel...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T11:24:19.082184+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-48ed0b2b",
-    "title": "Smartwatch Xiaomi Redmi Watch 5 Active Prata",
-    "description": "🔥 **Smartwatch Xiaomi Redmi Watch 5 Active Prata**  Bateu o menor preço histórico por aqui! Garanta já o seu relógio inteligente com design moderno e completo para acompanhar o seu...",
-    "originalPrice": 419.0,
-    "currentPrice": 186.0,
-    "discountPercentage": 56,
-    "couponCode": "DESCONTOAQUI",
-    "affiliateUrl": "https://www.mercadolivre.com.br/relogio-smartwatch-redmiwatch-5-active-prata-xiaomi-branco-preto-prateado/p/MLB69247468?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-48ed0b2b.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T11:24:16.485500+00:00",
     "likesCount": 1
   }
 ]
