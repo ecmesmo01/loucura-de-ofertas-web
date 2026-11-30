@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-8b4c632d",
+    "title": "Mochila Lenovo B210 para Notebook de até 15.6",
+    "description": "🔥 **Mochila Lenovo B210 para Notebook de até 15.6\"**  A companheira perfeita para o trabalho ou faculdade! Com design moderno, slim e resistente, ela protege seu notebook com segur...",
+    "originalPrice": 162.0,
+    "currentPrice": 61.0,
+    "discountPercentage": 62,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B075Y72PHZ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8b4c632d.jpg",
+    "store": "amazon",
+    "category": "informatica",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T11:10:55.444382+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-3f6d8806",
     "title": "Smart TV 55\" LG 4K UHD NanoCell 55NANO80",
     "description": "🔥 **Smart TV 55\" LG 4K UHD NanoCell 55NANO80**  Uma tela gigante com tecnologia NanoCell para você curtir suas séries, filmes e jogos com cores muito mais puras, vivas e realistas....",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T00:37:14.245495+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-858edb8c",
-    "title": "Smart TV 50\" Philco QLED 4K UHD Roku P50CRA",
-    "description": "🔥 **Smart TV 50\" Philco QLED 4K UHD Roku P50CRA**  Quer transformar sua sala em um verdadeiro cinema? Essa é a oportunidade perfeita para garantir uma imagem espetacular com cores...",
-    "originalPrice": null,
-    "currentPrice": 1529.0,
-    "discountPercentage": null,
-    "couponCode": "SHOPEE",
-    "affiliateUrl": "https://shopee.com.br/Smart-TV-50-Philco-QLED-UHD-Roku-P50CRA-i.811034337.58207219245?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEsAAAAAyFPbS4Z9-wEuiBMHB1LCoRSnaJ_HXskZZSEBivcaoscWTAL0GW0VTOt7gnpE36wG9RgLdg20vwVyvOGzWOuc8NgIUNv5SCO_Mcw_ziqrXi1uc0z0NpL-efrY-Mgq4c9knGFYPbcrluZlI3Oxn-EUo8t64aphWmzuhS_JZVIFTYXdifYQkCprATfu2N14hbK0lDoVsERcLdjKLCxntlsrgiYee0dVT1guwsn8XP&mmp_pid=an_18386310690&uls_trackid=578fq1qj012i&utm_source=an_18386310690&utm_medium=affiliates&utm_campaign=id_1I6ZbEiqygj",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-858edb8c.jpg",
-    "store": "shopee",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T00:37:12.862037+00:00",
     "likesCount": 1
   }
 ]
