@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-8654fdf2",
+    "title": "Relógio Masculino Invicta",
+    "description": "🔥 **Relógio Masculino Invicta**  Estilo, presença e sofisticação para o seu dia a dia por um valor imperdível! Um acessório robusto e marcante para completar qualquer visual.  💰 Po...",
+    "originalPrice": null,
+    "currentPrice": 207.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0F7X1SXL4?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8654fdf2.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T00:20:10.334583+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-4bb3236b",
     "title": "Chave de Impacto com Encaixe de 3/4 polegada DWT, 600W, 220V",
     "description": "💥 **Chave de Impacto com Encaixe de 3/4 polegada DWT, 600W, 220V**  Procurando potência e eficiência para o seu trabalho? Essa chave de impacto da DWT entrega alto desempenho para...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T19:29:58.112130+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b293a9f6",
-    "title": "Fritadeira Airfryer Philips Walita Série 1000 XL 6,2L Preta 220V",
-    "description": "🔥 **Fritadeira Airfryer Philips Walita Série 1000 XL 6,2L Preta 220V**  Procurando o melhor para a sua cozinha? A queridinha do momento está com um desconto surreal para você garan...",
-    "originalPrice": 549.0,
-    "currentPrice": 248.0,
-    "discountPercentage": 55,
-    "couponCode": "DOMINGO30",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0D98VXWXB?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b293a9f6.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T19:28:27.849120+00:00",
     "likesCount": 1
   }
 ]
