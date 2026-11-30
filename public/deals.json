@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-28fd2370",
+    "title": "Apple iPhone 16 (256GB) – Preto",
+    "description": "🔥 **Apple iPhone 16 (256GB) – Preto**  Aproveite essa super oportunidade para garantir o seu iPhone novo com um preço excelente! Equipado com o que há de melhor em tecnologia Apple...",
+    "originalPrice": null,
+    "currentPrice": 4631.0,
+    "discountPercentage": null,
+    "couponCode": "15IMPERDIVEL",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DJFSKVZ5?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-28fd2370.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T12:32:45.677202+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-f758edbd",
     "title": "Kit Wella Professionals Fusion Shampoo Condicionador e Válvula",
     "description": "🔥 **Kit Wella Professionals Fusion Shampoo Condicionador e Válvula**  O tratamento de salão que o seu cabelo merece com um super desconto exclusivo para assinantes Meli+! Garanta a...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-30T10:25:15.179434+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-3263fe69",
-    "title": "Leave-In Revlon Professional Uniq One 150ml",
-    "description": "✨ **Leave-In Revlon Professional Uniq One 150ml**  O queridinho dos salões agora na sua rotina de cuidados! O **Leave-In Revlon Professional Uniq One 150ml** oferece 10 benefícios...",
-    "originalPrice": 67.9,
-    "currentPrice": 52.4,
-    "discountPercentage": 23,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B00CZC5F0G?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3263fe69.jpg",
-    "store": "amazon",
-    "category": "moda",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T10:24:16.624793+00:00",
     "likesCount": 1
   }
 ]
