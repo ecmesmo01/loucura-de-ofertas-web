@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-868b275d",
+    "title": "Protetor Solar Facial Darrow Actine One Sem Cor FPS 50 40g",
+    "description": "☀️ **Protetor Solar Facial Darrow Actine One Sem Cor FPS 50 40g**  Cuidar da pele no dia a dia é essencial, e garantir alta proteção com preço de ocasião é imperdível! O queridinho...",
+    "originalPrice": 79.99,
+    "currentPrice": 39.99,
+    "discountPercentage": 50,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0D828PK8H?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-868b275d.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T13:47:29.464192+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-95887fa7",
     "title": "Perfume Avon Musk+ Freeze 75ml",
     "description": "🔥 **Perfume Avon Musk+ Freeze 75ml**  Procurando aquela fragrância marcante para o dia a dia com um preço absurdo? O **Perfume Avon Musk+ Freeze 75ml** está com um super desconto e...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T12:20:49.452814+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-7330bee1",
-    "title": "Monitor Gamer Samsung Essential S3 24\" FHD 120Hz HDMI Preto",
-    "description": "🔥 **Monitor Gamer Samsung Essential S3 24\" FHD 120Hz HDMI Preto**  Procurando aquele upgrade monstro para o seu setup sem gastar uma fortuna? Olha o preço que derrubamos para você...",
-    "originalPrice": null,
-    "currentPrice": 353.0,
-    "discountPercentage": null,
-    "couponCode": "MELIMAIS274G",
-    "affiliateUrl": "https://www.mercadolivre.com.br/monitor-gamer-samsung-essential-s3-24-fhd-120-hz-hdmi-preto/p/MLB51435621?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-7330bee1.jpg",
-    "store": "mercadolivre",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T12:18:58.742471+00:00",
     "likesCount": 1
   }
 ]
