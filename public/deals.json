@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-c1d5609b",
+    "title": "Shampoo Fusion Wella Professionals 1000 ml",
+    "description": "🔥 **Shampoo Fusion Wella Professionals 1000 ml**  O queridinho dos salões em tamanho profissional com um desconto simplesmente imperdível para o seu cronograma capilar! Recuperação...",
+    "originalPrice": 261.0,
+    "currentPrice": 119.0,
+    "discountPercentage": 54,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B06Y1YBBMV?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c1d5609b.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T11:27:16.257809+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-24bed084",
     "title": "Smartwatch Samsung Galaxy Watch8 40mm BT Galaxy AI",
     "description": "🔥 **Smartwatch Samsung Galaxy Watch8 40mm BT Galaxy AI**  Menor preço histórico registrado para você garantir o seu com inteligência artificial de ponta no pulso! ⌚✨  De R$ 2.399,0...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T01:37:48.301644+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-38587a38",
-    "title": "Notebook Gamer ASUS TUF A16 FA607NUQ AMD Ryzen 7 16GB RAM 512GB SSD RTX 4050 144Hz W11",
-    "description": "🔥 **Notebook Gamer ASUS TUF A16 FA607NUQ AMD Ryzen 7 16GB RAM 512GB SSD RTX 4050 144Hz W11**  Procurando a máquina definitiva para rodar seus jogos favoritos com máxima performance...",
-    "originalPrice": null,
-    "currentPrice": 6494.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/notebook-asus-tuf-gamer-a16-fa607nuq-nvidia-rtx-4050-amd-ryzen-7-16gb-ram-512gb-ssd-windows-11-home-16-lcd-led-144hz-ips-rl019w/p/MLB73480457?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-38587a38.jpg",
-    "store": "mercadolivre",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T01:37:17.547544+00:00",
     "likesCount": 1
   }
 ]
