@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-3ded645b",
+    "title": "Tênis Nike V5 Runner Feminino",
+    "description": "🔥 **Tênis Nike V5 Runner Feminino**  Procurando aquele tênis estiloso e super confortável para o dia a dia ou para os treinos? O queridinho da Nike está com um super desconto na Lo...",
+    "originalPrice": 649.0,
+    "currentPrice": 473.0,
+    "discountPercentage": 27,
+    "couponCode": null,
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5645870894-tnis-nike-v5-runner-feminino-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3ded645b.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T00:19:27.765007+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-48b80d79",
     "title": "Pasta de Amendoim Dr. Peanut Leite em Pó 600g",
     "description": "🥜 **Pasta de Amendoim Dr. Peanut Leite em Pó 600g**  Para os fãs de um docinho saudável e irresistível, essa é a hora de garantir o estoque! A queridinha do Brasil com aquele sabor...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T19:22:10.680025+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-81414b5e",
-    "title": "Filtro de Nylon Fino Coador Mel Saída Centrífuga Decantador",
-    "description": "🔥 **Filtro de Nylon Fino Coador Mel Saída Centrífuga Decantador**  Garanta um mel muito mais puro e livre de impurezas! Essa peneira/filtro de alta qualidade é o acessório indispen...",
-    "originalPrice": null,
-    "currentPrice": 71.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/filtro-de-nylon-fino-coador-mel-saida-centrifuga-decantador/p/MLB66739264?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-81414b5e.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T19:18:58.560311+00:00",
     "likesCount": 1
   }
 ]
