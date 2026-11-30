@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-4fbcb7ea",
+    "title": "Lâmpada Inteligente Tramontina 10W RGBW Wi-Fi",
+    "description": "💡 **Lâmpada Inteligente Tramontina 10W RGBW Wi-Fi**  Quer transformar a iluminação da sua casa gastando pouco? Com essa lâmpada inteligente da Tramontina, você controla a cor e a i...",
+    "originalPrice": 49.9,
+    "currentPrice": 23.9,
+    "discountPercentage": 52,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B09HXWRWB4?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-4fbcb7ea.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T12:07:22.847075+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-caff9ec7",
     "title": "Mochila Prova D'água Reforçada Expansível para Viagens e Dia a Dia Preto",
     "description": "🎒 **Mochila Prova D'água Reforçada Expansível para Viagens e Dia a Dia Preto**  Procurando a companheira ideal para o trabalho, faculdade ou aquela viagem de fim de semana? Essa mo...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T03:40:55.833274+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-ee2eb29c",
-    "title": "Volante Logitech G29 Driving Force para Ps5, Ps4, Ps3 e Pc",
-    "description": "➡️ Volante Logitech G29 Driving Force para Ps5, Ps4, Ps3 e Pc  ✅ R$ 1.406 😱😱  🛒 Compre com desconto aqui: https://shopee.com.br/opaanlp/344381236/50568831943?__mobile__=1&exp_group...",
-    "originalPrice": null,
-    "currentPrice": 1406.0,
-    "discountPercentage": null,
-    "couponCode": "DE-DESCONTO",
-    "affiliateUrl": "https://shopee.com.br/opaanlp/344381236/50568831943?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElwAAAAxidphd9jfJUFdFpYEtYx2rFi1W50ARU2Djjvh5aNg5JqJSY5GK6u4ry0n3_ZCKM1m3JhsuaBnwee2goyc0bK2hJl1dNiB-pFxTTsm8kNvnf2fV1sbthAsfLrzYlzzSuFEEmeeePH0xwLecVHxqmSI8HpEro-qLEKt0ghEqpbGcZJa7KYF7h3xBeURhcUP4JIyGPsI&mmp_pid=an_18386310690&uls_trackid=578gr0od01k8&utm_source=an_18386310690&utm_medium=affiliates&utm_campaign=id_1I6ZbEiqygj",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ee2eb29c.jpg",
-    "store": "shopee",
-    "category": "games",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T03:37:13.866548+00:00",
     "likesCount": 1
   }
 ]
