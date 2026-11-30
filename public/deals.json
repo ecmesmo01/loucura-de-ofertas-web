@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-64a900aa",
+    "title": "Kit 10 Potes Herméticos de Vidro 640ml",
+    "description": "🔥 **Kit 10 Potes Herméticos de Vidro 640ml**  O queridinho para organizar a geladeira, marmitas da semana e manter a comida fresca por muito mais tempo! 🥗✨  De R$ 119,90 por apenas...",
+    "originalPrice": 119.9,
+    "currentPrice": 82.55,
+    "discountPercentage": 31,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0HFB7X39Y?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-64a900aa.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-30T13:02:51.053692+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-9d6ad786",
     "title": "Fantasia Infantil Minecraft Nether Armor Oficial",
     "description": "🎮 **Fantasia Infantil Minecraft Nether Armor Oficial**  Preparado para o Carnaval ou para aquela festa à fantasia? O traje oficial do universo Minecraft vai fazer a alegria dos peq...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T11:22:17.831218+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1dd48135",
-    "title": "Petisco para Gatos Wanpy Creamy Sortido 25 Tubos de 14g",
-    "description": "🐾 **Petisco para Gatos Wanpy Creamy Sortido 25 Tubos de 14g**  Seu gato também merece entrar no clima de festa e ganhar um agrado especial! 🎄🐱 Esse mix cremoso da Wanpy é irresistí...",
-    "originalPrice": 52.5,
-    "currentPrice": 38.85,
-    "discountPercentage": 26,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B08J6HSR41?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1dd48135.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-30T11:21:15.907678+00:00",
     "likesCount": 1
   }
 ]
