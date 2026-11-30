@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-9d6ad786",
+    "title": "Fantasia Infantil Minecraft Nether Armor Oficial",
+    "description": "🎮 **Fantasia Infantil Minecraft Nether Armor Oficial**  Preparado para o Carnaval ou para aquela festa à fantasia? O traje oficial do universo Minecraft vai fazer a alegria dos peq...",
+    "originalPrice": null,
+    "currentPrice": 262.38,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07KWTY7D8?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9d6ad786.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-30T13:02:47.623977+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-9f14778e",
     "title": "Novo Echo Spot com Alexa (Geração mais recente) - Cor Preta",
     "description": "⏰ **Novo Echo Spot com Alexa (Geração mais recente) - Cor Preta**  Transforme sua rotina com o despertador inteligente mais completo! O novo **Echo Spot** entrega um som vibrante,...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-30T11:21:15.907678+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-aa7cd0c8",
-    "title": "Detergente em Pó para Lava-Louças Finish Power Powder Advanced 2,5kg",
-    "description": "🔥 **Detergente em Pó para Lava-Louças Finish Power Powder Advanced 2,5kg**  Abasteça sua lavadora com um dos melhores detergentes do mercado pelo menor preço! Garanta o seu estoque...",
-    "originalPrice": 146.0,
-    "currentPrice": 67.0,
-    "discountPercentage": 54,
-    "couponCode": "15OFFPRIME",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07VRYJWPB?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-aa7cd0c8.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T11:17:21.939246+00:00",
     "likesCount": 1
   }
 ]
