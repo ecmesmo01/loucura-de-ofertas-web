@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e536fe9b",
+    "title": "Pipoqueira Tramontina 20cm 3,5L Loreto",
+    "description": "🍿 **Pipoqueira Tramontina 20cm 3,5L Loreto**  Chega de pipoca queimada! Com essa pipoqueira da Tramontina, você garante o lanche perfeito para a sua sessão de cinema em casa com mu...",
+    "originalPrice": 179.64,
+    "currentPrice": 63.45,
+    "discountPercentage": 65,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B09W4CSX53?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e536fe9b.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T12:15:13.722765+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ee32236c",
     "title": "Relógio Mormaii Masculino Militar Esportivo Analógico Verde Musgo de Silicone 50M",
     "description": "🔥 **Relógio Mormaii Masculino Militar Esportivo Analógico Verde Musgo de Silicone 50M**  Procurando um acessório robusto, cheio de estilo e pronto para qualquer aventura? O clássic...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T03:57:15.474004+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-cfe042a8",
-    "title": "Lava Louças 8 Serviços Brastemp Cinza BLF08BS",
-    "description": "➡️ Lava Louças 8 Serviços Brastemp Cinza BLF08BS  ✅ R$ 1.263 😱😱  🛒 Compre com desconto aqui: https://shopee.com.br/opaanlp/1648122739/58200412404?__mobile__=1&exp_group=rollout&gad...",
-    "originalPrice": null,
-    "currentPrice": 1263.0,
-    "discountPercentage": null,
-    "couponCode": "DE-DESCONTO",
-    "affiliateUrl": "https://shopee.com.br/opaanlp/1648122739/58200412404?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAw1dUkCD5xsVXcvycpHNFd9PgXXjxQw9w9qHWrL_on-2BataXk5ksYlVj2tF64S-OIUskrfjWmkFPiVAQ6ID73wd2eztWyqScinO9Xk0Pauqj7KnhJ6U54SYA4DxEV4PY2DKIkBT0HaP3M0geSa-BqO1eqZykb-c5j5B_RwLQqr3ymBRnEnkBYMM1XpyCtEk_Ks94F-lA&mmp_pid=an_18386310690&uls_trackid=578gu2hk00c1&utm_source=an_18386310690&utm_medium=affiliates&utm_campaign=id_1I6ZbEiqygj",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-cfe042a8.jpg",
-    "store": "shopee",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T03:53:53.718536+00:00",
     "likesCount": 1
   }
 ]
