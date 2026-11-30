@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-5f67bd6d",
+    "title": "Tênis Puma Softride Exo",
+    "description": "👟 **Tênis Puma Softride Exo** (Numeração do 34 ao 44)  Procurando o tênis ideal para suas corridas leves e caminhadas do dia a dia? O **Tênis Puma Softride Exo** entrega o máximo d...",
+    "originalPrice": 399.0,
+    "currentPrice": 212.0,
+    "discountPercentage": 47,
+    "couponCode": "MELIMAIS274G",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5547139754?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5f67bd6d.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T13:25:50.772999+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-4df45e73",
     "title": "Ventilador De Teto C/ Controle 6 Vel. Fenix Ventisol",
     "description": "🔥 **Ventilador De Teto C/ Controle 6 Vel. Fenix Ventisol**  O calor vai apertar e você não pode ficar sem esse conforto em casa! 🌬️ Aproveite essa super oportunidade com um mega de...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T11:55:55.238492+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f8b58654",
-    "title": "Amaciante Líquido Concentrado Downy Verão Tropical 3 Litros",
-    "description": "🔥 **Amaciante Líquido Concentrado Downy Verão Tropical 3 Litros**  Estoque garantido para deixar suas roupas perfumadas por muito mais tempo com o queridinho do momento! Embalagem...",
-    "originalPrice": 64.0,
-    "currentPrice": 37.0,
-    "discountPercentage": 42,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FLDF8C1P?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f8b58654.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T11:54:18.057615+00:00",
     "likesCount": 1
   }
 ]
