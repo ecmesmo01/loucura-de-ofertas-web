@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-dccba0f1",
+    "title": "MELIMAIS274G",
+    "description": "🔥 **Cupons de Desconto Mercado Livre & Especial Produtos Apple**  Aproveite para economizar muito nas suas compras hoje! O Mercado Livre está com diversos cupons ativos e um descon...",
+    "originalPrice": null,
+    "currentPrice": 249.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB1077585690?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-dccba0f1.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T13:05:12.987340+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-600ed98e",
     "title": "Relógio Hugo Boss Black Masculino",
     "description": "🔥 **Relógio Hugo Boss Black Masculino**  Elegância e sofisticação em um dos modelos mais desejados da marca, direto da Loja Oficial da Vivara no Mercado Livre! Uma peça de altíssim...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-30T11:25:19.843226+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b1f981fd",
-    "title": "100% Whey Refil Max Titanium 21g de Proteínas 900g Chocolate",
-    "description": "🏋️‍♂️ **100% Whey Refil Max Titanium 21g de Proteínas 900g Chocolate**  Garanta o combustível ideal para os seus treinos e potencialize seus ganhos musculares com um dos melhores w...",
-    "originalPrice": 186.59,
-    "currentPrice": 127.2,
-    "discountPercentage": 32,
-    "couponCode": "EXCLUSIVA",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B08N36CBX3?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b1f981fd.jpg",
-    "store": "amazon",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-30T11:24:22.449604+00:00",
     "likesCount": 1
   }
 ]
