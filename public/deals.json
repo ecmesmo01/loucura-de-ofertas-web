@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-bce7c8ed",
+    "title": "Tênis Ultimashow 2.0 Adidas (Tamanhos 34 ao 37)",
+    "description": "👟 **Tênis Ultimashow 2.0 Adidas (Tamanhos 34 ao 37)**  Garanta o seu novo tênis para o dia a dia com um super desconto! Conforto, estilo e qualidade que você já conhece com um preç...",
+    "originalPrice": 379.0,
+    "currentPrice": 212.0,
+    "discountPercentage": 44,
+    "couponCode": "MELI5GN",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3746645279?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-bce7c8ed.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T13:18:04.858212+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-e32ea27d",
     "title": "Panela de Pressão Elétrica Electrolux por Rita Lobo 6L Preta Experience Digital 110v",
     "description": "🔥 **Panela de Pressão Elétrica Electrolux por Rita Lobo 6L Preta Experience Digital 110v**  Cozinhar com segurança, praticidade e muito estilo ficou muito mais fácil! A queridinha...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T11:41:16.589245+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-6c6c8d9d",
-    "title": "Kit 2 un. Hidratante Corporal Neutrogena Body Care Hidrata & Repara 400ml",
-    "description": "💧 **Kit 2 un. Hidratante Corporal Neutrogena Body Care Hidrata & Repara 400ml**  Deixe sua pele intensamente hidratada e restaurada todos os dias com esse kit duplo imperdível! Per...",
-    "originalPrice": 72.99,
-    "currentPrice": 42.65,
-    "discountPercentage": 42,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0F4G1GF7W?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6c6c8d9d.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T11:40:20.330805+00:00",
     "likesCount": 1
   }
 ]
