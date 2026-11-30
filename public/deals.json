@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-d44cbfa6",
+    "title": "Kit Shampoo Café Verde, 200ml + Sérum Facial Anti-Idade Café Verde, 60G, Qod Barber Shop",
+    "description": "🔥 **Kit Shampoo Café Verde, 200ml + Sérum Facial Anti-Idade Café Verde, 60G, Qod Barber Shop**  Cuide do seu visual com a potência do café verde! Esse kit completo da Qod Barber Sh...",
+    "originalPrice": null,
+    "currentPrice": 33.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0C5YXW1C6?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d44cbfa6.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T13:34:45.054236+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-cb5a5966",
     "title": "Echo Show 5 (Geração mais recente) | Smart Display com Alexa Cor Preta",
     "description": "🔥 **Echo Show 5 (Geração mais recente) | Smart Display com Alexa Cor Preta**  Transforme sua casa em um ambiente inteligente! O novo Echo Show 5 traz som ainda mais potente, graves...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-30T12:07:39.875778+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-4fbcb7ea",
-    "title": "Lâmpada Inteligente Tramontina 10W RGBW Wi-Fi",
-    "description": "💡 **Lâmpada Inteligente Tramontina 10W RGBW Wi-Fi**  Quer transformar a iluminação da sua casa gastando pouco? Com essa lâmpada inteligente da Tramontina, você controla a cor e a i...",
-    "originalPrice": 49.9,
-    "currentPrice": 23.9,
-    "discountPercentage": 52,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B09HXWRWB4?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-4fbcb7ea.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T12:07:22.847075+00:00",
     "likesCount": 1
   }
 ]
