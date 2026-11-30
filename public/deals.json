@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-5eb3ea76",
+    "title": "Smartphone Samsung Galaxy S26 FE 128GB 8GB RAM Tela 6,7\" Grafite",
+    "description": "🔥 **Smartphone Samsung Galaxy S26 FE 128GB 8GB RAM Tela 6,7\" Grafite**  O queridinho da Samsung voltou por menos de 3k! Uma oportunidade incrível para garantir um topo de linha com...",
+    "originalPrice": 5499.0,
+    "currentPrice": 2998.0,
+    "discountPercentage": 45,
+    "couponCode": "SAMSUNG200",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0HJ9XLZG5?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5eb3ea76.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T11:48:15.889614+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-e10fb09c",
     "title": "Kit 12 Pares Meia Soquete Cano Curto Algodão Anti-Chulé",
     "description": "🧦 **Kit 12 Pares Meia Soquete Cano Curto Algodão Anti-Chulé**  Renove suas gavetas de uma só vez e garanta conforto para o ano inteiro! Esse kit com 12 pares de meias soquete é per...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T03:22:31.588224+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-2cecfa75",
-    "title": "Smart TV 55\" Samsung Vision AI OLED 4K S85H",
-    "description": "📺 **Smart TV 55\" Samsung Vision AI OLED 4K S85H**  Pretos absolutos, contraste infinito e o poder da Inteligência Artificial da Samsung para transformar sua sala em um verdadeiro c...",
-    "originalPrice": 7899.0,
-    "currentPrice": 5499.0,
-    "discountPercentage": 30,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0H7YPY854?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2cecfa75.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T03:21:41.668152+00:00",
     "likesCount": 1
   }
 ]
