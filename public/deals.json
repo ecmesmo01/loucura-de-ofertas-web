@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-12b4b379",
+    "title": "Kit com 8 Unidades de Cargas para Aparelho de Depurar / Barbear Gillette Mach3",
+    "description": "🔥 **Kit com 8 Unidades de Cargas para Aparelho de Depurar / Barbear Gillette Mach3**  O estoque do queridinho do barbear voltou com tudo! Garanta suas lâminas com um desconto absur...",
+    "originalPrice": 103.0,
+    "currentPrice": 49.0,
+    "discountPercentage": 52,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0D84WRDBB?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-12b4b379.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T11:02:25.507960+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-c0b0248b",
     "title": "Freezer Horizontal Electrolux 95L Inverter Bivolt Uma Porta Preto (HB10B)",
     "description": "🔥 **Freezer Horizontal Electrolux 95L Inverter Bivolt Uma Porta Preto (HB10B)**  Procurando mais espaço e economia de energia para a sua casa ou comércio? O **Freezer Horizontal El...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T00:22:14.502631+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f41cab3c",
-    "title": "Pack com 6 Unidades Energético Monster Mango Loco 473ml",
-    "description": "🔥 **Pack com 6 Unidades Energético Monster Mango Loco 473ml**  O sabor tropical e viciante do seu energético favorito com um super desconto para garantir o estoque! Aproveite essa...",
-    "originalPrice": 62.0,
-    "currentPrice": 48.0,
-    "discountPercentage": 23,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0BYTLPHBC?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f41cab3c.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T00:21:09.547614+00:00",
     "likesCount": 1
   }
 ]
