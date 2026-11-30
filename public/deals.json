@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e3cb0254",
+    "title": "Creme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 40ml",
+    "description": "🧴 **Creme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 40ml**  O queridinho dos dermatologistas com um preço simplesmente imperdível! Perfeito para acalmar, rep...",
+    "originalPrice": 109.0,
+    "currentPrice": 55.0,
+    "discountPercentage": 50,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B072MK7BN2?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e3cb0254.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T03:15:17.503389+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-898aaa48",
     "title": "Fogão Cooktop a Gás 5 Bocas Essencial Vidro Preto Bivolt Itatiaia",
     "description": "🔥 **Fogão Cooktop a Gás 5 Bocas Essencial Vidro Preto Bivolt Itatiaia**  Transforme o visual da sua cozinha e ganhe muito mais praticidade na hora de cozinhar! Esse cooktop da Itat...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T20:54:09.081812+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-78ba4f84",
-    "title": "Kit 2x Gel de Limpeza Facial Principia GL",
-    "description": "✨ **Kit 2x Gel de Limpeza Facial Principia GL-01 ou GL-02**  Cuide da sua pele com o queridinho dos dermatologistas pagando muito menos! Aproveite essa super promoção para garantir...",
-    "originalPrice": 108.0,
-    "currentPrice": 55.0,
-    "discountPercentage": 49,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FJ9FTKRQ?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-78ba4f84.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T20:50:08.766465+00:00",
     "likesCount": 1
   }
 ]
