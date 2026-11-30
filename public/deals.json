@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e63898b3",
+    "title": "Mouse sem fio Logitech MX Master 3S Bluetooth Edition, Grafite | Rolagem MagSpeed, Rastreamento em V",
+    "description": "🎁 Mouse sem fio Logitech MX Master 3S Bluetooth Edition, Grafite | Rolagem MagSpeed, Rastreamento em Vidro, 8K DPI, Clique Silencioso  💸 DE: R$ 599,90 🔥 POR: R$ 399,00 à vista  🛒 C...",
+    "originalPrice": 599.9,
+    "currentPrice": 399.0,
+    "discountPercentage": 33,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FNV6GP6K?tag=loucuradeo0dc-20",
+    "imageUrl": "/images/deals/deal-e63898b3.jpg",
+    "store": "amazon",
+    "category": "informatica",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T23:33:19.167593+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-0fcfd337",
     "title": "Kit Whey Protein One Refil 900g + Creatina Monohidratada Pura 300g Refil + Coqueteleira Fuse 700ml D",
     "description": "➡️ Kit Whey Protein One Refil 900g + Creatina Monohidratada Pura 300g Refil + Coqueteleira Fuse 700ml Dark Lab  ✅ R$ 79 😱😱  🛒 Compre com desconto aqui: https://shopee.com.br/opaanl...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T21:27:48.225177+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b697f2d9",
-    "title": "FILA PRA CORRIDINHAS LEVES",
-    "description": "FILA PRA CORRIDINHAS LEVES  Tênis Fila Speed Lite (3 cores)  De R$ 399 por R$ 184 Use o Cupom: CYBERMODA 🎟️  Vendido por Loja Oficial no ML  🛒 Compre com desconto aqui: https://pro...",
-    "originalPrice": 399.0,
-    "currentPrice": 184.0,
-    "discountPercentage": 54,
-    "couponCode": "CYBERMODA",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5937227400?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b697f2d9.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T21:25:52.564099+00:00",
     "likesCount": 1
   }
 ]
