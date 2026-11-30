@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b83a5f69",
+    "title": "Papel Higiênico Folha Dupla 24 Unidades Personal Vip (30m cada)",
+    "description": "🧻 **Papel Higiênico Folha Dupla 24 Unidades Personal Vip (30m cada)**  Economia de verdade para o seu estoque de casa! O papel higiênico Personal Vip com folha dupla agora com um s...",
+    "originalPrice": 26.0,
+    "currentPrice": 1.1,
+    "discountPercentage": 96,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07D5LZZCC?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b83a5f69.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T11:41:16.589245+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-6c6c8d9d",
     "title": "Kit 2 un. Hidratante Corporal Neutrogena Body Care Hidrata & Repara 400ml",
     "description": "💧 **Kit 2 un. Hidratante Corporal Neutrogena Body Care Hidrata & Repara 400ml**  Deixe sua pele intensamente hidratada e restaurada todos os dias com esse kit duplo imperdível! Per...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T03:21:17.413471+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-ac05c8b3",
-    "title": "Smartphone Samsung Galaxy A37 5G 128GB",
-    "description": "📱 **Smartphone Samsung Galaxy A37 5G 128GB**  Preço surreal caindo na sua tela! Um dos smartphones mais procurados da categoria, com conexao 5G super-rápida, ótimo espaço interno e...",
-    "originalPrice": 3299.0,
-    "currentPrice": 1232.0,
-    "discountPercentage": 63,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GVT85MNH?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ac05c8b3.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T03:17:07.933453+00:00",
     "likesCount": 1
   }
 ]
