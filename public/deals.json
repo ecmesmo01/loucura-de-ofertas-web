@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-122021d2",
+    "title": "Panettone Kopenhagen Trufado Chocolate 660G",
+    "description": "🍫 **Panettone Kopenhagen Trufado Chocolate 660G**  O clássico e irresistível sabor da Kopenhagen agora por um preço imperdível para o seu Natal! Recheado com a famosa trufa da marc...",
+    "originalPrice": null,
+    "currentPrice": 89.0,
+    "discountPercentage": null,
+    "couponCode": "TAVALENDO20",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0H7T4NDWY?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-122021d2.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T00:45:14.614848+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-fd16d914",
     "title": "Escova Dental Elétrica Soni-k 100 Kess",
     "description": "🦷 **Escova Dental Elétrica Soni-k 100 Kess**  NUNCA foi tão fácil e prático garantir um sorriso impecável! 🌟 A tecnologia sônica chegou para transformar a sua rotina de higiene buc...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-29T19:51:09.671790+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-7eb768aa",
-    "title": "Catan o Jogo - Devir",
-    "description": "🎲 **Catan o Jogo - Devir**  O clássico jogo de tabuleiro que revolucionou o mundo está com um super desconto para você garantir as melhores negociações de ovelhas, tijolos e madeir...",
-    "originalPrice": 379.0,
-    "currentPrice": 259.0,
-    "discountPercentage": 32,
-    "couponCode": "DOMINGO30",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07SPGRB71?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-7eb768aa.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-29T19:46:04.443581+00:00",
     "likesCount": 1
   }
 ]
