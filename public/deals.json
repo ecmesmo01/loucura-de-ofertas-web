@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b73d5f85",
+    "title": "Kit 3 Pares Meias Fila Cano Alto Macia e Confortável",
+    "description": "🔥 **Kit 3 Pares Meias Fila Cano Alto Macia e Confortável**  Renove suas meias com qualidade e muito conforto! Perfeitas para o dia a dia, treinos ou para compor aquele estilo espor...",
+    "originalPrice": 79.0,
+    "currentPrice": 37.0,
+    "discountPercentage": 53,
+    "couponCode": null,
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-7426885658-kit-meia-fila-macia-3-pares-cano-alto-confortavel-promoco-_JM?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b73d5f85.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T00:36:16.736045+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-0a618d5b",
     "title": "Camiseta Masculina Básica Slim Algodão Várias Cores Ogochi",
     "description": "🔥 **Camiseta Masculina Básica Slim Algodão Várias Cores Ogochi**  Renove seu guarda-roupa com uma peça versátil, confortável e cheia de estilo para o dia a dia. A modelagem slim ve...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T19:39:43.109295+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-03c183d5",
-    "title": "Purificador de Água Electrolux PE15P, Gelada, Fria e Natural",
-    "description": "🔥 **Purificador de Água Electrolux PE15P, Gelada, Fria e Natural**  Tenha água pura, fresquinha e na temperatura ideal direto na sua casa a qualquer momento do dia! Com o design mo...",
-    "originalPrice": 556.0,
-    "currentPrice": 454.0,
-    "discountPercentage": 18,
-    "couponCode": "DOMINGO30",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0D6LTDPYB?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-03c183d5.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T19:37:05.933429+00:00",
     "likesCount": 1
   }
 ]
