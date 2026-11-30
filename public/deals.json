@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-6b97f78f",
+    "title": "Tênis Puma Wired Run",
+    "description": "👟 **Tênis Puma Wired Run** (Disponível em 3 cores)  Procurando o tênis perfeito para o dia a dia que une estilo e máximo conforto? O queridinho da Puma está com um super desconto n...",
+    "originalPrice": 279.0,
+    "currentPrice": 184.0,
+    "discountPercentage": 34,
+    "couponCode": "MELI5GN",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4039204663?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6b97f78f.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-30T13:22:17.550098+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-9ddbf475",
     "title": "Perfume Boticário Quasar Blue 100ml",
     "description": "🔥 **Perfume Boticário Quasar Blue 100ml**  Procurando aquela fragrância marcante e refrescante para o dia a dia? O clássico Quasar Blue está com um desconto simplesmente imperdível...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T11:48:15.889614+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-e10fb09c",
-    "title": "Kit 12 Pares Meia Soquete Cano Curto Algodão Anti-Chulé",
-    "description": "🧦 **Kit 12 Pares Meia Soquete Cano Curto Algodão Anti-Chulé**  Renove suas gavetas de uma só vez e garanta conforto para o ano inteiro! Esse kit com 12 pares de meias soquete é per...",
-    "originalPrice": 39.0,
-    "currentPrice": 22.0,
-    "discountPercentage": 44,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4169689055-kit-12-pares-meia-soquete-cano-curto-algodo-anti-chule-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e10fb09c.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T11:43:24.288921+00:00",
     "likesCount": 1
   }
 ]
