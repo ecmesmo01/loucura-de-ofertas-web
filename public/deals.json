@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-a1e92f80",
+    "title": "Papel Higiênico Personal Vip Folha Tripla 32 Rolos",
+    "description": "🧻 **Papel Higiênico Personal Vip Folha Tripla 32 Rolos**  O máximo em maciez e absorção para o seu dia a dia! Cada folha sai por apenas R$ 1,29. Qualidade superior que rende muito...",
+    "originalPrice": 41.0,
+    "currentPrice": 1.29,
+    "discountPercentage": 97,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0C75GP7VP?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a1e92f80.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T00:28:12.444222+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-6ebfa8d2",
     "title": "Massageador Portátil Para Alívio de Dor de Pescoço Lombar Pernas e Ombro EPS",
     "description": "🔥 **Massageador Portátil Para Alívio de Dor de Pescoço Lombar Pernas e Ombro EPS-5122**  Procurando alívio rápido para as dores do dia a dia? Esse massageador estilo \"mãozinha\" 3D...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T19:36:08.730241+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-e1804619",
-    "title": "Lavadora de Alta Pressão Kärcher Prática Black 1500 PSI 127V",
-    "description": "🔥 **Lavadora de Alta Pressão Kärcher Prática Black 1500 PSI 127V**  Procurando potência e economia para a limpeza do dia a dia? Essa é a oportunidade perfeita para garantir a sua c...",
-    "originalPrice": 449.0,
-    "currentPrice": 249.0,
-    "discountPercentage": 45,
-    "couponCode": "DOMINGO30",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DYQD8CN1?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e1804619.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T19:34:07.491454+00:00",
     "likesCount": 1
   }
 ]
