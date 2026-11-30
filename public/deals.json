@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-6c6c8d9d",
+    "title": "Kit 2 un. Hidratante Corporal Neutrogena Body Care Hidrata & Repara 400ml",
+    "description": "💧 **Kit 2 un. Hidratante Corporal Neutrogena Body Care Hidrata & Repara 400ml**  Deixe sua pele intensamente hidratada e restaurada todos os dias com esse kit duplo imperdível! Per...",
+    "originalPrice": 72.99,
+    "currentPrice": 42.65,
+    "discountPercentage": 42,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0F4G1GF7W?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6c6c8d9d.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T11:40:20.330805+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-5f7db0be",
     "title": "Caixa de Som Bluetooth JBL Boombox 3 à Prova D'Água Preta",
     "description": "🔥 **Caixa de Som Bluetooth JBL Boombox 3 à Prova D'Água Preta**  Procurando som potente de verdade para qualquer lugar? A JBL Boombox 3 entrega graves profundos com o poderoso JBL...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T03:17:07.933453+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-e3cb0254",
-    "title": "Creme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 40ml",
-    "description": "🧴 **Creme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 40ml**  O queridinho dos dermatologistas com um preço simplesmente imperdível! Perfeito para acalmar, rep...",
-    "originalPrice": 109.0,
-    "currentPrice": 55.0,
-    "discountPercentage": 50,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B072MK7BN2?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e3cb0254.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T03:15:17.503389+00:00",
     "likesCount": 1
   }
 ]
