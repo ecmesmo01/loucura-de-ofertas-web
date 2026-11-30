@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-da208931",
+    "title": "Copo Térmico Stanley Quencher Rose Quartz 887ml",
+    "description": "🔥 **Copo Térmico Stanley Quencher Rose Quartz 887ml**  procurando o copo perfeito para manter sua bebida na temperatura ideal o dia todo? O queridinho do momento está com um super...",
+    "originalPrice": 319.0,
+    "currentPrice": 135.98,
+    "discountPercentage": 57,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0BTHRMZV4?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-da208931.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-30T10:36:14.575509+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-3dd84066",
     "title": "NexGard Antipulgas e Carrapatos para Cães de 10,1 a 25kg 1 Tablete",
     "description": "🐾 **NexGard Antipulgas e Carrapatos para Cães de 10,1 a 25kg 1 Tablete**  Proteção completa e de qualidade para o seu melhor amigo pelo menor preço! Garanta o cuidado que ele merec...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T23:36:20.155536+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-31db354b",
-    "title": "Refil Loção Hidratante Corporal CeraVe 3 Ceramidas 237ml",
-    "description": "💧 **Refil Loção Hidratante Corporal CeraVe 3 Ceramidas 237ml**  O queridinho dos dermatologistas com um SUPER desconto que você não pode perder! Desenvolvido com 3 ceramidas essenc...",
-    "originalPrice": 84.0,
-    "currentPrice": 48.0,
-    "discountPercentage": 43,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0CYVJYTDL?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-31db354b.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T23:31:08.256080+00:00",
     "likesCount": 1
   }
 ]
