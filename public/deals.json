@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-11d1529f",
+    "title": "Placa Mãe Gigabyte Z790 Aorus Elite AX LGA 1700 DDR5 Wi-Fi 6E",
+    "description": "⚡ **Placa Mãe Gigabyte Z790 Aorus Elite AX LGA 1700 DDR5 Wi-Fi 6E**  Para quem busca o máximo de desempenho para processadores Intel de ponta! Equipada com suporte a memórias DDR5,...",
+    "originalPrice": null,
+    "currentPrice": 1244.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0BH9DXY38?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-11d1529f.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T03:42:15.542716+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-edabd400",
     "title": "Impressora Multifuncional HP Smart Tank 584 + Kit de Tinta",
     "description": "Impressora Multifuncional HP Smart Tank 584 + Kit de Tinta -  R$551 #anúncio  -Resgate e use o cupom de R$80 OFF 👉  🛒 Compre com desconto aqui: https://shopee.com.br/opaanlp/150984...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-11-29T22:05:20.973622+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-42a3931c",
-    "title": "Samsung Smart TV 50\" Mini LED 4K M75H",
-    "description": "📺 **Samsung Smart TV 50\" Mini LED 4K M75H**  Quer dar um upgrade na sua sala com uma qualidade de imagem absurda? A tecnologia Mini LED chegou com tudo por um preço histórico! Core...",
-    "originalPrice": 3627.0,
-    "currentPrice": 2255.0,
-    "discountPercentage": 38,
-    "couponCode": "6F9MELI",
-    "affiliateUrl": "https://www.mercadolivre.com.br/samsung-smart-tv-50-mini-led-4k-m75h-262027/p/MLB75994421?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-42a3931c.jpg",
-    "store": "mercadolivre",
-    "category": "eletronicos",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T22:05:19.535018+00:00",
     "likesCount": 1
   }
 ]
