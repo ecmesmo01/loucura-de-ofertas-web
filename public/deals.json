@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e1be99cd",
+    "title": "DESPENCOU O ARMANI",
+    "description": "DESPENCOU O ARMANI já separa o presente de natal dela  Perfume Emporio Armani Power of You EDP 90ml Feminino  De R$ 989 por R$ 534 em 10x  🛒 Compre com desconto aqui: https://www.a...",
+    "originalPrice": 989.0,
+    "currentPrice": 534.0,
+    "discountPercentage": 46,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GFGLQYGX?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e1be99cd.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T21:00:52.070549+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-3be9b952",
     "title": "16 CONTO CADA REGATA DRY",
     "description": "16 CONTO CADA REGATA DRY  Kit com 3 Regata Dry-fit Sandrini   De R$ 128 por R$ 48 no Pix Use o Cupom: CYBERMODA 🎟️ + Selecione Pix  Loja Oficial Sandrini no ML  🛒 Compre com descon...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T12:53:59.476774+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-087ea92c",
-    "title": "Tênis Nike Terra Manta Masculino",
-    "description": "👟 **Tênis Nike Terra Manta Masculino**  Visual autêntico e máximo conforto para o seu dia a dia direto da Loja Oficial da Nike! Aproveite essa oportunidade incrível com mais de 50%...",
-    "originalPrice": 649.0,
-    "currentPrice": 296.0,
-    "discountPercentage": 54,
-    "couponCode": "MELIHOE",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4029709655-tnis-nike-terra-manta-masculino-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-087ea92c.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-11-29T12:51:01.682804+00:00",
     "likesCount": 1
   }
 ]
