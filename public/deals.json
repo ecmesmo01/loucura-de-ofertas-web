@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-39cd7ae0",
+    "title": "Notebook Lenovo IdeaPad Slim 3 15IRH10 Intel Core i5",
+    "description": "💻 **Notebook Lenovo IdeaPad Slim 3 15IRH10 Intel Core i5-13420H 8GB 512GB SSD Linux 15.3\" Luna Grey**  Se você busca desempenho de ponta para estudos, trabalho ou multitarefas, est...",
+    "originalPrice": null,
+    "currentPrice": 2931.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FGRXX3NN?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-39cd7ae0.jpg",
+    "store": "amazon",
+    "category": "informatica",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T13:25:53.274608+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-5f67bd6d",
     "title": "Tênis Puma Softride Exo",
     "description": "👟 **Tênis Puma Softride Exo** (Numeração do 34 ao 44)  Procurando o tênis ideal para suas corridas leves e caminhadas do dia a dia? O **Tênis Puma Softride Exo** entrega o máximo d...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T11:58:16.970573+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b07c7c2b",
-    "title": "Fone de Ouvido JBL Tune 530BT Bluetooth",
-    "description": "🎵 **Fone de Ouvido JBL Tune 530BT Bluetooth**  O som de alta qualidade que você procura com um preço que cabe no bolso! Aproveite essa super queda de preço e garanta o seu fone sem...",
-    "originalPrice": 299.0,
-    "currentPrice": 158.0,
-    "discountPercentage": 47,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GM1GYWR1?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b07c7c2b.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T11:55:55.238492+00:00",
     "likesCount": 1
   }
 ]
