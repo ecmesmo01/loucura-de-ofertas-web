@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-eb760498",
+    "title": "Bloqueador de Odores Freecô 60ml Original",
+    "description": "🚽 **Bloqueador de Odores Freecô 60ml Original**  Adequando o banheiro para qualquer situação com total discrição e fragrância agradável!   📋 **Como garantir esse super desconto:**...",
+    "originalPrice": 19.9,
+    "currentPrice": 7.2,
+    "discountPercentage": 64,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B075NMMDPN?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-eb760498.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T10:43:16.741116+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-0f189eb3",
     "title": "Panettone Kopenhagen Trufado Chocolate 660G",
     "description": "🍫 **Panettone Kopenhagen Trufado Chocolate 660G**  O clássico e irresistível sabor da Kopenhagen para deixar suas festas ainda mais especiais ou para presentear quem você ama. Rech...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T23:47:15.281689+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-8cd1187b",
-    "title": "Calça Jogger Masculina Tactel com Elastano Academia Treino",
-    "description": "🔥 **Calça Jogger Masculina Tactel com Elastano Academia Treino**  Procurando o máximo de conforto e estilo para os seus treinos ou para o dia a dia? Essa calça jogger slim esportiv...",
-    "originalPrice": 99.0,
-    "currentPrice": 33.0,
-    "discountPercentage": 67,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4083171989-calca-jogger-masculina-tactel-com-elastano-academia-treino-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8cd1187b.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T23:38:17.889318+00:00",
     "likesCount": 1
   }
 ]
