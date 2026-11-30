@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-757c05d6",
+    "title": "VOLTOU O CAFÉZINHO GOURMET 😱",
+    "description": "VOLTOU O CAFÉZINHO GOURMET 😱 corre que acaba rápido  Café Torrado e Moído 3 Corações Portinari Notas Frutadas  De R$ 34 por R$ 25  Selecione a opção de compra: Programe e Poupe (po...",
+    "originalPrice": 34.0,
+    "currentPrice": 25.0,
+    "discountPercentage": 26,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0B7K57T8Z?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-757c05d6.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T21:47:50.059984+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-4a568e50",
     "title": "NOVO CUPOM APLICANDO NO PUMA MAIS VENDIDO",
     "description": "NOVO CUPOM APLICANDO NO PUMA MAIS VENDIDO  Tênis Puma Flyer Runner Mesh Bdp  De R$ 349 por R$ 164 em 5x Use o cupom: CYBERMODA 🎟️  Loja Oficial Puma no ML  🛒 Compre com desconto aq...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T14:36:01.884789+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-25686993",
-    "title": "Kit 2 Top Academia Puma Treino Fitness Esportivo Algodão",
-    "description": "🔥 **Kit 2 Top Academia Puma Treino Fitness Esportivo Algodão**  Procurando conforto e sustentação para os seus treinos? Esse kit da Puma garante qualidade de marca oficial com um p...",
-    "originalPrice": 66.0,
-    "currentPrice": 33.0,
-    "discountPercentage": 50,
-    "couponCode": "MODAHOJE",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5223814662-kit-2-top-academia-puma-treino-fitness-esportivo-algodo-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-25686993.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T14:36:00.147622+00:00",
     "likesCount": 1
   }
 ]
