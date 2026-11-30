@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-29af79e5",
+    "title": "Sony PlayStation Store Gift Card R$ 550 (Digital)",
+    "description": "🎮 **Sony PlayStation Store Gift Card R$ 550 (Digital)**  Quer garantir seus jogos, DLCs e expansões favoritas na PSN economizando de verdade? Aproveite esse desconto especial para...",
+    "originalPrice": 550.0,
+    "currentPrice": 495.0,
+    "discountPercentage": 10,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/sony-playstation-store-gift-card-r-550-digital/p/MLB75723827?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-29af79e5.jpg",
+    "store": "mercadolivre",
+    "category": "games",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T12:50:04.417959+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-3518ca72",
     "title": "Smartwatch Bettdow Amoled GPS Autônomo IP68 Preto",
     "description": "🔥 **Smartwatch Bettdow Amoled GPS Autônomo IP68 Preto**  Procurando um smartwatch completo que entrega muito sem custar uma fortuna? Essa é a sua chance de garantir um dos modelos...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T11:04:16.633595+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1d70b5d7",
-    "title": "Bloqueador de Odores Sanitários Freecô Pocket 15ml",
-    "description": "🚽 **Bloqueador de Odores Sanitários Freecô Pocket 15ml**  O queridinho do banheiro com um super preço para garantir zero constrangimento onde você estiver! Prático, compacto e cabe...",
-    "originalPrice": null,
-    "currentPrice": 7.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07M73TYGL?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1d70b5d7.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T11:03:14.626071+00:00",
     "likesCount": 1
   }
 ]
