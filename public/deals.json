@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-c3229ddd",
+    "title": "Mixer Power Inox 3 em 1 600W Elgin Lunar",
+    "description": "🍳 **Mixer Power Inox 3 em 1 600W Elgin Lunar**  Quer praticidade de verdade na hora de preparar suas receitas? Esse mixer 3 em 1 é potente, versátil e vai transformar sua rotina na...",
+    "originalPrice": 191.9,
+    "currentPrice": 88.96,
+    "discountPercentage": 54,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DCKBMVH9?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c3229ddd.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-30T10:25:15.179434+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-3263fe69",
     "title": "Leave-In Revlon Professional Uniq One 150ml",
     "description": "✨ **Leave-In Revlon Professional Uniq One 150ml**  O queridinho dos salões agora na sua rotina de cuidados! O **Leave-In Revlon Professional Uniq One 150ml** oferece 10 benefícios...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T23:09:15.178057+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-c8d109ca",
-    "title": "SSD M.2 NVMe 512GB Western Digital SN740 Gen4 PCIe",
-    "description": "🔥 **SSD M.2 NVMe 512GB Western Digital SN740 Gen4 PCIe**  Dê um upgrade de respeito na sua máquina! Esse SSD de altíssimo desempenho da Western Digital garante carregamentos instan...",
-    "originalPrice": null,
-    "currentPrice": 332.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0CKRX3WDH?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c8d109ca.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T23:03:08.988833+00:00",
     "likesCount": 1
   }
 ]
