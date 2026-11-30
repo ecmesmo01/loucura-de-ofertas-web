@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-115fd6fe",
+    "title": "Kit com 5 Camisetas Dry All Black Alpha",
+    "description": "🔥 **Kit com 5 Camisetas Dry All Black Alpha**  Renove seu guarda-roupa com muito estilo, conforto e tecnologia para o dia a dia ou para treinar!   📉 De R$ 249,00 por **apenas R$ 11...",
+    "originalPrice": 249.0,
+    "currentPrice": 113.0,
+    "discountPercentage": 55,
+    "couponCode": "MODALID",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3981079177?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-115fd6fe.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T14:16:54.360412+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ab0e7a1b",
     "title": "Kit 2 Suportes Industriais Para Temperos",
     "description": "🔥 **Kit 2 Suportes Industriais Para Temperos**  Deixe sua cozinha muito mais organizada, funcional e com aquele toque moderno que você ama! 🤌✨  💰 De R$ 78,99 por apenas **R$ 49,69*...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T12:41:09.395997+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1f2de954",
-    "title": "Sony PlayStation Store Gift Card R$ 450 (Digital)",
-    "description": "🎮 **Sony PlayStation Store Gift Card R$ 450 (Digital)**  Garanta seus créditos na PSN com desconto! Ideal para comprar aquele jogo tão esperado, DLCs ou assinar o PS Plus direto na...",
-    "originalPrice": 450.0,
-    "currentPrice": 405.0,
-    "discountPercentage": 10,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/sony-playstation-store-gift-card-r-450-digital/p/MLB75660538?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1f2de954.jpg",
-    "store": "mercadolivre",
-    "category": "games",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T12:39:10.509426+00:00",
     "likesCount": 1
   }
 ]
