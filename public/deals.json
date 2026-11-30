@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-a0fd4ceb",
+    "title": "20 CONTO CADA PEITA DA ALPHA",
+    "description": "20 CONTO CADA PEITA DA ALPHA  Kit com 5 Camisetas Dry All Black Alpha  De R$ 249 por R$ 100 no Pix  Aplique o Cupom de 10% OFF no anúncio (logo abaixo do preço) + Use o Cupom: CYBE...",
+    "originalPrice": 249.0,
+    "currentPrice": 100.0,
+    "discountPercentage": 60,
+    "couponCode": "CYBERMODA",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3981079177?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a0fd4ceb.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T20:33:16.657636+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-aafb0260",
     "title": "25 CONTO LOBINHUUU, sem essa sem shape",
     "description": "25 CONTO LOBINHUUU, sem essa sem shape  Kit com 2 Camisetas Dry Wolf Alpha  De R$ 99 por R$ 51 no Pix Use o Cupom: CYBERMODA 🎟️ + Selecione Pix  Vendido por Loja Oficial no ML  🛒 C...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-29T01:08:36.319238+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-d5162c94",
-    "title": "Kit Vichy Dercos: Shampoo Kera Solutions 300ml + Condicionador Kera Solutions 200ml",
-    "description": "✨ **Kit Vichy Dercos: Shampoo Kera Solutions 300ml + Condicionador Kera Solutions 200ml**  Tratamento de alta performance e restauração intensiva para cabelos danificados! A linha...",
-    "originalPrice": 196.0,
-    "currentPrice": 151.0,
-    "discountPercentage": 23,
-    "couponCode": "MELINAFINAL",
-    "affiliateUrl": "https://www.mercadolivre.com.br/shampoo-repositor-dercos-kera-solutions-pro-keratin-complex-300ml-vichy/p/MLB19506295?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d5162c94.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-29T01:08:28.006714+00:00",
     "likesCount": 1
   }
 ]
