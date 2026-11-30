@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-16f946a8",
+    "title": "Relógio Analógico Dumont Berlim",
+    "description": "⌚ **Relógio Analógico Dumont Berlim**  Procurando um toque de elegância para o seu dia a dia? Esse modelo da Dumont é simplesmente impecável e vai elevar qualquer visual com muito...",
+    "originalPrice": 279.0,
+    "currentPrice": 124.0,
+    "discountPercentage": 56,
+    "couponCode": "ORIGINAL",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB19976235?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-16f946a8.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-11-30T14:08:04.003058+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-88a2313a",
     "title": "Smartphone Motorola Edge 60 Fusion 5G 256GB 8GB RAM",
     "description": "🔥 **Smartphone Motorola Edge 60 Fusion 5G 256GB 8GB RAM**  Oportunidade incrível para garantir o seu Motorola Edge 60 com um super desconto na Loja Oficial do Mercado Livre! Tela d...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T12:33:38.856728+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-0af96857",
-    "title": "Airfryer WAP 4,5L AF01 com Visor e Luz Interna Antiaderente 127V",
-    "description": "🔥 **Airfryer WAP 4,5L AF01 com Visor e Luz Interna Antiaderente 127V**  Cozinhar de forma saudável e prática nunca foi Tão fácil! Com visor iluminado para você acompanhar o preparo...",
-    "originalPrice": null,
-    "currentPrice": 250.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/wap-af01-airfryer-45l-visor-com-luz-interna-antiaderente-127v/p/MLB67328410?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-0af96857.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T12:33:01.442509+00:00",
     "likesCount": 1
   }
 ]
