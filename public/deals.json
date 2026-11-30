@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-a979ec28",
+    "title": "Secador Modelador Cadence Poderosa SEC1000",
+    "description": "🔥 **Secador Modelador Cadence Poderosa SEC1000**  Praticidade e cuidado para o seu dia a dia com a qualidade da loja oficial da Cadence no Mercado Livre! 💇‍♀️✨  💰 De R$ 499,00 por...",
+    "originalPrice": 499.0,
+    "currentPrice": 231.2,
+    "discountPercentage": 54,
+    "couponCode": "OFERTABF20",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB77837809?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a979ec28.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-11-30T14:07:03.657000+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-70b966a3",
     "title": "Máscara Capilar Wella Invigo Nutri-Enrich 500ml",
     "description": "🔥 **Máscara Capilar Wella Invigo Nutri-Enrich 500ml**  O tratamento profissional que o seu cabelo precisa está com um desconto espetacular direto na Loja Oficial! A queridinha dos...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T12:32:51.727060+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-28fd2370",
-    "title": "Apple iPhone 16 (256GB) – Preto",
-    "description": "🔥 **Apple iPhone 16 (256GB) – Preto**  Aproveite essa super oportunidade para garantir o seu iPhone novo com um preço excelente! Equipado com o que há de melhor em tecnologia Apple...",
-    "originalPrice": null,
-    "currentPrice": 4631.0,
-    "discountPercentage": null,
-    "couponCode": "15IMPERDIVEL",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DJFSKVZ5?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-28fd2370.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T12:32:45.677202+00:00",
     "likesCount": 1
   }
 ]
