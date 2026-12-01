@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-f6694db8",
+    "title": "Creme de Pentear Ápice Nutri Waves 500g",
+    "description": "✨ **Creme de Pentear Ápice Nutri Waves 500g**  Garanta cachos definidos, nutridos e com um movimento impecável! O queridinho para o seu cuidado diário está com um preço excelente....",
+    "originalPrice": 31.0,
+    "currentPrice": 27.87,
+    "discountPercentage": 10,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0D8WNMWXD?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f6694db8.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T19:17:58.743981+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-4b472828",
     "title": "Amaciante Concentrado Downy 3 Litros",
     "description": "✨ **Amaciante Concentrado Downy 3 Litros**  Renove a maciez e o perfume das suas roupas com o melhor custo-benefício! O Downy 3L está com um valor excelente para você garantir a re...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T15:59:59.137326+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-14c0e6df",
-    "title": "Tênis Adidas Response Runner 2.0",
-    "description": "🔥 **Tênis Adidas Response Runner 2.0**  Essa é a oportunidade que você estava esperando para garantir o seu novo Adidas com um desconto agressivo! O **Response Runner 2.0** combina...",
-    "originalPrice": 499.0,
-    "currentPrice": 213.0,
-    "discountPercentage": 57,
-    "couponCode": "MODODIVA",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5547139754?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-14c0e6df.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T15:58:57.638662+00:00",
     "likesCount": 1
   }
 ]
