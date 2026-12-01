@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-873c57b1",
+    "title": "Chiclete Trident Max Cool Raspberry Sem Açúcar (Caixa com 14 unidades)",
+    "description": "🔥 **Chiclete Trident Max Cool Raspberry Sem Açúcar (Caixa com 14 unidades)**  Aquele estoque essencial de Trident com um preço que você não vai acreditar! Garanta a caixa com 14 un...",
+    "originalPrice": 62.86,
+    "currentPrice": 31.44,
+    "discountPercentage": 50,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CSL5MJRD?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-873c57b1.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T23:52:00.665086+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-8ae9feee",
     "title": "Ketchup Hemmer 1kg",
     "description": "🍅 **Ketchup Hemmer 1kg**  Para quem ama colocar ketchup em tudo e não abre mão de qualidade na mesa, essa é a hora de garantir o estoque com aquele preço que vale a pena!   ⚠️ *Ofe...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-12-01T19:05:07.298095+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-06ece790",
-    "title": "Protetor Solar em Bastão L'Oréal Paris Solar FPS 50 12.2g",
-    "description": "☀️ **Protetor Solar em Bastão L'Oréal Paris Solar FPS 50 12.2g**  O queridinho do momento que viralizou nas redes sociais está com um preço excelente! Ideal para quem busca pratici...",
-    "originalPrice": 68.0,
-    "currentPrice": 57.8,
-    "discountPercentage": 15,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0HGSV4P2H?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-06ece790.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T19:03:01.236916+00:00",
     "likesCount": 1
   }
 ]
