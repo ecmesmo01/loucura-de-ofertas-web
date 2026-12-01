@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-4a76459e",
+    "title": "Cesto de Roupas em Bambu Retangular 60 Litros",
+    "description": "🧺 **Cesto de Roupas em Bambu Retangular 60 Litros**  Chega de bagunça no quarto ou lavanderia! Este cesto em bambu une organização e um design elegante que combina com qualquer amb...",
+    "originalPrice": 47.9,
+    "currentPrice": 45.5,
+    "discountPercentage": 5,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DW4G2L65?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-4a76459e.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-12-01T19:28:40.495677+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-b63196f7",
     "title": "Protetor Solar Facial com Cor FPS 70 L'Oréal Paris Solar Expertise 30g",
     "description": "🔥 **Protetor Solar Facial com Cor FPS 70 L'Oréal Paris Solar Expertise 30g**  Garanta a proteção que a sua pele merece com o queridinho da L'Oréal! Esse protetor combina alta prote...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T16:12:59.297683+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-56127018",
-    "title": "Camiseta Malha Peruana (Kit 3 Cores)",
-    "description": "🔥 **Camiseta Malha Peruana (Kit 3 Cores)**  Upgrade no seu guarda-roupa com o melhor custo-benefício! Essa camiseta em malha peruana combina o toque macio e o conforto premium que...",
-    "originalPrice": 149.0,
-    "currentPrice": 39.0,
-    "discountPercentage": 74,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4020676149?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-56127018.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T16:08:59.408189+00:00",
     "likesCount": 1
   }
 ]
