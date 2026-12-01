@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-bea26b55",
+    "title": "Relógio Mondaine Masculino Clássico Prata",
+    "description": "⌚ **Relógio Mondaine Masculino Clássico Prata**  Quer elevar seu estilo com um acessório elegante, versátil e que combina com qualquer ocasião? Esta é a oportunidade perfeita para...",
+    "originalPrice": 228.0,
+    "currentPrice": 134.0,
+    "discountPercentage": 41,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB65709537?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-bea26b55.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T13:36:44.647872+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-d3cfef4d",
     "title": "Poltrona Puff Sofá Inflável Aveludado Portátil Cinza",
     "description": "🛋️ **Poltrona Puff Sofá Inflável Aveludado Portátil Cinza**  Procurando aquele cantinho extra de conforto para relaxar, ver uma série ou jogar, mas sem ocupar espaço na sala? Esse...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T11:10:42.119159+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-eef50995",
-    "title": "Kit de Chaves de Precisão Manual Magnéticas 115 Peças Nixzen",
-    "description": "🛠️ **Kit de Chaves de Precisão Manual Magnéticas 115 Peças Nixzen**  Ideal para quem não quer ser pego de surpresa! Esse conjunto completo é indispensável para manutenção de eletrô...",
-    "originalPrice": 54.9,
-    "currentPrice": 31.9,
-    "discountPercentage": 42,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB62110990?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-eef50995.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T11:10:40.597956+00:00",
     "likesCount": 1
   }
 ]
