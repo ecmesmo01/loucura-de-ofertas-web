@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-cedcb545",
+    "title": "Refrigerante Guaraná Antarctica, Lata 350ml, Pack com 12 unidades",
+    "description": "🥤 **Refrigerante Guaraná Antarctica, Lata 350ml, Pack com 12 unidades**  Nada supera aquele Guaraná Antarctica bem gelado para acompanhar o almoço ou reunir a galera! Aproveite o e...",
+    "originalPrice": null,
+    "currentPrice": 30.89,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B01LWRFFLP?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-cedcb545.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T20:30:58.218733+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-fa93434c",
     "title": "Aparador de Pelos Mondial Super Groom 10 BG-03 (10 Acessórios)",
     "description": "🔥 **Aparador de Pelos Mondial Super Groom 10 BG-03 (10 Acessórios)**  Versatilidade completa para o seu cuidado diário! Este kit acompanha 10 acessórios que garantem um corte preci...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T16:56:53.255072+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-948d0733",
-    "title": "Strobo Natal 100 Leds Pisca Flash 10m 220v Branco-Quente",
-    "description": "🎄 **Strobo Natal 100 Leds Pisca Flash 10m 220v Branco-Quente**  Deixe sua decoração natalina ainda mais mágica com este conjunto de luzes premium! Com 10 metros de extensão e tecno...",
-    "originalPrice": 68.9,
-    "currentPrice": 40.9,
-    "discountPercentage": 41,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB78751889?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-948d0733.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T16:51:57.950289+00:00",
     "likesCount": 1
   }
 ]
