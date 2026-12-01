@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e58319ac",
+    "title": "Cafeteira Expresso Philco PCF04A 1,2L com Aquecedor de Xícaras",
+    "description": "☕ **Cafeteira Expresso Philco PCF04A 1,2L com Aquecedor de Xícaras**  Eleve o nível do seu café em casa! Essa cafeteira da Philco une praticidade e design, garantindo o espresso pe...",
+    "originalPrice": 519.9,
+    "currentPrice": 493.9,
+    "discountPercentage": 5,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FJFZK3KN?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e58319ac.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T16:29:49.299095+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-0e9c7c6d",
     "title": "Kindle 11ª Geração (Dispositivo de Leitura 16GB)",
     "description": "🔥 **Kindle 11ª Geração (Dispositivo de Leitura 16GB)**  Leve sua biblioteca inteira para qualquer lugar! O novo Kindle é leve, compacto, possui tela antirreflexo de 300 ppi que sim...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T13:32:58.067339+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-03501e9e",
-    "title": "Tinta Látex Acrílica Coral Coralar Anti-Mofo 18L",
-    "description": "🔥 **Tinta Látex Acrílica Coral Coralar Anti-Mofo 18L**  Renove os ambientes da sua casa gastando muito pouco! Essa é a oportunidade ideal para quem busca qualidade com o melhor cus...",
-    "originalPrice": 129.0,
-    "currentPrice": 53.0,
-    "discountPercentage": 59,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5255550504?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-03501e9e.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T13:32:53.351787+00:00",
     "likesCount": 1
   }
 ]
