@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-974a025f",
+    "title": "Camiseta Polo Wear (Disponível em 4 cores)",
+    "description": "🔥 **Camiseta Polo Wear (Disponível em 4 cores)**  Renove seu guarda-roupa com o estilo clássico e a qualidade da Polo Wear. Uma peça versátil e essencial para o seu dia a dia, agor...",
+    "originalPrice": 109.9,
+    "currentPrice": 59.9,
+    "discountPercentage": 45,
+    "couponCode": null,
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5399328749?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-974a025f.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T15:19:51.369378+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-fa47d52f",
     "title": "Tênis Kappa Pulse Evo",
     "description": "🔥 **Tênis Kappa Pulse Evo**  A versatilidade que faltava no seu dia a dia chegou com um preço imbatível! O Tênis Kappa Pulse Evo combina conforto, estilo esportivo e durabilidade e...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T12:37:44.205213+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-3e756164",
-    "title": "Creatina Dark Lab 500g - Pura e Original",
-    "description": "🔥 **Creatina Dark Lab 500g - Pura e Original**  Quer otimizar seu desempenho nos treinos sem gastar muito? A Creatina da Dark Lab é a escolha certa para quem busca qualidade e rend...",
-    "originalPrice": 99.0,
-    "currentPrice": 37.0,
-    "discountPercentage": 63,
-    "couponCode": "LEVEAGORA",
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB26796581?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3e756164.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T12:36:38.057620+00:00",
     "likesCount": 1
   }
 ]
