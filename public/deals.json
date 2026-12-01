@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1e49999d",
+    "title": "Jaqueta Masculina Courino Impermeável",
+    "description": "🧥 **Jaqueta Masculina Courino Impermeável**  Dê um upgrade no seu visual com essa jaqueta que une estilo e proteção! Peça com acabamento impecável, ideal para compor looks modernos...",
+    "originalPrice": 199.0,
+    "currentPrice": 62.0,
+    "discountPercentage": 69,
+    "couponCode": "MODODIVA",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4062400969?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1e49999d.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T19:30:20.627029+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-6c207fd4",
     "title": "Kit 7 Camisetas Básicas Lisas 100% Algodão",
     "description": "👕 **Kit 7 Camisetas Básicas Lisas 100% Algodão**  Renove seu guarda-roupa com praticidade! Garanta o seu kit com 7 camisetas básicas, perfeitas para o dia a dia, com um preço imbat...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T16:16:08.028428+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-9b3aa6f7",
-    "title": "Short Saia Academia Feminino Cintura Alta Legging Fitness",
-    "description": "🔥 **Short Saia Academia Feminino Cintura Alta Legging Fitness**  Queridinho nos treinos e super recomendado! Conforto, estilo e segurança para seus exercícios com esse short saia d...",
-    "originalPrice": 79.0,
-    "currentPrice": 29.0,
-    "discountPercentage": 63,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4307047663?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9b3aa6f7.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T16:13:05.291084+00:00",
     "likesCount": 1
   }
 ]
