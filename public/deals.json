@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-3a905a5d",
+    "title": "Gel de Limpeza Facial La Roche-Posay Effaclar Concentrado 300g",
+    "description": "✨ **Gel de Limpeza Facial La Roche-Posay Effaclar Concentrado 300g**  O queridinho dos dermatologistas está com um preço imperdível! Ideal para pele oleosa ou acneica, ele limpa pr...",
+    "originalPrice": 139.9,
+    "currentPrice": 69.9,
+    "discountPercentage": 50,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07KYVSKWR?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3a905a5d.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T14:29:46.977966+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-6a25f620",
     "title": "Kit 12 Potes Herméticos Electrolux com Tampa",
     "description": "🔥 **Kit 12 Potes Herméticos Electrolux com Tampa**  Organize sua cozinha com a qualidade e a vedação impecável da Electrolux! Esse conjunto é essencial para manter a conservação do...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-12-01T11:42:30.327156+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b2444d41",
-    "title": "Samsung Galaxy Buds3 FE com Galaxy AI - Cinza",
-    "description": "🎧 **Samsung Galaxy Buds3 FE com Galaxy AI - Cinza**  A experiência sonora que você buscava chegou! O Galaxy Buds3 FE traz a inteligência artificial da Samsung para otimizar seu áud...",
-    "originalPrice": null,
-    "currentPrice": 559.55,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FS82QQN2?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b2444d41.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T11:40:33.062165+00:00",
     "likesCount": 1
   }
 ]
