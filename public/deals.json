@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-393a6830",
+    "title": "Camiseta Polo Masculina Texturizada Sem Botão Preta",
+    "description": "🔥 **Camiseta Polo Masculina Texturizada Sem Botão Preta**  O estilo \"Old Money\" que você buscava com um preço surreal! Essa peça é perfeita para quem busca elegância e conforto no...",
+    "originalPrice": 78.0,
+    "currentPrice": 30.0,
+    "discountPercentage": 62,
+    "couponCode": "MELICUPOM",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3963270299?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-393a6830.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T16:59:48.823216+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-4d696556",
     "title": "Pré-treino Evolution Workout 300g Soldiers Nutrition",
     "description": "🔥 **Pré-treino Evolution Workout 300g Soldiers Nutrition**  Eleve a intensidade dos seus treinos com um custo-benefício imbatível! O suplemento que você precisava para garantir o m...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T14:03:55.330170+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b07b0ff2",
-    "title": "Batedeira Mondial Prática B-44",
-    "description": "🔥 **Batedeira Mondial Prática B-44**  A solução ideal para quem busca praticidade na cozinha com um custo-benefício imbatível! A **Batedeira Mondial Prática B-44** é compacta, efic...",
-    "originalPrice": 150.0,
-    "currentPrice": 87.0,
-    "discountPercentage": 42,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB16016316?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b07b0ff2.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T14:02:23.747883+00:00",
     "likesCount": 1
   }
 ]
