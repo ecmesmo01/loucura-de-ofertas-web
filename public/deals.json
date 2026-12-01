@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-7f29649e",
+    "title": "Protetor Solar Neutrogena Sun Fresh Corporal FPS 90 200ml",
+    "description": "☀️ **Protetor Solar Neutrogena Sun Fresh Corporal FPS 90 200ml**  Proteção de altíssimo nível para sua pele! Garanta o seu com um desconto que vale muito a pena, ideal para quem nã...",
+    "originalPrice": 153.99,
+    "currentPrice": 67.43,
+    "discountPercentage": 56,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07WFQWMCT?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-7f29649e.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T22:24:01.735807+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-9e7bce8d",
     "title": "Mini Soprador de Ar Ventilador Turbo Portátil",
     "description": "🔥 **Mini Soprador de Ar Ventilador Turbo Portátil**  Precisa de uma mãozinha para limpar teclado, remover poeira de locais difíceis ou até inflar boias? Esse mini soprador é o alia...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T18:17:56.038652+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-00a6b1ff",
-    "title": "Mouse Gamer Logitech G203 LIGHTSYNC RGB, 8.000 DPI, 6 Botões Programáveis, Preto",
-    "description": "🔥 **Mouse Gamer Logitech G203 LIGHTSYNC RGB, 8.000 DPI, 6 Botões Programáveis, Preto**  O queridinho dos gamers está com um preço excelente! Se você busca precisão, durabilidade e...",
-    "originalPrice": null,
-    "currentPrice": 79.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B087CT8PWY?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-00a6b1ff.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T18:16:54.722098+00:00",
     "likesCount": 1
   }
 ]
