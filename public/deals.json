@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-895dc531",
+    "title": "Cápsulas de Café 3 Corações Compatíveis com Nespresso (10 unidades)",
+    "description": "☕ **Cápsulas de Café 3 Corações Compatíveis com Nespresso (10 unidades)**  Oportunidade incrível para garantir o seu café de alta qualidade com o menor preço que já vimos por aqui!...",
+    "originalPrice": 22.9,
+    "currentPrice": 11.23,
+    "discountPercentage": 51,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0BXFJNFTQ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-895dc531.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T10:42:46.097635+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-bdde200e",
     "title": "Máscara Capilar Elseve Glycolic Gloss Antiporosidade 300g",
     "description": "✨ **Máscara Capilar Elseve Glycolic Gloss Antiporosidade 300g**  O segredo para um brilho espelhado e fios impecáveis está aqui! A linha Glycolic Gloss é a queridinha do momento pa...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T23:07:25.324087+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1424513f",
-    "title": "soundcore Anker V20i, Fone de Ouvido Sem Fio Bluetooth Aberto e Esportivo | Bass Up, IP55, Luzes Led",
-    "description": "🎁 soundcore Anker V20i, Fone de Ouvido Sem Fio Bluetooth Aberto e Esportivo | Bass Up, IP55, Luzes Led com sincronização de música Open Ear, Ganchos ajustáveis Ultraconfortáveis, E...",
-    "originalPrice": null,
-    "currentPrice": 179.55,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0D2XRXNGY?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1424513f.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T23:07:23.109026+00:00",
     "likesCount": 1
   }
 ]
