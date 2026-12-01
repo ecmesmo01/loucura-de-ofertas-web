@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-15383100",
+    "title": "Sabonete Líquido Dove Óleo de Banho 240ml",
+    "description": "✨ **Sabonete Líquido Dove Óleo de Banho 240ml**  Eleve o nível do seu autocuidado com a nutrição profunda que só a Dove oferece. Aproveite a oportunidade para garantir esse item es...",
+    "originalPrice": 42.34,
+    "currentPrice": 26.7,
+    "discountPercentage": 37,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DC74428B?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-15383100.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T19:54:58.081411+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-910e9038",
     "title": "Sérum Hidratante Principia VC-10 30ml",
     "description": "🔥 **Sérum Hidratante Principia VC-10 30ml**  O queridinho do skincare está com um preço histórico! Se você busca uma pele radiante e bem cuidada, essa é a hora de garantir o seu es...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T16:43:15.846948+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-29c12105",
-    "title": "Painel Organizador Porta Alicate 59x35cm",
-    "description": "🛠️ **Painel Organizador Porta Alicate 59x35cm**  Chega de bagunça na sua oficina ou área de serviço! Mantenha suas ferramentas sempre à mão e organizadas com este painel prático e...",
-    "originalPrice": 99.0,
-    "currentPrice": 65.0,
-    "discountPercentage": 34,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-6946710064?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-29c12105.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T16:42:37.630199+00:00",
     "likesCount": 1
   }
 ]
