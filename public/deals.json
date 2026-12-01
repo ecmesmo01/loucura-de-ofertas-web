@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e02a2c4d",
+    "title": "Caixa de Som Philco Boombox Extreme 300W Bluetooth",
+    "description": "🔥 **Caixa de Som Philco Boombox Extreme 300W Bluetooth**  Quer potência de verdade para o seu som? A Philco Extreme entrega 300W de pura potência e grave de alta qualidade para ani...",
+    "originalPrice": null,
+    "currentPrice": 802.0,
+    "discountPercentage": null,
+    "couponCode": "HOMETECH",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB53878745?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e02a2c4d.jpg",
+    "store": "mercadolivre",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T16:16:14.517754+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-d7c992b3",
     "title": "Caixa de Som Portátil JBL Go Essential 2, Azul, 3,1 W RMS",
     "description": "🎵 **Caixa de Som Portátil JBL Go Essential 2, Azul, 3,1 W RMS**  Leve o som de alta qualidade para qualquer lugar com a tecnologia JBL Original Pro Sound! Ultracompacta, resistente...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T13:28:48.768643+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-c78423c7",
-    "title": "Caixa de Som Bluetooth Anker Soundcore Select 3, 16W, IPX7, 20h de Bateria",
-    "description": "🔥 **Caixa de Som Bluetooth Anker Soundcore Select 3, 16W, IPX7, 20h de Bateria**  Procurando som de alta qualidade para qualquer lugar? A **Anker Soundcore Select 3** entrega grave...",
-    "originalPrice": null,
-    "currentPrice": 305.9,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DJP5ZSL2?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c78423c7.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T13:27:01.975183+00:00",
     "likesCount": 1
   }
 ]
