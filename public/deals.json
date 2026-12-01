@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-9638f009",
+    "title": "Cadeira de Escritório Ergonômica Astra Preta com Apoio Lombar e Cabeça",
+    "description": "🔥 **Cadeira de Escritório Ergonômica Astra Preta com Apoio Lombar e Cabeça**  Upgrade no seu home office! Essa cadeira une ergonomia e conforto com seu encosto em mesh respirável,...",
+    "originalPrice": null,
+    "currentPrice": 531.0,
+    "discountPercentage": null,
+    "couponCode": "IMPERDIVEL30",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0BQ3MDQF1?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9638f009.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-12-01T12:15:33.744723+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-7ad01b95",
     "title": "Monitor Gamer Philips Evnia 27\" Full HD 200Hz 0,3ms IPS",
     "description": "🔥 **Monitor Gamer Philips Evnia 27\" Full HD 200Hz 0,3ms IPS**  Upgrade de elite para o seu setup! Se você busca fluidez extrema nos jogos competitivos e cores vibrantes, essa é a o...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T00:30:47.492801+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-2aaf3c4c",
-    "title": "Kit com 3 Bermudas Tactel",
-    "description": "12 CONTO CADA BERMA TACTEL  Kit com 3 Bermudas Tactel  De R$ 59 por R$ 36 no Pix  🛒 Compre com desconto aqui: https://produto.mercadolivre.com.br/MLB-3634737193?matt_word=vpn1234&m...",
-    "originalPrice": 59.0,
-    "currentPrice": 36.0,
-    "discountPercentage": 39,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3634737193?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2aaf3c4c.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T00:30:24.342603+00:00",
     "likesCount": 1
   }
 ]
