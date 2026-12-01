@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-09708696",
+    "title": "Fone de Ouvido Bluetooth Anker Soundcore Space A40",
+    "description": "🎧 **Fone de Ouvido Bluetooth Anker Soundcore Space A40**  Para quem busca qualidade sonora premium e isolamento impecável! O Soundcore Space A40 é referência com seu ANC Adaptativo...",
+    "originalPrice": null,
+    "currentPrice": 331.55,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0B1LJFBPY?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-09708696.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T13:13:39.173763+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-42123605",
     "title": "Amaciante de Roupa Concentrado Ypê Ninfa das Águas 1 Litro",
     "description": "✨ **Amaciante de Roupa Concentrado Ypê Ninfa das Águas 1 Litro**  Deixe suas roupas perfumadas e macias por muito mais tempo com o amaciante concentrado da Ypê! Fragrância incrível...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T10:40:35.706111+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-51e8af51",
-    "title": "Omo Lava-roupas Líquido Ultra Power 1,8L",
-    "description": "🧼 **Omo Lava-roupas Líquido Ultra Power 1,8L**  A hora de repor o estoque de limpeza da casa chegou com um preço imbatível! Garanta um cuidado superior para suas roupas com a eficá...",
-    "originalPrice": 32.99,
-    "currentPrice": 22.79,
-    "discountPercentage": 31,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0CBCRP3BS?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-51e8af51.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T10:35:36.230085+00:00",
     "likesCount": 1
   }
 ]
