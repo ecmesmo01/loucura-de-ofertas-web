@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-86c38ca1",
+    "title": "Fonte 650W Redragon Charge, 80 Plus Bronze, FRC-650",
+    "description": "🔥 **Fonte 650W Redragon Charge, 80 Plus Bronze, FRC-650**  Garanta a energia ideal e segura para o seu setup! A fonte Redragon Charge de 650W conta com certificação 80 Plus Bronze,...",
+    "originalPrice": null,
+    "currentPrice": 256.42,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GBXT62NM?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-86c38ca1.jpg",
+    "store": "amazon",
+    "category": "informatica",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T15:24:04.775979+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-b12b0b74",
     "title": "Micro-ondas Britânia 33 Litros Limpa Fácil 1400W 127V",
     "description": "🔥 **Micro-ondas Britânia 33 Litros Limpa Fácil 1400W 127V**  Procurando um eletrodoméstico potente e espaçoso para facilitar o seu dia a dia na cozinha? Esse modelo da Britânia con...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T12:48:10.912441+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-9a238ae2",
-    "title": "Pneu 205/55R16 91V Continental PowerContact 2 (Original Mercedes Classe B)",
-    "description": "🔥 **Pneu 205/55R16 91V Continental PowerContact 2 (Original Mercedes Classe B)**  Chegou a hora de garantir segurança e performance para o seu carro com um preço que não vai encont...",
-    "originalPrice": 577.0,
-    "currentPrice": 329.0,
-    "discountPercentage": 43,
-    "couponCode": "RODALIVRE",
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB34086966?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9a238ae2.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-12-01T12:46:37.092333+00:00",
     "likesCount": 1
   }
 ]
