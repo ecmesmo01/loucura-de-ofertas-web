@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-f22e7941",
+    "title": "Jogo de Panelas Antiaderente 10 Peças em Cerâmica com Utensílios - Preto",
+    "description": "🍳 **Jogo de Panelas Antiaderente 10 Peças em Cerâmica com Utensílios - Preto**  Renove sua cozinha com esse conjunto completo e prático! Essas panelas contam com revestimento antia...",
+    "originalPrice": 706.0,
+    "currentPrice": 255.0,
+    "discountPercentage": 64,
+    "couponCode": "LARCOMESTILO",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB68578758?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f22e7941.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T19:22:02.615118+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-628dfb36",
     "title": "Refil Neutrogena Hydro Boost Water Gel 50g",
     "description": "💧 **Refil Neutrogena Hydro Boost Water Gel 50g**  Cuide da sua pele pagando muito menos! O queridinho da hidratação facial está com um preço excelente. Aproveite a oportunidade par...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T16:05:09.686848+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-484efad2",
-    "title": "Fone de Ouvido Bluetooth Anker Soundcore P20i TWS",
-    "description": "🎧 **Fone de Ouvido Bluetooth Anker Soundcore P20i TWS**  Procurando o som perfeito para o seu treino ou dia a dia? O **Soundcore P20i** entrega graves potentes com a tecnologia Bas...",
-    "originalPrice": null,
-    "currentPrice": 114.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0D5HSP346?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-484efad2.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T16:03:35.129649+00:00",
     "likesCount": 1
   }
 ]
