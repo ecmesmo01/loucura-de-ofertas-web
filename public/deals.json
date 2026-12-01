@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-51fe7142",
+    "title": "Celular Samsung Galaxy S26 5G 256GB 12GB RAM Câmera Tripla 6.3\" Preto",
+    "description": "📱 **Celular Samsung Galaxy S26 5G 256GB 12GB RAM Câmera Tripla 6.3\" Preto**  Procurando o topo de linha definitivo? O novo **Samsung Galaxy S26 5G** chegou para entregar performanc...",
+    "originalPrice": null,
+    "currentPrice": 3798.65,
+    "discountPercentage": null,
+    "couponCode": "SAMSUNG200",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GKQTCXL8?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-51fe7142.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T14:25:00.330317+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-24da89e2",
     "title": "Máscara Amend Expertise Reconstrutora Intensiva 300g",
     "description": "❤️ **Máscara Amend Expertise Reconstrutora Intensiva 300g**  Quer dar aquela super revitalizada nos fios sem gastar muito? Esse tratamento poderoso reconstrói a fibra capilar danif...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T11:40:31.265812+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-befad35c",
-    "title": "Chiclete Trident X Gamers Acid Berry - Caixa com 6 unidades de 48,3g",
-    "description": "🔥 **Chiclete Trident X Gamers Acid Berry - Caixa com 6 unidades de 48,3g**  Garanta o seu estoque do chiclete favorito dos gamers com um desconto excelente! Perfeito para manter o...",
-    "originalPrice": 83.0,
-    "currentPrice": 43.0,
-    "discountPercentage": 48,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DXR1M87B?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-befad35c.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T11:39:32.216946+00:00",
     "likesCount": 1
   }
 ]
