@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-0f9a40cc",
+    "title": "Camiseta Reserva Estampa Botafogo Fogo Pica Pau",
+    "description": "🔥 **Camiseta Reserva Estampa Botafogo Fogo Pica Pau**  Oportunidade de ouro para garantir uma peça premium da Reserva com desconto agressivo! Estilo e qualidade garantidos pela loj...",
+    "originalPrice": 169.0,
+    "currentPrice": 75.0,
+    "discountPercentage": 56,
+    "couponCode": "MODODIVA",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5980300474?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-0f9a40cc.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T20:40:05.377054+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-e5512e69",
     "title": "Kit 2 Jaquetas Corta Vento Liso Rock Saints",
     "description": "🔥 **Kit 2 Jaquetas Corta Vento Liso Rock Saints**  Renove seu estilo com esse combo versátil e cheio de atitude! As peças da Rock Saints são referência em qualidade e caimento.   💰...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T16:59:48.823216+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-4d696556",
-    "title": "Pré-treino Evolution Workout 300g Soldiers Nutrition",
-    "description": "🔥 **Pré-treino Evolution Workout 300g Soldiers Nutrition**  Eleve a intensidade dos seus treinos com um custo-benefício imbatível! O suplemento que você precisava para garantir o m...",
-    "originalPrice": 99.0,
-    "currentPrice": 38.0,
-    "discountPercentage": 62,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB29220995?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-4d696556.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T16:59:25.531751+00:00",
     "likesCount": 1
   }
 ]
