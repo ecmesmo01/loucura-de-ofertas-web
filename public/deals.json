@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-cde7a9ee",
+    "title": "Banqueta Dobrável Vonder 22cm",
+    "description": "🔥 **Banqueta Dobrável Vonder 22cm**  Chegou a hora de ganhar praticidade e alcance no seu dia a dia! Essa banqueta da Vonder é compacta, resistente e perfeita para auxiliar em tare...",
+    "originalPrice": 85.04,
+    "currentPrice": 40.55,
+    "discountPercentage": 52,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07885WTFJ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-cde7a9ee.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T23:20:00.860683+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-f13e5882",
     "title": "Kit 4 Camisetas Parvori Dry Fit Masculina",
     "description": "🔥 **Kit 4 Camisetas Parvori Dry Fit Masculina**  Renove seu guarda-roupa esportivo com esse kit indispensável! As camisetas Parvori possuem tecnologia Dry Fit, garantindo máxima re...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T18:46:15.664547+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-2237a4dc",
-    "title": "Projetor Portátil Epson Smart EF-30 Full HD com Google TV integrada",
-    "description": "🎬 **Projetor Portátil Epson Smart EF-30 Full HD com Google TV integrada**  Transforme qualquer parede em uma experiência de cinema com este projetor da Epson! Com a praticidade do...",
-    "originalPrice": null,
-    "currentPrice": 2069.17,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GPSBT2WW?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2237a4dc.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-12-01T18:37:53.217761+00:00",
     "likesCount": 1
   }
 ]
