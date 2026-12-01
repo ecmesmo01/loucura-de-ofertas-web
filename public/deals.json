@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-d482eb42",
+    "title": "Panificadora Britânia Digital 12 Programas 3L BPNE01",
+    "description": "🍞 **Panificadora Britânia Digital 12 Programas 3L BPNE01**  Já pensou em acordar com o cheirinho de pão fresquinho e caseiro todos os dias? Com 12 programas diferentes, ela faz mas...",
+    "originalPrice": null,
+    "currentPrice": 429.01,
+    "discountPercentage": null,
+    "couponCode": "HOMETECH",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB52947081?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d482eb42.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T13:09:43.149553+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-c832dc5b",
     "title": "Kit Wella Professionals Invigo Nutri-Enrich Shampoo 250ml + Condicionador 200ml + Máscara 150ml",
     "description": "🔥 **Kit Wella Professionals Invigo Nutri-Enrich Shampoo 250ml + Condicionador 200ml + Máscara 150ml**  Cabelos nutridos, macios e com brilho profissional sem sair de casa! Esse é o...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T02:56:37.854504+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b49758b2",
-    "title": "Mouse Pad Gamer RGB com Carregamento Sem Fio Dual e Suporte Dobrável",
-    "description": "🔥 **Mouse Pad Gamer RGB com Carregamento Sem Fio Dual e Suporte Dobrável**  Upgrade total para o seu setup! Este mouse pad não apenas oferece uma superfície ampla e iluminação RGB...",
-    "originalPrice": null,
-    "currentPrice": 175.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DY4NQ2K8?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b49758b2.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T02:56:22.487140+00:00",
     "likesCount": 1
   }
 ]
