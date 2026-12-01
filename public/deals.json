@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-a17c7670",
+    "title": "Brigadeiro de Colher Flormel Zero Açúcar 200g",
+    "description": "🔥 **Brigadeiro de Colher Flormel Zero Açúcar 200g**  Quer matar aquela vontade de doce sem sair da dieta? O brigadeiro de colher da Flormel é a escolha perfeita: zero açúcar, delic...",
+    "originalPrice": 27.9,
+    "currentPrice": 14.14,
+    "discountPercentage": 49,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0B6LG6C73?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a17c7670.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T10:48:39.575806+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-3034a825",
     "title": "Kit 192 Lenços Umedecidos Pampers Aroma de Aloe Vera",
     "description": "🔥 **Kit 192 Lenços Umedecidos Pampers Aroma de Aloe Vera**  Reposição indispensável com o menor preço que já vimos! O combo com 192 unidades está saindo por um valor excelente para...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T23:09:02.093703+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-e5732dba",
-    "title": "Monitor Dell 27\", Full Hd (1920 x 1080), 240 Hz, Ips, Se2726hg | 1000:1 de contraste, Tempo de Respo",
-    "description": "🎁 Monitor Dell 27\", Full Hd (1920 x 1080), 240 Hz, Ips, Se2726hg | 1000:1 de contraste, Tempo de Resposta de 0,5 ms, Brilho de 300 nits, 2 HDMI, 1 DisplayPort, VESA 100 x 100, 99%...",
-    "originalPrice": null,
-    "currentPrice": 824.0,
-    "discountPercentage": null,
-    "couponCode": "25IMPERDIVEL",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GGRHTZQ5?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e5732dba.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T23:09:00.922402+00:00",
     "likesCount": 1
   }
 ]
