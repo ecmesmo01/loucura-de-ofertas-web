@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e927e17f",
+    "title": "007 First Light - Legacy Edition",
+    "description": "007 First Light - Legacy Edition   🔥 Por: R$1.499,92 parcelado ⚠️ Resgate o cupom abaixo do preço!   🛒 PS5:  🛒 PC Steam:  🛒 Compre com desconto aqui: https://www.amazon.com.br/dp/B...",
+    "originalPrice": null,
+    "currentPrice": 1499.92,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FN6HPVRH?tag=loucuradeo0dc-20",
+    "imageUrl": "/images/deals/deal-e927e17f.jpg",
+    "store": "amazon",
+    "category": "games",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T00:25:21.950710+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-393997cb",
     "title": "Apple Watch Series 11 GPS, Caixa em alumínio rosa‑dourado de 46 mm com Bracelete desportiva rosa lev",
     "description": "🎁 Apple Watch Series 11 GPS, Caixa em alumínio rosa‑dourado de 46 mm com Bracelete desportiva rosa leve - M/G  🔥 Por R$ 2.598,00 💳 ou em 10x no cartão 🎟️ Cupom: IMPERDIVEL25  🛒 Com...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T22:08:53.583012+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-79137a3d",
-    "title": "ONEBLADE 3 EM 1 NO PREÇÃO",
-    "description": "ONEBLADE 3 EM 1 NO PREÇÃO  Philips OneBlade Barbeador e Aparador Elétrico: Raspa, Apara e Contorna  De R$ 244 por R$ 120 em 6x  🛒 Compre com desconto aqui: https://www.amazon.com.b...",
-    "originalPrice": 244.0,
-    "currentPrice": 120.0,
-    "discountPercentage": 51,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0C2J8DQC1?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-79137a3d.jpg",
-    "store": "amazon",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T22:04:49.462057+00:00",
     "likesCount": 1
   }
 ]
