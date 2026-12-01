@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-56127018",
+    "title": "Camiseta Malha Peruana (Kit 3 Cores)",
+    "description": "🔥 **Camiseta Malha Peruana (Kit 3 Cores)**  Upgrade no seu guarda-roupa com o melhor custo-benefício! Essa camiseta em malha peruana combina o toque macio e o conforto premium que...",
+    "originalPrice": 149.0,
+    "currentPrice": 39.0,
+    "discountPercentage": 74,
+    "couponCode": null,
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4020676149?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-56127018.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T16:08:59.408189+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-28c78425",
     "title": "Fritadeira Sem Óleo Air Fryer WAP Mega Family 7,1L 1700W 127V",
     "description": "🔥 **Fritadeira Sem Óleo Air Fryer WAP Mega Family 7,1L 1700W 127V**  Procurando praticidade e muito espaço para preparar as refeições da família toda? Essa é a oportunidade perfeit...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T13:18:04.127016+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-cd8f4c9b",
-    "title": "Gel de Limpeza Facial Purificante Avène Cleanance 400g",
-    "description": "🔥 **Gel de Limpeza Facial Purificante Avène Cleanance 400g**  Cuidar da pele oleosa e sensível com a qualidade dermatológica da Avène ficou muito mais barato! O frasco de 400g está...",
-    "originalPrice": 122.0,
-    "currentPrice": 85.0,
-    "discountPercentage": 30,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0BS4F9DTG?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-cd8f4c9b.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T13:15:58.395896+00:00",
     "likesCount": 1
   }
 ]
