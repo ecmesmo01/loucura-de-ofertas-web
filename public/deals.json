@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-857fe187",
+    "title": "Tênis Sandrini Evoke Lite (Disponível em 7 cores)",
+    "description": "🔥 **Tênis Sandrini Evoke Lite (Disponível em 7 cores)**  Conforto e estilo com um desconto absurdo! O modelo que combina com qualquer ocasião está saindo por um preço que você não...",
+    "originalPrice": 187.0,
+    "currentPrice": 83.0,
+    "discountPercentage": 56,
+    "couponCode": "MODODIVA",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5421116792?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-857fe187.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T16:46:02.276746+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-c2391e12",
     "title": "Organizador de Sacolas Plásticas - Puxa Saco Preto",
     "description": "🔥 **Organizador de Sacolas Plásticas - Puxa Saco Preto**  Mantenha sua cozinha impecável e livre de bagunça! Esse organizador é a solução prática e elegante que faltava para deixar...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T13:45:10.782637+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f76ba2bc",
-    "title": "Calça Legging Flare Cintura Alta",
-    "description": "🔥 **Calça Legging Flare Cintura Alta**  Queridinha do momento para quem busca conforto na hora do treino ou estilo na hora de montar aquele lookinho casual do dia a dia! 💅🏽 ✨  Mode...",
-    "originalPrice": 59.9,
-    "currentPrice": 26.94,
-    "discountPercentage": 55,
-    "couponCode": "LEVEAGORA25",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5053256748?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f76ba2bc.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T13:44:44.362988+00:00",
     "likesCount": 1
   }
 ]
