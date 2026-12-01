@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-9555fd39",
+    "title": "Caixa de Som JBL PartyBox On-The-Go Essential 100W RMS",
+    "description": "🔥 **Caixa de Som JBL PartyBox On-The-Go Essential 100W RMS**  Leve a festa para qualquer lugar com a qualidade sonora lendária da JBL! Esta potência de 100W RMS conta com show de l...",
+    "originalPrice": null,
+    "currentPrice": 1424.05,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DK9Y1Y4D?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9555fd39.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T16:46:12.197929+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-5d2c8ebd",
     "title": "Impressora Epson EcoTank L1350 Jato de Tinta Colorida Wi-Fi USB",
     "description": "🖨️ **Impressora Epson EcoTank L1350 Jato de Tinta Colorida Wi-Fi USB**  Precisa de qualidade e economia para o seu home office ou pequenos projetos? A Epson EcoTank L1350 é a escol...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-12-01T13:54:41.700785+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-035fc60a",
-    "title": "Fogão Elétrico Portátil Cooktop Elgin Single Cook 1 Boca",
-    "description": "🔥 **Fogão Elétrico Portátil Cooktop Elgin Single Cook 1 Boca**  Essa é a oportunidade perfeita para quem busca praticidade no dia a dia ou precisa de um item compacto para levar em...",
-    "originalPrice": null,
-    "currentPrice": 29.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DCLGCFZG?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-035fc60a.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T13:51:54.330512+00:00",
     "likesCount": 1
   }
 ]
