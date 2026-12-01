@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-abc9069c",
+    "title": "Tênis Adidas Jump Hook",
+    "description": "👟 **Tênis Adidas Jump Hook**  Renove seu visual com o estilo icônico e o conforto que só a Adidas entrega. Oportunidade perfeita para garantir o seu com um desconto agressivo!  💰 D...",
+    "originalPrice": 349.99,
+    "currentPrice": 193.0,
+    "discountPercentage": 45,
+    "couponCode": null,
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4110664543?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-abc9069c.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T01:28:50.905748+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-3252018a",
     "title": "Sabonete Líquido Íntimo Nivea Suave 250ml",
     "description": "💧 **Sabonete Líquido Íntimo Nivea Suave 250ml**  Cuidado essencial com o melhor custo-benefício! Garanta o seu agora aproveitando a oferta na modalidade \"Programe e Poupe\" da Amazo...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T23:02:02.414921+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-780d0675",
-    "title": "Kit 2x Vinho Português Branco DOC Vinho Verde Casal Garcia 750ml",
-    "description": "➡️ Kit 2x Vinho Português Branco DOC Vinho Verde Casal Garcia 750ml  ✅ R$ 54,90 😱😱  🛒 Compre com desconto aqui: https://shopee.com.br/opaanlp/1614205847/58221688546?__mobile__=1&ex...",
-    "originalPrice": null,
-    "currentPrice": 54.9,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://shopee.com.br/opaanlp/1614205847/58221688546?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEmQAAAAxvqMqNjCx00lw7HIqJZjs4Ad_VojyilNxZrvB7UlB7DBzs5nnE1piAbCTih0gBeUKrRbnDgUeR8pw5wBOj0orGiGpVbOIOzYRohh1DtdEEU8puhU5vjGQiZ1z8LS0KBdujAHMFTApn5NdDaTxUGgEmNVDqByzwPjS88WCu1dle6rJYl7TwJ6VUbU_WSZfua5YzG44MiA&mmp_pid=an_18386310690&uls_trackid=578nesro01hs&utm_source=an_18386310690&utm_medium=affiliates&utm_campaign=id_1I6ZbEiqygj",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-780d0675.jpg",
-    "store": "shopee",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T22:54:25.073828+00:00",
     "likesCount": 1
   }
 ]
