@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1acd937f",
+    "title": "Apple iPhone 15 (128 GB)",
+    "description": "🔥 **Apple iPhone 15 (128 GB)**  A oportunidade que você esperava para garantir o seu iPhone 15 com um preço excelente chegou! Performance de ponta, sistema de câmera avançado e a q...",
+    "originalPrice": null,
+    "currentPrice": 3499.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CP6CVJSG?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1acd937f.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T10:46:31.849555+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-895dc531",
     "title": "Cápsulas de Café 3 Corações Compatíveis com Nespresso (10 unidades)",
     "description": "☕ **Cápsulas de Café 3 Corações Compatíveis com Nespresso (10 unidades)**  Oportunidade incrível para garantir o seu café de alta qualidade com o menor preço que já vimos por aqui!...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T23:07:25.384758+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b17db79c",
-    "title": "Robô Aspirador de Pó WAP Robot W90 Pérola Bivolt",
-    "description": "➡️ Robô Aspirador de Pó WAP Robot W90 Pérola Bivolt  ✅ R$ 258,33 😱😱  🛒 Compre com desconto aqui: https://shopee.com.br/opaanlp/564780452/46957722111?__mobile__=1&exp_group=rollout&...",
-    "originalPrice": null,
-    "currentPrice": 258.33,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://shopee.com.br/opaanlp/564780452/46957722111?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTElwAAAAzQayDyvlIQtRv-Jxxn89lfEM-4Fm6wQP3I0q3l1eafnyd22Hhtp3xgCLEPBZjTS4VCziLhNwILCY4ZYbQQPisB9HGltQD8qzjluWvnLpcPw7m1nT6xCzwHX6mR-2JXKGvBCGkAlWtwnUV5vTUyVzBsDdg1PnmS02GLhZTepJtkGfVkmCQL-m1Nxx8YpGTRrkS1J8g&mmp_pid=an_18386310690&uls_trackid=578nh91t00ep&utm_source=an_18386310690&utm_medium=affiliates&utm_campaign=id_1I6ZbEiqygj",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b17db79c.jpg",
-    "store": "shopee",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T23:07:25.324087+00:00",
     "likesCount": 1
   }
 ]
