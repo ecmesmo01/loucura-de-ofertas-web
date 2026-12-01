@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-6e336e11",
+    "title": "NIVEA Creme Hidratante 29g (Lata)",
+    "description": "✨ **NIVEA Creme Hidratante 29g (Lata)**  O clássico indispensável para manter a pele sempre hidratada e protegida com aquele cuidado que você já conhece. Um item essencial para ter...",
+    "originalPrice": null,
+    "currentPrice": 10.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07GBC52Q5?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6e336e11.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T22:37:00.502807+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-f3e5c146",
     "title": "Smart TV DLED 65\" 4K Toshiba VIDAA 4 HDMI 2 USB Wi-Fi",
     "description": "📺 **Smart TV DLED 65\" 4K Toshiba VIDAA 4 HDMI 2 USB Wi-Fi**  Upgrade na sua sala! Essa Smart TV de 65 polegadas une a qualidade da resolução 4K com a fluidez do sistema VIDAA, gara...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T18:22:36.466114+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-de449b54",
-    "title": "Headphone Bluetooth Anker Soundcore Q11i Branco",
-    "description": "🎧 **Headphone Bluetooth Anker Soundcore Q11i Branco**  Se você busca uma experiência sonora de alta qualidade, este é o momento. O Soundcore Q11i entrega graves profundos, certific...",
-    "originalPrice": null,
-    "currentPrice": 170.05,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DJW667F4?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-de449b54.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T18:20:58.686757+00:00",
     "likesCount": 1
   }
 ]
