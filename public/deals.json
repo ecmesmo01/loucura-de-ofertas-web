@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-2bfed271",
+    "title": "Smart TV Semp 43\" LED Full HD 43S42R",
+    "description": "📺 **Smart TV Semp 43\" LED Full HD 43S42R**  Se você quer transformar sua sala em um verdadeiro cinema com uma imagem nítida e cores incríveis, essa é a hora certa! Modelo completo...",
+    "originalPrice": 1976.0,
+    "currentPrice": 1379.0,
+    "discountPercentage": 30,
+    "couponCode": "HOMETECH",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB77018845?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2bfed271.jpg",
+    "store": "mercadolivre",
+    "category": "eletronicos",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T15:33:48.056073+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-95941f86",
     "title": "Furadeira e Parafusadeira 850W Mandril 10mm 220V",
     "description": "🔥 **Furadeira e Parafusadeira 850W Mandril 10mm 220V**  Chega de depender dos outros para resolver pequenos reparos em casa! Garanta essa ferramenta potente e versátil por um valor...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T12:59:33.628001+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-92dd8d2b",
-    "title": "Tênis Nike Air Max Nuaxis",
-    "description": "🔥 **Tênis Nike Air Max Nuaxis**  Design arrojado e conforto inconfundível para o seu dia a dia! A oportunidade perfeita para garantir o seu Air Max diretamente na Loja Oficial Nike...",
-    "originalPrice": 599.0,
-    "currentPrice": 275.0,
-    "discountPercentage": 54,
-    "couponCode": "MODODIVA",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3949149687?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-92dd8d2b.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T12:54:01.355791+00:00",
     "likesCount": 1
   }
 ]
