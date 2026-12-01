@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-013c8249",
+    "title": "Mixer de Mão Elgin 200W",
+    "description": "🔥 **Mixer de Mão Elgin 200W**  Dê adeus ao seu Whey ou achocolatado empelotado! Esse mixer é a praticidade que faltava na sua cozinha, unindo potência e eficiência para o preparo r...",
+    "originalPrice": 74.0,
+    "currentPrice": 57.67,
+    "discountPercentage": 22,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB18425328?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-013c8249.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T18:24:54.594596+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-9519baa8",
     "title": "Café Pilão Cafeteira Especialidade Pouch 500g",
     "description": "☕ **Café Pilão Cafeteira Especialidade Pouch 500g**  Para quem não abre mão de um café de alta qualidade no dia a dia, essa é a oportunidade perfeita para renovar o estoque com um...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-12-01T15:05:52.848337+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f8bd4420",
-    "title": "Pneu Easymax Aro 16 Evoxx NX 195/55R16 91H XL",
-    "description": "🚗 **Pneu Easymax Aro 16 Evoxx NX 195/55R16 91H XL**  Hora de renovar o jogo do seu carro com segurança e economia! O pneu Easymax Evoxx NX oferece excelente performance e durabilid...",
-    "originalPrice": 311.0,
-    "currentPrice": 252.0,
-    "discountPercentage": 19,
-    "couponCode": "RODALIVRE",
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB39288913?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f8bd4420.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T15:01:11.308796+00:00",
     "likesCount": 1
   }
 ]
