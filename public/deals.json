@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-4b472828",
+    "title": "Amaciante Concentrado Downy 3 Litros",
+    "description": "✨ **Amaciante Concentrado Downy 3 Litros**  Renove a maciez e o perfume das suas roupas com o melhor custo-benefício! O Downy 3L está com um valor excelente para você garantir a re...",
+    "originalPrice": null,
+    "currentPrice": 41.41,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B08FD2YL1G?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-4b472828.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T19:15:03.249961+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-5c2ccc27",
     "title": "Máscara Hidratante Lola Cosmetics Dream Cream 450g",
     "description": "✨ **Máscara Hidratante Lola Cosmetics Dream Cream 450g**  O queridinho para recuperar os fios está com um preço excelente! Essa máscara é famosa por sua hidratação potente, deixand...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T15:58:57.638662+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f9717460",
-    "title": "Mop Fit Giratório com Balde Flash Limp",
-    "description": "🧹 **Mop Fit Giratório com Balde Flash Limp**  A solução perfeita para a limpeza da sua casa com muito mais praticidade e sem esforço! O balde compacto e o sistema giratório facilit...",
-    "originalPrice": 139.0,
-    "currentPrice": 39.0,
-    "discountPercentage": 72,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07NQ9PFKN?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f9717460.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T15:57:52.602616+00:00",
     "likesCount": 1
   }
 ]
