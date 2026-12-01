@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-dbe4d6aa",
+    "title": "Headset Gamer JBL Quantum 100M2 com Fio e Microfone Removível",
+    "description": "🎧 **Headset Gamer JBL Quantum 100M2 com Fio e Microfone Removível**  Dê um upgrade no seu setup com a qualidade de áudio lendária da JBL! O **Quantum 100M2** oferece precisão sonor...",
+    "originalPrice": null,
+    "currentPrice": 159.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GPRPVCYK?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-dbe4d6aa.jpg",
+    "store": "amazon",
+    "category": "games",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T13:18:04.127016+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-cd8f4c9b",
     "title": "Gel de Limpeza Facial Purificante Avène Cleanance 400g",
     "description": "🔥 **Gel de Limpeza Facial Purificante Avène Cleanance 400g**  Cuidar da pele oleosa e sensível com a qualidade dermatológica da Avène ficou muito mais barato! O frasco de 400g está...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T10:48:35.079046+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1acd937f",
-    "title": "Apple iPhone 15 (128 GB)",
-    "description": "🔥 **Apple iPhone 15 (128 GB)**  A oportunidade que você esperava para garantir o seu iPhone 15 com um preço excelente chegou! Performance de ponta, sistema de câmera avançado e a q...",
-    "originalPrice": null,
-    "currentPrice": 3499.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0CP6CVJSG?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1acd937f.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T10:46:31.849555+00:00",
     "likesCount": 1
   }
 ]
