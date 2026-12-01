@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-13a8a88a",
+    "title": "Camiseta Puma Essentials Block",
+    "description": "🔥 **Camiseta Puma Essentials Block**  Estilo clássico e versátil com o selo de qualidade Puma! Essa é a peça coringa que faltava no seu guarda-roupa, unindo conforto e o minimalism...",
+    "originalPrice": 179.0,
+    "currentPrice": 71.0,
+    "discountPercentage": 60,
+    "couponCode": "MODODIVA",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3972494245?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-13a8a88a.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-12-01T16:38:17.710917+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-e35277bb",
     "title": "Perfume Le Beau Narcisse Masculino 75ml",
     "description": "🔥 **Perfume Le Beau Narcisse Masculino 75ml**  Procurando uma fragrância marcante e sofisticada para elevar o seu estilo? O Le Beau Narcisse está com um preço excelente para você g...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T13:38:38.654410+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-bea26b55",
-    "title": "Relógio Mondaine Masculino Clássico Prata",
-    "description": "⌚ **Relógio Mondaine Masculino Clássico Prata**  Quer elevar seu estilo com um acessório elegante, versátil e que combina com qualquer ocasião? Esta é a oportunidade perfeita para...",
-    "originalPrice": 228.0,
-    "currentPrice": 134.0,
-    "discountPercentage": 41,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB65709537?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-bea26b55.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T13:36:44.647872+00:00",
     "likesCount": 1
   }
 ]
