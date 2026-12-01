@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-0e9c7c6d",
+    "title": "Kindle 11ª Geração (Dispositivo de Leitura 16GB)",
+    "description": "🔥 **Kindle 11ª Geração (Dispositivo de Leitura 16GB)**  Leve sua biblioteca inteira para qualquer lugar! O novo Kindle é leve, compacto, possui tela antirreflexo de 300 ppi que sim...",
+    "originalPrice": null,
+    "currentPrice": 455.05,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CRT6HQ82?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-0e9c7c6d.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T16:25:53.311420+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-d9d159f8",
     "title": "Fritadeira Air Fryer Arno Dual 8,3L",
     "description": "🔥 **Fritadeira Air Fryer Arno Dual 8,3L**  Quer ganhar tempo na cozinha e preparar duas receitas diferentes ao mesmo tempo? Com capacidade gigante de 8,3 litros, essa air fryer vai...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T13:32:53.351787+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-36ad84c4",
-    "title": "Tablet Samsung Galaxy Tab S10 Lite Wi-Fi 256GB 8GB RAM Tela 10.9\" com S Pen e Capa Smart Book Cover",
-    "description": "🔥 **Tablet Samsung Galaxy Tab S10 Lite Wi-Fi 256GB 8GB RAM Tela 10.9\" com S Pen e Capa Smart Book Cover Inclusas**  Procurando o dispositivo perfeito para estudar, trabalhar e se d...",
-    "originalPrice": null,
-    "currentPrice": 2294.0,
-    "discountPercentage": null,
-    "couponCode": "HOMETECH",
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB54435305?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-36ad84c4.jpg",
-    "store": "mercadolivre",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T13:31:44.951263+00:00",
     "likesCount": 1
   }
 ]
