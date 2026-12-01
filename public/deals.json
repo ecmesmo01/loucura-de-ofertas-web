@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-762e1775",
+    "title": "Relógio Technos Militar Masculino Aço",
+    "description": "⌚ **Relógio Technos Militar Masculino Aço**  Para quem busca robustez e estilo, este é o acessório ideal! Com design imponente e construção em aço, ele combina com qualquer ocasião...",
+    "originalPrice": 399.0,
+    "currentPrice": 279.0,
+    "discountPercentage": 30,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB19518078?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-762e1775.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-12-01T13:43:41.805665+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-a7bfd9cc",
     "title": "Aparelho de Jantar Sforte 30 Peças (Pratos, Taças de Vidro e Talheres em Inox)",
     "description": "🔥 **Aparelho de Jantar Sforte 30 Peças (Pratos, Taças de Vidro e Talheres em Inox)**  Eleve o nível das suas refeições com este conjunto completo e sofisticado. Uma solução prática...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-12-01T11:16:35.141478+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-25cd2f01",
-    "title": "Caixa de Som Bluetooth Anker Soundcore 2 12W",
-    "description": "🔥 **Caixa de Som Bluetooth Anker Soundcore 2 12W**  Procurando qualidade sonora e resistência para qualquer lugar? A Soundcore 2 é referência em potência com seus 12W, tecnologia B...",
-    "originalPrice": null,
-    "currentPrice": 255.55,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B01MTB55WH?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-25cd2f01.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T11:14:33.032047+00:00",
     "likesCount": 1
   }
 ]
