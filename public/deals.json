@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-9518d456",
+    "title": "Carregador Portátil (Power Bank) I2GO PRO 10000mAh 20W Power Delivery",
+    "description": "⚡ **Carregador Portátil (Power Bank) I2GO PRO 10000mAh 20W Power Delivery**  Chega de ficar na mão! Garanta recargas ultrarrápidas para o seu dia a dia com a qualidade premium da l...",
+    "originalPrice": null,
+    "currentPrice": 91.99,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B094YV31R9?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9518d456.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T14:55:01.129955+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ba7607d8",
     "title": "Notebook Asus TUF Gaming F16, Intel Core i5, 8GB RAM, 512GB SSD, NVIDIA GeForce RTX 3050, Mecha Gray",
     "description": "🔥 **Notebook Asus TUF Gaming F16, Intel Core i5, 8GB RAM, 512GB SSD, NVIDIA GeForce RTX 3050, Mecha Gray**  Para quem busca desempenho de elite em jogos e produtividade pesada, o T...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T12:09:13.543788+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f811c024",
-    "title": "Controle Sem Fio Sony DualSense para PlayStation 5 Cor Branco CFI-ZCT1W",
-    "description": "🎮 **Controle Sem Fio Sony DualSense para PlayStation 5 Cor Branco CFI-ZCT1W**  Eleve sua experiência de jogo com a imersão total do DualSense. Aproveite a tecnologia de resposta tá...",
-    "originalPrice": null,
-    "currentPrice": 379.05,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB33997846?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f811c024.jpg",
-    "store": "mercadolivre",
-    "category": "games",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T12:08:38.259309+00:00",
     "likesCount": 1
   }
 ]
