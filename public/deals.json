@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-af7651ad",
+    "title": "Kit Presente Lily O Boticário Creme Acetinado Hidratante",
+    "description": "🎁 **Kit Presente Lily O Boticário Creme Acetinado Hidratante**  A opção perfeita para presentear com sofisticação e o perfume marcante que ela ama! O clássico Lily em uma oferta es...",
+    "originalPrice": 219.9,
+    "currentPrice": 179.0,
+    "discountPercentage": 19,
+    "couponCode": "GLOWUP",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB80865040?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-af7651ad.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T13:22:41.525881+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-2318a300",
     "title": "Fone de Ouvido Headphone QCY H02D Bluetooth",
     "description": "🎧 **Fone de Ouvido Headphone QCY H02D Bluetooth**  Procurando o melhor custo-benefício em áudio? O QCY H02D entrega um som de alta qualidade, conforto prolongado e design moderno p...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T10:52:37.133750+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-a17c7670",
-    "title": "Brigadeiro de Colher Flormel Zero Açúcar 200g",
-    "description": "🔥 **Brigadeiro de Colher Flormel Zero Açúcar 200g**  Quer matar aquela vontade de doce sem sair da dieta? O brigadeiro de colher da Flormel é a escolha perfeita: zero açúcar, delic...",
-    "originalPrice": 27.9,
-    "currentPrice": 14.14,
-    "discountPercentage": 49,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0B6LG6C73?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a17c7670.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T10:48:39.575806+00:00",
     "likesCount": 1
   }
 ]
