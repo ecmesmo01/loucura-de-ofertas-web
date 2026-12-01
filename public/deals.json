@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b63196f7",
+    "title": "Protetor Solar Facial com Cor FPS 70 L'Oréal Paris Solar Expertise 30g",
+    "description": "🔥 **Protetor Solar Facial com Cor FPS 70 L'Oréal Paris Solar Expertise 30g**  Garanta a proteção que a sua pele merece com o queridinho da L'Oréal! Esse protetor combina alta prote...",
+    "originalPrice": 63.9,
+    "currentPrice": 39.9,
+    "discountPercentage": 38,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FXM6MSHK?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b63196f7.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T19:27:57.483518+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-3b721102",
     "title": "Creme Reparador La Roche-Posay Cicaplast Baume B5+ 40ml",
     "description": "🔥 **Creme Reparador La Roche-Posay Cicaplast Baume B5+ 40ml**  O queridinho da hidratação e recuperação da pele está com uma oferta imperdível para você renovar o estoque!   Este b...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T16:08:59.408189+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-28c78425",
-    "title": "Fritadeira Sem Óleo Air Fryer WAP Mega Family 7,1L 1700W 127V",
-    "description": "🔥 **Fritadeira Sem Óleo Air Fryer WAP Mega Family 7,1L 1700W 127V**  Procurando praticidade e muito espaço para preparar as refeições da família toda? Essa é a oportunidade perfeit...",
-    "originalPrice": null,
-    "currentPrice": 288.7,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0CH5NZR31?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-28c78425.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T16:06:05.747889+00:00",
     "likesCount": 1
   }
 ]
