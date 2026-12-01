@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-96f117ed",
+    "title": "Camiseta Básica Masculina Ogochi",
+    "description": "🔥 **Camiseta Básica Masculina Ogochi**  Renove seu guarda-roupa com a qualidade e o conforto que só a Ogochi oferece! Perfeita para o dia a dia, essa peça combina estilo básico e d...",
+    "originalPrice": 69.0,
+    "currentPrice": 53.0,
+    "discountPercentage": 23,
+    "couponCode": null,
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4486290011?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-96f117ed.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T23:03:51.564315+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-9478f2d4",
     "title": "Teclado sem Fio HP 230 - Wireless USB, Layout ABNT2, Preto (3L1E7AA)",
     "description": "⌨️ **Teclado sem Fio HP 230 - Wireless USB, Layout ABNT2, Preto (3L1E7AA)**  Quer elevar o nível do seu setup com praticidade e estilo? O HP 230 é a escolha ideal para quem busca u...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T18:29:53.435482+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1c3fe456",
-    "title": "Horizon Zero Dawn Remastered Edition - PlayStation 5",
-    "description": "🎮 **Horizon Zero Dawn Remastered Edition - PlayStation 5**  A jornada de Aloy está de volta e mais impressionante do que nunca! Experimente este clássico épico com visuais totalmen...",
-    "originalPrice": null,
-    "currentPrice": 114.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DJMLBPS1?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1c3fe456.jpg",
-    "store": "amazon",
-    "category": "games",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T18:29:50.606861+00:00",
     "likesCount": 1
   }
 ]
