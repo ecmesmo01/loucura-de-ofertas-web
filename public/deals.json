@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-8afab22f",
+    "title": "12 Unidades +Mu Chocowheyfer Proteico 300g",
+    "description": "🍫 **12 Unidades +Mu Chocowheyfer Proteico 300g**  Quer um snack proteico, prático e delicioso para o dia a dia? Esse kit com 12 unidades do Chocowheyfer da +Mu está com um preço ex...",
+    "originalPrice": 99.0,
+    "currentPrice": 51.0,
+    "discountPercentage": 48,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB41102051?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8afab22f.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T23:45:04.656524+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-e08c59b7",
     "title": "Chegou a hora de transformar a organização da sua cozinha com muita praticidade e elegância! Esses p",
     "description": "📦 **Kit 10 Potes Herméticos de Vidro 370ml - Loja Oficial Rishon**  Chegou a hora de transformar a organização da sua cozinha com muita praticidade e elegância! Esses potes de vidr...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T19:01:59.747422+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-594d0f21",
-    "title": "Cabo Apple para Recarga USB-C (60W, 1 Metro)",
-    "description": "🔥 **Cabo Apple para Recarga USB-C (60W, 1 Metro)**  Qualidade e durabilidade original Apple para carregar seus dispositivos com a máxima eficiência. Ideal para quem busca um acessó...",
-    "originalPrice": null,
-    "currentPrice": 143.91,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DWVLWXLX?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-594d0f21.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T19:00:54.783457+00:00",
     "likesCount": 1
   }
 ]
