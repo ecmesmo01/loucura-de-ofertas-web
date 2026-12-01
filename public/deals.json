@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-9bd621ac",
+    "title": "Tênis Puma Rebound V6 Low BDP Masculino",
+    "description": "👟 **Tênis Puma Rebound V6 Low BDP Masculino**  Essa é a chance de renovar o estilo com um clássico da Puma pela metade do preço! Design moderno, conforto garantido e o selo de qual...",
+    "originalPrice": 399.0,
+    "currentPrice": 212.0,
+    "discountPercentage": 47,
+    "couponCode": "MODODIVA",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5352056568?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9bd621ac.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T12:50:37.737857+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-5afde48e",
     "title": "Smartphone Samsung Galaxy A35 5G 128GB, 6GB RAM, Câmera 50MP (Preto)",
     "description": "📱 **Smartphone Samsung Galaxy A35 5G 128GB, 6GB RAM, Câmera 50MP (Preto)**  Upgrade de nível garantido! O Galaxy A35 combina um design moderno, performance fluida com tecnologia 5G...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T01:29:03.739437+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-0cbaa66a",
-    "title": "Kit 12 Pares de Meias Masculinas Cano Alto em Algodão",
-    "description": "🧦 **Kit 12 Pares de Meias Masculinas Cano Alto em Algodão**  Renove seu estoque com um excelente custo-benefício! Essas meias são ideais para o dia a dia, oferecendo a maciez e o c...",
-    "originalPrice": 99.0,
-    "currentPrice": 37.0,
-    "discountPercentage": 63,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4342686055?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-0cbaa66a.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T01:23:53.617203+00:00",
     "likesCount": 1
   }
 ]
