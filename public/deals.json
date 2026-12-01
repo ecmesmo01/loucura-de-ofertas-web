@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-4f3865e8",
+    "title": "2x Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
+    "description": "🔥 **2x Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg**  Deixe suas louças brilhando com economia e máxima eficiência! Aproveite o desconto aplicado...",
+    "originalPrice": null,
+    "currentPrice": 57.52,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07DZ8VXQN?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-4f3865e8.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T14:12:56.029028+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-fe59ac9e",
     "title": "Mochila Térmica Cooler Grande Impermeável",
     "description": "🔥 **Mochila Térmica Cooler Grande Impermeável**  Procurando a forma mais prática e eficiente de manter suas bebidas e alimentos gelados por muito tempo em passeios, praias ou trilh...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T11:35:45.944651+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-ece608ef",
-    "title": "Kit Transformação Capa e Película para iPhone 14 Pro Max (Visual 17 Pro Max Branco/Prata)",
-    "description": "🔥 **Kit Transformação Capa e Película para iPhone 14 Pro Max (Visual 17 Pro Max Branco/Prata)**  Dê um upgrade no visual do seu aparelho! Com este kit, você transforma a estética d...",
-    "originalPrice": 156.0,
-    "currentPrice": 99.99,
-    "discountPercentage": 36,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-7954710596?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ece608ef.jpg",
-    "store": "mercadolivre",
-    "category": "eletronicos",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-12-01T11:35:43.252878+00:00",
     "likesCount": 1
   }
 ]
