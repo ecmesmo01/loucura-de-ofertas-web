@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1e84e5e5",
+    "title": "Fone de Ouvido Gamer Havit H2002d, Roxo e Branco",
+    "description": "🎧 **Fone de Ouvido Gamer Havit H2002d, Roxo e Branco**  Se você busca qualidade de áudio premium e um visual diferenciado para suas partidas, essa é a escolha certa! O Havit H2002d...",
+    "originalPrice": null,
+    "currentPrice": 129.99,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0BTJC5BGR?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1e84e5e5.jpg",
+    "store": "amazon",
+    "category": "games",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-12-01T11:55:32.616266+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-e2e0bc6c",
     "title": "Headphone Bluetooth Anker Soundcore Life Q30 com Cancelamento de Ruído (ANC)",
     "description": "🎧 **Headphone Bluetooth Anker Soundcore Life Q30 com Cancelamento de Ruído (ANC)**  Se você busca uma experiência sonora imersiva e de alta fidelidade, o Soundcore Q30 é a escolha...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T00:12:25.662251+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-aded2be9",
-    "title": "Smart TV Semp 50\" LED Full HD",
-    "description": "DESPENCOU O PREÇO DESSA 50\"  Smart TV Semp 50\" LED Full HD  De R$ 3.099 por R$ 1.583 no Pix  🛒 Compre com desconto aqui: https://www.amazon.com.br/dp/B0HC83LGJ2?tag=loucuradeo0dc-2...",
-    "originalPrice": 3099.0,
-    "currentPrice": 1583.0,
-    "discountPercentage": 49,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0HC83LGJ2?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-aded2be9.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T00:09:25.327874+00:00",
     "likesCount": 1
   }
 ]
