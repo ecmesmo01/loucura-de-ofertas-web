@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-3a1787a4",
+    "title": "Mochila Sestini Reforçada e Espaçosa",
+    "description": "🔥 **Mochila Sestini Reforçada e Espaçosa**  Precisa de uma mochila resistente para o dia a dia? Seja para faculdade, trabalho ou escola, esta opção da Sestini é a escolha ideal par...",
+    "originalPrice": null,
+    "currentPrice": 41.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B08S77QCCJ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3a1787a4.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T15:11:51.716319+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-8d9696e6",
     "title": "Webcam 1080p HP 320 com Ajuste Automático de Luz e Microfone Integrado (53X26AA#ABL)",
     "description": "🎥 **Webcam 1080p HP 320 com Ajuste Automático de Luz e Microfone Integrado (53X26AA#ABL)**  Dê um upgrade nas suas reuniões, aulas online e transmissões! A Webcam HP 320 entrega im...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T12:28:38.161033+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-7e141303",
-    "title": "Smartphone OPPO A6t 128GB 4GB RAM + 8GB RAM Virtual",
-    "description": "🔥 **Smartphone OPPO A6t 128GB 4GB RAM + 8GB RAM Virtual**  Bateria que não te deixa na mão! O OPPO A6t chega com impressionantes 6500 mAh, garantindo autonomia para o dia todo. Equ...",
-    "originalPrice": null,
-    "currentPrice": 738.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GPYTQD55?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-7e141303.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T12:27:31.107274+00:00",
     "likesCount": 1
   }
 ]
