@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-2fc65597",
+    "title": "Filtro de Linha CLAMPER iCLAMPER Energia 5 (5 Tomadas, Bivolt, 10A)",
+    "description": "🔥 **Filtro de Linha CLAMPER iCLAMPER Energia 5 (5 Tomadas, Bivolt, 10A)**  Proteja seus eletrônicos com o melhor do mercado! O iCLAMPER Energia 5 é a solução definitiva para evitar...",
+    "originalPrice": null,
+    "currentPrice": 66.49,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0D8V3QLDD?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2fc65597.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T18:33:12.445583+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-e10233ab",
     "title": "Tênis Adidas Grand Court Base 3.0",
     "description": "👟 **Tênis Adidas Grand Court Base 3.0**  O clássico que nunca sai de moda está com um preço imperdível! Aproveite a oportunidade para garantir o seu Adidas com um desconto excelent...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T15:17:55.031291+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-768c571a",
-    "title": "Monitor Samsung Viewfinity S5 34\" WQHD Ultrawide 100Hz",
-    "description": "🔥 **Monitor Samsung Viewfinity S5 34\" WQHD Ultrawide 100Hz**  Eleve sua produtividade e imersão com uma tela que redefine o seu setup! O Viewfinity S5 oferece uma experiência ultra...",
-    "originalPrice": null,
-    "currentPrice": 1339.5,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FT95Z9LX?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-768c571a.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T15:13:51.096556+00:00",
     "likesCount": 1
   }
 ]
