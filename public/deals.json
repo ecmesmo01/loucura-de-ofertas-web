@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-258efeea",
+    "title": "Tênis Masculino Courtblock adidas",
+    "description": "ADIDAS ESTILEIRA Loja Oficial Adidas  Tênis Masculino Courtblock adidas  De R$ 479 Por R$ 229 em 5x  Cupom: OFERTAS20 🎟️  🛒 Compre com desconto aqui: https://produto.mercadolivre.c...",
+    "originalPrice": 479.0,
+    "currentPrice": 229.0,
+    "discountPercentage": 52,
+    "couponCode": "OFERTAS20",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5501110922?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-258efeea.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T01:12:04.842036+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ea02989f",
     "title": "DURO DAS CANELA SECA NÃO DÁ",
     "description": "DURO DAS CANELA SECA NÃO DÁ  Dove Sérum Hidratante 380ml compre em recorrência (cancele quando quiser)  de 46 por 20,19 à vista Pró-Ceramidas + D. Hid. :  Pró-Retinol + Dermo Ren....",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T22:18:49.215440+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-04e3093d",
-    "title": "Kit com 9 Pares Meias Puma Algodão Sapatilha Invisível",
-    "description": "CORREEE, 4 CONTO CADA MEIA PUMA  Kit com 9 Pares Meias Puma Algodão Sapatilha Invisível  De R$ 199 por R$ 39 no Pix  PARA CHEGAR NO VALOR: - resgate o cupom: ULTIMOBLACK 🎟️ - selec...",
-    "originalPrice": 199.0,
-    "currentPrice": 39.0,
-    "discountPercentage": 80,
-    "couponCode": "ULTIMOBLACK",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0BVBXD6WX?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-04e3093d.jpg",
-    "store": "amazon",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T22:16:49.318731+00:00",
     "likesCount": 1
   }
 ]
