@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-14ed8bbb",
+    "title": "Fone de Ouvido Philips TWS Bluetooth TAT1209BK/00",
+    "description": "🎧 **Fone de Ouvido Philips TWS Bluetooth TAT1209BK/00**  Quer isolar o barulho externo e curtir seu som com qualidade e praticidade? O Philips TWS está no seu menor preço dos últim...",
+    "originalPrice": 126.9,
+    "currentPrice": 112.1,
+    "discountPercentage": 12,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CS3RHBZQ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-14ed8bbb.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T15:05:55.722136+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-44595792",
     "title": "Monitor Samsung 32\" Full HD, 75Hz, FreeSync, HDMI e DisplayPort - Modelo S3",
     "description": "🔥 **Monitor Samsung 32\" Full HD, 75Hz, FreeSync, HDMI e DisplayPort - Modelo S3**  Upgrade na sua tela! Se você busca um monitor amplo e com excelente fluidez para trabalho ou entr...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T12:20:38.086736+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-2ca165ea",
-    "title": "Smart TV Hisense 85\" QLED 4K 85Q6QVV com Processador AI e Dolby Atmos",
-    "description": "🔥 **Smart TV Hisense 85\" QLED 4K 85Q6QVV com Processador AI e Dolby Atmos**  Transforme sua sala em um verdadeiro cinema com esta gigante de 85 polegadas! A Hisense QLED entrega im...",
-    "originalPrice": null,
-    "currentPrice": 5489.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB72153518?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2ca165ea.jpg",
-    "store": "mercadolivre",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T12:19:35.238595+00:00",
     "likesCount": 1
   }
 ]
