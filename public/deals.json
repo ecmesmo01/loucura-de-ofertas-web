@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-7c2b3522",
+    "title": "Mop Spray com Gatilho e Dispenser Powermaid",
+    "description": "✨ **Mop Spray com Gatilho e Dispenser Powermaid**  Chega de sofrer com baldes pesados e panos de chão! Mantenha sua casa impecável com muito mais praticidade e agilidade. Este Mop...",
+    "originalPrice": 61.02,
+    "currentPrice": 35.3,
+    "discountPercentage": 42,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0BPK5SJW6?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-7c2b3522.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T23:30:11.369374+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-f220fe25",
     "title": "Pack 6 Unidades Refrigerante Coca-Cola Sem Açúcar 350ml",
     "description": "🔥 **Pack 6 Unidades Refrigerante Coca-Cola Sem Açúcar 350ml**  Nada como uma Coca-Cola geladinha para acompanhar o seu dia! Aproveite essa oferta relâmpago para garantir o seu pack...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T18:51:54.341375+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-cde1ef87",
-    "title": "Kit 3 Pares de Meias Mizuno Cano Médio",
-    "description": "🔥 **Kit 3 Pares de Meias Mizuno Cano Médio**  Conforto e qualidade para o seu dia a dia! Garanta esse kit com 3 pares da Mizuno, ideais tanto para a prática esportiva quanto para o...",
-    "originalPrice": 69.9,
-    "currentPrice": 44.0,
-    "discountPercentage": 37,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3553312941?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-cde1ef87.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T18:48:18.066087+00:00",
     "likesCount": 1
   }
 ]
