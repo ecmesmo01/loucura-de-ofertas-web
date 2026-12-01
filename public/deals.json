@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-9478f2d4",
+    "title": "Teclado sem Fio HP 230 - Wireless USB, Layout ABNT2, Preto (3L1E7AA)",
+    "description": "⌨️ **Teclado sem Fio HP 230 - Wireless USB, Layout ABNT2, Preto (3L1E7AA)**  Quer elevar o nível do seu setup com praticidade e estilo? O HP 230 é a escolha ideal para quem busca u...",
+    "originalPrice": null,
+    "currentPrice": 98.99,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CVNM3ZXD?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9478f2d4.jpg",
+    "store": "amazon",
+    "category": "informatica",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T22:56:59.187613+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-d9c9aeb8",
     "title": "Mop Giratório Flash Limp Limpeza Geral Plus MOP7671",
     "description": "✨ **Mop Giratório Flash Limp Limpeza Geral Plus MOP7671**  A limpeza da sua casa nunca foi tão prática! Com esse mop, você economiza tempo e esforço, garantindo que o chão fique im...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T18:29:50.606861+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-cc18b28d",
-    "title": "Smart TV TCL 50 Polegadas QLED 4K P7L Google TV",
-    "description": "📺 **Smart TV TCL 50 Polegadas QLED 4K P7L Google TV**  Upgrade de cinema na sua sala! A TCL P7L entrega cores vibrantes com a tecnologia QLED, resolução 4K nítida e toda a inteligê...",
-    "originalPrice": null,
-    "currentPrice": 1994.05,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GYQ8Q5QR?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-cc18b28d.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T18:27:07.540062+00:00",
     "likesCount": 1
   }
 ]
