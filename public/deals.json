@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-3976ef8c",
+    "title": "Hidratante Corporal Neutrogena Body Care 400ml",
+    "description": "💧 **Hidratante Corporal Neutrogena Body Care 400ml**  Garanta uma pele profundamente hidratada e saudável com a qualidade Neutrogena. Aproveite o preço promocional a partir de **R$...",
+    "originalPrice": null,
+    "currentPrice": 21.95,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B08YZGMQ3S?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3976ef8c.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T19:43:11.067857+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-59c035a6",
     "title": "Smartwatch Samsung Galaxy Watch 40mm",
     "description": "🔥 **Smartwatch Samsung Galaxy Watch 40mm**  O companheiro perfeito para o seu dia a dia acaba de entrar em promoção! Monitore sua saúde, pratique exercícios e receba notificações d...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T16:30:58.280657+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-e58319ac",
-    "title": "Cafeteira Expresso Philco PCF04A 1,2L com Aquecedor de Xícaras",
-    "description": "☕ **Cafeteira Expresso Philco PCF04A 1,2L com Aquecedor de Xícaras**  Eleve o nível do seu café em casa! Essa cafeteira da Philco une praticidade e design, garantindo o espresso pe...",
-    "originalPrice": 519.9,
-    "currentPrice": 493.9,
-    "discountPercentage": 5,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FJFZK3KN?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e58319ac.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T16:29:49.299095+00:00",
     "likesCount": 1
   }
 ]
