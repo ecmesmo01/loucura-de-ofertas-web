@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-fe59ac9e",
+    "title": "Mochila Térmica Cooler Grande Impermeável",
+    "description": "🔥 **Mochila Térmica Cooler Grande Impermeável**  Procurando a forma mais prática e eficiente de manter suas bebidas e alimentos gelados por muito tempo em passeios, praias ou trilh...",
+    "originalPrice": 89.0,
+    "currentPrice": 38.0,
+    "discountPercentage": 57,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB73838371?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-fe59ac9e.jpg",
+    "store": "mercadolivre",
+    "category": "informatica",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T14:07:31.984251+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-c9f4cc61",
     "title": "Kit 2 Pneus 175/75 R13 Compasal Blazer HP 85T Aro 13",
     "description": "🔥 **Kit 2 Pneus 175/75 R13 Compasal Blazer HP 85T Aro 13**  Hora de garantir a segurança do seu veículo com um preço que você não vai encontrar em qualquer lugar! Esse kit oferece...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-12-01T11:35:43.252878+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-4649ae5f",
-    "title": "Café em Grãos Orfeu Intenso 1kg",
-    "description": "☕ **Café em Grãos Orfeu Intenso 1kg**  Para os verdadeiros apreciadores de um café de qualidade superior! O Orfeu Intenso traz uma torra equilibrada, aroma marcante e sabor incompa...",
-    "originalPrice": 169.0,
-    "currentPrice": 105.0,
-    "discountPercentage": 38,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07HWWTY3K?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-4649ae5f.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-12-01T11:34:47.479480+00:00",
     "likesCount": 1
   }
 ]
