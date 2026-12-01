@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-f8bd4420",
+    "title": "Pneu Easymax Aro 16 Evoxx NX 195/55R16 91H XL",
+    "description": "🚗 **Pneu Easymax Aro 16 Evoxx NX 195/55R16 91H XL**  Hora de renovar o jogo do seu carro com segurança e economia! O pneu Easymax Evoxx NX oferece excelente performance e durabilid...",
+    "originalPrice": 311.0,
+    "currentPrice": 252.0,
+    "discountPercentage": 19,
+    "couponCode": "RODALIVRE",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB39288913?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f8bd4420.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T15:01:11.308796+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-f5516b4f",
     "title": "Tênis Adidas Response Runner 2",
     "description": "🔥 **Tênis Adidas Response Runner 2** (Numeração: 38 ao 42)  Procurando o tênis perfeito para aliar estilo e conforto no dia a dia ou nos treinos? O **Adidas Response Runner 2** ent...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T12:18:39.120672+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-9638f009",
-    "title": "Cadeira de Escritório Ergonômica Astra Preta com Apoio Lombar e Cabeça",
-    "description": "🔥 **Cadeira de Escritório Ergonômica Astra Preta com Apoio Lombar e Cabeça**  Upgrade no seu home office! Essa cadeira une ergonomia e conforto com seu encosto em mesh respirável,...",
-    "originalPrice": null,
-    "currentPrice": 531.0,
-    "discountPercentage": null,
-    "couponCode": "IMPERDIVEL30",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0BQ3MDQF1?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9638f009.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-12-01T12:15:33.744723+00:00",
     "likesCount": 1
   }
 ]
