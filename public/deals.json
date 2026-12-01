@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-3b721102",
+    "title": "Creme Reparador La Roche-Posay Cicaplast Baume B5+ 40ml",
+    "description": "🔥 **Creme Reparador La Roche-Posay Cicaplast Baume B5+ 40ml**  O queridinho da hidratação e recuperação da pele está com uma oferta imperdível para você renovar o estoque!   Este b...",
+    "originalPrice": 89.9,
+    "currentPrice": 53.19,
+    "discountPercentage": 41,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B072MK7BN2?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3b721102.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-12-01T19:25:11.734687+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-f22e7941",
     "title": "Jogo de Panelas Antiaderente 10 Peças em Cerâmica com Utensílios - Preto",
     "description": "🍳 **Jogo de Panelas Antiaderente 10 Peças em Cerâmica com Utensílios - Preto**  Renove sua cozinha com esse conjunto completo e prático! Essas panelas contam com revestimento antia...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T16:06:05.747889+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-206a06ea",
-    "title": "Tênis Kappa Run 200 - 3 Cores Disponíveis",
-    "description": "👟 **Tênis Kappa Run 200 - 3 Cores Disponíveis**  Procurando o tênis perfeito para o dia a dia, caminhada ou treino? O **Kappa Run 200** entrega o máximo em conforto e estilo, e hoj...",
-    "originalPrice": 169.0,
-    "currentPrice": 76.0,
-    "discountPercentage": 55,
-    "couponCode": "MODODIVA",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4028845341?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-206a06ea.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T16:05:09.686848+00:00",
     "likesCount": 1
   }
 ]
