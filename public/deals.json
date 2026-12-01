@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-916d7452",
+    "title": "Whey Protein Concentrado 750g Growth Supplements",
+    "description": "🔥 **Whey Protein Concentrado 750g Growth Supplements**  Se você busca qualidade garantida para o seu treino, esta é a oportunidade de repor o seu estoque de suplementação com o pad...",
+    "originalPrice": 279.0,
+    "currentPrice": 161.0,
+    "discountPercentage": 42,
+    "couponCode": "CUIDADOESSENCIAL",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB19140327?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-916d7452.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T13:29:46.950773+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ac019d42",
     "title": "Cascata de Natal 400 LEDs 10 Metros com 8 Funções",
     "description": "✨ **Cascata de Natal 400 LEDs 10 Metros com 8 Funções**  Dê um toque mágico à sua decoração natalina! Essa cascata conta com 400 LEDs de alta intensidade e 10 metros de comprimento...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T11:00:34.499637+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-695764d8",
-    "title": "Amaciante Concentrado Downy Verão Tropical 3L",
-    "description": "🧼 **Amaciante Concentrado Downy Verão Tropical 3L**  Garanta economia real no cuidado com suas roupas! O queridinho da casa está com um preço excelente para você renovar o estoque....",
-    "originalPrice": null,
-    "currentPrice": 35.99,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FLDF8C1P?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-695764d8.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T10:58:39.370350+00:00",
     "likesCount": 1
   }
 ]
