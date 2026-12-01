@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-0554ee64",
+    "title": "Mini Grill Elétrica de Waffle 220V",
+    "description": "🧇 **Mini Grill Elétrica de Waffle 220V**  O café da manhã ou da tarde vai ficar muito mais gostoso e prático! Prepare waffles deliciosos em poucos minutos diretamente na sua casa....",
+    "originalPrice": 138.0,
+    "currentPrice": 44.98,
+    "discountPercentage": 67,
+    "couponCode": "OPORTUNIDADE",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB28538492?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-0554ee64.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-12-01T11:19:35.562465+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-d5f8ce75",
     "title": "Ferro de Passar a Vapor e a Seco Electrolux ESI10 com Base Antiaderente",
     "description": "🔥 **Ferro de Passar a Vapor e a Seco Electrolux ESI10 com Base Antiaderente**  Diga adeus às roupas amassadas com praticidade! O Electrolux ESI10 desliza facilmente sobre os tecido...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T23:26:01.425989+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-e305da32",
-    "title": "Kit 2 Camisola Sexy Sem Bojo com Calcinha Renda Pijama Baby",
-    "description": "PERFEITA PRA DORMIR BRIGADA COM O MARIDO  Kit com 2 Camisola Sexy sem Bojo com Calcinha Renda  De R$ 80 por R$ 36 no Pix  🛒 Compre com desconto aqui: https://produto.mercadolivre.c...",
-    "originalPrice": 80.0,
-    "currentPrice": 36.0,
-    "discountPercentage": 55,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5189942698-kit-2-camisola-sexy-sem-bojo-com-calcinha-renda-pijama-baby-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e305da32.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T23:23:23.685261+00:00",
     "likesCount": 1
   }
 ]
