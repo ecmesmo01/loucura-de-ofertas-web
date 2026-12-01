@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-035fc60a",
+    "title": "Fogão Elétrico Portátil Cooktop Elgin Single Cook 1 Boca",
+    "description": "🔥 **Fogão Elétrico Portátil Cooktop Elgin Single Cook 1 Boca**  Essa é a oportunidade perfeita para quem busca praticidade no dia a dia ou precisa de um item compacto para levar em...",
+    "originalPrice": null,
+    "currentPrice": 29.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DCLGCFZG?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-035fc60a.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T13:51:54.330512+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-864dc379",
     "title": "Soundbar Samsung HW-B400F 2.0 Canais Bluetooth Subwoofer Integrado HDMI ARC",
     "description": "🔥 **Soundbar Samsung HW-B400F 2.0 Canais Bluetooth Subwoofer Integrado HDMI ARC**  Dê um upgrade definitivo no som da sua TV! Essa soundbar da Samsung entrega graves potentes com o...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T11:18:48.219173+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-a9365210",
-    "title": "Enxaguante Bucal Listerine Cool Mint 500ml",
-    "description": "🔥 **Enxaguante Bucal Listerine Cool Mint 500ml**  Garanta um hálito fresco e proteção completa para sua higiene bucal com um dos melhores do mercado. 🦷✨  Para chegar nesse preço es...",
-    "originalPrice": null,
-    "currentPrice": 14.24,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07DFYH9BD?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a9365210.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T11:18:42.698184+00:00",
     "likesCount": 1
   }
 ]
