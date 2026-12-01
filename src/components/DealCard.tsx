@@ -101,7 +101,10 @@ export const DealCard: React.FC<DealCardProps> = ({ deal }) => {
   const handleShare = (e: React.MouseEvent) => {
     e.preventDefault();
     e.stopPropagation();
-    const shareText = `🔥 *${deal.title}*\n💰 De R$ ${deal.originalPrice?.toFixed(2)} por *R$ ${deal.currentPrice.toFixed(2)}*${deal.couponCode ? `\n🎟️ Cupom: ${deal.couponCode}` : ''}\n👉 Veja aqui: ${deal.affiliateUrl}`;
+    const priceLine = deal.originalPrice && deal.originalPrice > deal.currentPrice
+      ? `💰 De R$ ${deal.originalPrice.toFixed(2)} por *R$ ${deal.currentPrice.toFixed(2)}*`
+      : `💰 Por apenas *R$ ${deal.currentPrice.toFixed(2)}*`;
+    const shareText = `🔥 *${deal.title}*\n${priceLine}${deal.couponCode ? `\n🎟️ Cupom: ${deal.couponCode}` : ''}\n👉 Veja aqui: ${deal.affiliateUrl}`;
     
     if (navigator.share) {
       navigator.share({
@@ -156,8 +159,11 @@ export const DealCard: React.FC<DealCardProps> = ({ deal }) => {
   };
 
   const getTimeAgo = (dateStr: string) => {
-    const diffMs = Date.now() - new Date(dateStr).getTime();
+    const parsedTime = new Date(dateStr).getTime();
+    if (Number.isNaN(parsedTime)) return 'agora mesmo';
+    const diffMs = Math.max(0, Date.now() - parsedTime);
     const diffMins = Math.floor(diffMs / 60000);
+    if (diffMins < 1) return 'agora mesmo';
     if (diffMins < 60) return `há ${diffMins} min`;
     const diffHours = Math.floor(diffMins / 60);
     if (diffHours < 24) return `há ${diffHours}h`;
@@ -202,6 +208,11 @@ export const DealCard: React.FC<DealCardProps> = ({ deal }) => {
           loading="lazy"
           className="object-contain w-full h-full group-hover:scale-105 transition-transform duration-300 mix-blend-multiply dark:mix-blend-normal"
           onError={() => {
+            const rawPrefix = 'https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public';
+            if (imgSrc.startsWith(rawPrefix)) {
+              setImgSrc(imgSrc.replace(rawPrefix, ''));
+              return;
+            }
             const fallback = getCategoryFallbackImage(deal.category, deal.title);
             if (imgSrc !== fallback) {
               setImgSrc(fallback);

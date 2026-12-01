@@ -53,7 +53,9 @@ export const AffiliateConverter: React.FC<AffiliateConverterProps> = ({ isOpen, 
     try {
       const controller = new AbortController();
       const timeoutId = setTimeout(() => controller.abort(), 7000);
-      const apiUrl = `https://loucura-de-ofertas-bot.onrender.com/api/convert?url=${encodeURIComponent(target)}`;
+      const isLocal = typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+      const baseBotApi = import.meta.env.VITE_BOT_API_URL || (isLocal ? 'http://localhost:8000' : 'https://loucura-de-ofertas-bot.onrender.com');
+      const apiUrl = `${baseBotApi.replace(/\/$/, '')}/api/convert?url=${encodeURIComponent(target)}`;
       const res = await fetch(apiUrl, { signal: controller.signal });
       clearTimeout(timeoutId);
 
@@ -77,19 +79,20 @@ export const AffiliateConverter: React.FC<AffiliateConverterProps> = ({ isOpen, 
       let store = '';
       let finalUrl = target;
       const fallbackImg = 'https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600&auto=format&fit=crop&q=80';
+      const lowerTarget = target.toLowerCase();
 
-      if (target.includes('amazon.com.br') || target.includes('amzn.to') || target.includes('a.co')) {
+      if (lowerTarget.includes('amazon.com') || lowerTarget.includes('amzn.to') || lowerTarget.includes('a.co')) {
         store = 'Amazon';
         const urlObj = new URL(target);
         urlObj.searchParams.set('tag', AMAZON_TAG);
         finalUrl = urlObj.toString();
-      } else if (target.includes('mercadolivre.com.br') || target.includes('meli.la')) {
+      } else if (lowerTarget.includes('mercadolivre.com') || lowerTarget.includes('mercadolibre.com') || lowerTarget.includes('meli.la')) {
         store = 'Mercado Livre';
         const urlObj = new URL(target);
         urlObj.searchParams.set('matt_word', MERCADOLIVRE_TAG);
         urlObj.searchParams.set('matt_tool', MERCADOLIVRE_TOOL);
         finalUrl = urlObj.toString();
-      } else if (target.includes('shopee.com.br') || target.includes('shope.ee')) {
+      } else if (lowerTarget.includes('shopee.com') || lowerTarget.includes('shope.ee') || lowerTarget.includes('shp.ee')) {
         store = 'Shopee';
         const urlObj = new URL(target);
         urlObj.searchParams.set('utm_source', SHOPEE_APP_ID);

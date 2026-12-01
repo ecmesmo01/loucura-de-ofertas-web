@@ -8,7 +8,7 @@ export const mockDeals: Deal[] = [
     "originalPrice": 4162.0,
     "currentPrice": 2149.0,
     "discountPercentage": 48,
-    "couponCode": "DEVEM",
+    "couponCode": null,
     "affiliateUrl": "https://www.mercadolivre.com.br/geladeira-midea-frost-free-duplex-463l-slim-branca-127v/p/MLB54085048?matt_word=vpn1234&matt_tool=12053995",
     "imageUrl": "/images/deals/deal-59e33918.jpg",
     "store": "mercadolivre",
