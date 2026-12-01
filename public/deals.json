@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-6776cca6",
+    "title": "Desodorante Colônia Urbano Natura 100ml",
+    "description": "🔥 **Desodorante Colônia Urbano Natura 100ml**  Procurando aquela fragrância autêntica para o dia a dia com um super desconto? O clássico da Natura está com um preço simplesmente im...",
+    "originalPrice": 199.0,
+    "currentPrice": 69.0,
+    "discountPercentage": 65,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB50403340?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6776cca6.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T13:38:38.654410+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-bea26b55",
     "title": "Relógio Mondaine Masculino Clássico Prata",
     "description": "⌚ **Relógio Mondaine Masculino Clássico Prata**  Quer elevar seu estilo com um acessório elegante, versátil e que combina com qualquer ocasião? Esta é a oportunidade perfeita para...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T11:11:33.756516+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-6aa6627e",
-    "title": "Bolsa Térmica Marmita Lancheira 15 Litros com Alça Transversal",
-    "description": "🔥 **Bolsa Térmica Marmita Lancheira 15 Litros com Alça Transversal**  Mantenha suas refeições frescas e organizadas com praticidade, seja no trabalho, na academia ou em um passeio....",
-    "originalPrice": 62.9,
-    "currentPrice": 48.9,
-    "discountPercentage": 22,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB66734504?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6aa6627e.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T11:10:42.119159+00:00",
     "likesCount": 1
   }
 ]
