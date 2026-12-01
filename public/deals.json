@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-349e4152",
+    "title": "Kit com 10 Cápsulas de Café Dolce Gusto Kopenhagen Lajotinha",
+    "description": "☕ **Kit com 10 Cápsulas de Café Dolce Gusto Kopenhagen Lajotinha**  Para os amantes de um bom café com aquele toque irresistível de chocolate Kopenhagen! Garanta o seu kit por um p...",
+    "originalPrice": null,
+    "currentPrice": 15.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FDCYLXRQ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-349e4152.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T16:42:31.586571+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-1d2dced5",
     "title": "Óculos Esportivo para Corrida Pace Fortuna",
     "description": "🔥 **Óculos Esportivo para Corrida Pace Fortuna**  Eleve o seu desempenho com o acessório indispensável para o seu treino! Com design ergonômico e alta durabilidade, o Pace Fortuna...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T13:41:30.802496+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f0df4cf7",
-    "title": "Conjunto Sala de Jantar Madesa Tampo de Vidro com 4 Cadeiras",
-    "description": "🏠 **Conjunto Sala de Jantar Madesa Tampo de Vidro com 4 Cadeiras**  Renove o visual da sua casa com elegância e sofisticação! Este conjunto da Madesa une design moderno, durabilida...",
-    "originalPrice": 1176.0,
-    "currentPrice": 664.0,
-    "discountPercentage": 44,
-    "couponCode": "LARCOMESTILO",
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB44155537?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f0df4cf7.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T13:39:54.174416+00:00",
     "likesCount": 1
   }
 ]
