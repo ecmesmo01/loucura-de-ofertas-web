@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e2e43ead",
+    "title": "Lanterna Tática Led Visor Digital",
+    "description": "🔦 **Lanterna Tática Led Visor Digital**  A potência que faltava para iluminar qualquer situação com tecnologia e praticidade!   De ~~R$ 57,00~~ Por apenas: **R$ 17,00**  🎟️ Use o c...",
+    "originalPrice": 57.0,
+    "currentPrice": 17.0,
+    "discountPercentage": 70,
+    "couponCode": "MEUDESCONTO",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB76427437?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e2e43ead.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T18:37:13.978502+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-2fc65597",
     "title": "Filtro de Linha CLAMPER iCLAMPER Energia 5 (5 Tomadas, Bivolt, 10A)",
     "description": "🔥 **Filtro de Linha CLAMPER iCLAMPER Energia 5 (5 Tomadas, Bivolt, 10A)**  Proteja seus eletrônicos com o melhor do mercado! O iCLAMPER Energia 5 é a solução definitiva para evitar...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T15:18:32.994980+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-ce4c7b6b",
-    "title": "Roteador Huawei Wifi 6 AX2S AX1500 4 Antenas WS7000-42 Branco",
-    "description": "🔥 **Roteador Huawei Wifi 6 AX2S AX1500 4 Antenas WS7000-42 Branco**  Cansado de internet travando e sinal fraco pela casa? Chegou a hora de dar um upgrade na sua conexão com Wi-Fi...",
-    "originalPrice": null,
-    "currentPrice": 130.72,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0BP891NZZ?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ce4c7b6b.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T15:17:55.031291+00:00",
     "likesCount": 1
   }
 ]
