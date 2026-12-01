@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-d3cfef4d",
+    "title": "Poltrona Puff Sofá Inflável Aveludado Portátil Cinza",
+    "description": "🛋️ **Poltrona Puff Sofá Inflável Aveludado Portátil Cinza**  Procurando aquele cantinho extra de conforto para relaxar, ver uma série ou jogar, mas sem ocupar espaço na sala? Esse...",
+    "originalPrice": 108.0,
+    "currentPrice": 56.0,
+    "discountPercentage": 48,
+    "couponCode": null,
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-2756492798?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d3cfef4d.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T13:34:43.922348+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-39e037be",
     "title": "Tênis New Balance Fuelcell Rebel V5",
     "description": "👟 **Tênis New Balance Fuelcell Rebel V5**  Se você busca performance máxima, conforto extremo e leveza para os seus treinos, o Fuelcell Rebel V5 é a escolha definitiva. Aproveite e...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T11:10:40.597956+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-029b708d",
-    "title": "Fone de Ouvido Bluetooth Soundcore Anker V20i Open-Ear",
-    "description": "🔥 **Fone de Ouvido Bluetooth Soundcore Anker V20i Open-Ear**  Quer conforto máximo durante os treinos? O **Soundcore Anker V20i** chegou com design \"open-ear\" que permite ouvir o a...",
-    "originalPrice": null,
-    "currentPrice": 179.55,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0D2XRXNGY?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-029b708d.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T11:09:32.989855+00:00",
     "likesCount": 1
   }
 ]
