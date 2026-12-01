@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-10317578",
+    "title": "Smart TV LG 55\" 4K UHD NANO AI 55UN85CBPSA.BWZ",
+    "description": "📺 **Smart TV LG 55\" 4K UHD NANO AI 55UN85CBPSA.BWZ**  Quer dar um upgrade na sua sala com imagem de cinema e cores impressionantes? Essa é a oportunidade perfeita para garantir a s...",
+    "originalPrice": null,
+    "currentPrice": 2183.1,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0HCRPPXB1?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-10317578.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T14:33:13.764670+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-fb1de55e",
     "title": "Fogão 4 Bocas Atlas Coliseum Plus Preto A Gás com Mesa de Inox e Forno de 50 Litros Acendimento Manu",
     "description": "🔥 **Fogão 4 Bocas Atlas Coliseum Plus Preto A Gás com Mesa de Inox e Forno de 50 Litros Acendimento Manual**  Renove sua cozinha com economia! Esse modelo une praticidade, design m...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T11:46:34.330107+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-e0cdf80f",
-    "title": "Perfume Eudora Pulse Power 100ml",
-    "description": "🔥 **Perfume Eudora Pulse Power 100ml**  Uma fragrância marcante e cheia de atitude agora com um desconto imperdível! Ideal para quem busca uma presença intensa e sofisticada. De R$...",
-    "originalPrice": 94.0,
-    "currentPrice": 50.0,
-    "discountPercentage": 47,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB48969189?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e0cdf80f.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T11:43:35.923932+00:00",
     "likesCount": 1
   }
 ]
