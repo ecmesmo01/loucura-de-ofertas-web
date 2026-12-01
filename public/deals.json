@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-befad35c",
+    "title": "Chiclete Trident X Gamers Acid Berry - Caixa com 6 unidades de 48,3g",
+    "description": "🔥 **Chiclete Trident X Gamers Acid Berry - Caixa com 6 unidades de 48,3g**  Garanta o seu estoque do chiclete favorito dos gamers com um desconto excelente! Perfeito para manter o...",
+    "originalPrice": 83.0,
+    "currentPrice": 43.0,
+    "discountPercentage": 48,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DXR1M87B?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-befad35c.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T11:39:32.216946+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-60410dd0",
     "title": "Dr. Peanut Pasta de Amendoim 600g Cookies and Cream",
     "description": "🥜 **Dr. Peanut Pasta de Amendoim 600g Cookies and Cream**  Para quem não abre mão do sabor na dieta! A famosa pasta de amendoim da Dr. Peanut está com um preço excelente para você...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T23:42:20.225810+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b6a9791f",
-    "title": "Camera Lampada Intelbras Im6 Full Color 3mp 360 Wifi Interna Cor Branco",
-    "description": "🎁 Câmera Lâmpada Intelbras Im6 Full Color 3mp 360 Wifi Interna Cor Branco  🔥 POR R$ 134,00 no PIX 🎟️ Resgate o cupom abaixo do preço  🛒 Compre aqui:  ⚠️ Anúncio | Preço e estoque v...",
-    "originalPrice": null,
-    "currentPrice": 134.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/camera-lampada-intelbras-im6-full-color-3mp-360-wifi-interna-cor-branco/p/MLB44844303?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b6a9791f.jpg",
-    "store": "mercadolivre",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T23:41:12.927939+00:00",
     "likesCount": 1
   }
 ]
