@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-bb8d2f83",
+    "title": "Deo Colônia Phebo Limão Siciliano 200ml",
+    "description": "🍋 **Deo Colônia Phebo Limão Siciliano 200ml**  Uma fragrância clássica, cítrica e extremamente refrescante para o seu dia a dia. A Phebo é referência em perfumaria de qualidade, e...",
+    "originalPrice": null,
+    "currentPrice": 64.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B00TEC00LE?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-bb8d2f83.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T22:38:59.809600+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-6e336e11",
     "title": "NIVEA Creme Hidratante 29g (Lata)",
     "description": "✨ **NIVEA Creme Hidratante 29g (Lata)**  O clássico indispensável para manter a pele sempre hidratada e protegida com aquele cuidado que você já conhece. Um item essencial para ter...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T18:24:04.095493+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-22ed5ae1",
-    "title": "Kit 5 Toalhas de Rosto Uau Enxoval Luxo",
-    "description": "🔥 **Kit 5 Toalhas de Rosto Uau Enxoval Luxo**  Renove seu banheiro com qualidade e elegância! Este conjunto oferece alta absorção e um toque macio, garantindo o conforto que sua ro...",
-    "originalPrice": 99.0,
-    "currentPrice": 46.0,
-    "discountPercentage": 54,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB63602184?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-22ed5ae1.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T18:22:36.466114+00:00",
     "likesCount": 1
   }
 ]
