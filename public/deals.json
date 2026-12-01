@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-42123605",
+    "title": "Amaciante de Roupa Concentrado Ypê Ninfa das Águas 1 Litro",
+    "description": "✨ **Amaciante de Roupa Concentrado Ypê Ninfa das Águas 1 Litro**  Deixe suas roupas perfumadas e macias por muito mais tempo com o amaciante concentrado da Ypê! Fragrância incrível...",
+    "originalPrice": 22.91,
+    "currentPrice": 10.49,
+    "discountPercentage": 54,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FB5MBTPR?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-42123605.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T13:12:42.355885+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-73b5492c",
     "title": "Kit 3 Calças Jogger Tactel Com Elastano Impulse",
     "description": "🔥 **Kit 3 Calças Jogger Tactel Com Elastano Impulse**  Procurando conforto e estilo para o dia a dia ou para os treinos? Esse kit é a escolha perfeita para garantir versatilidade e...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T10:35:36.230085+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-c26cae56",
-    "title": "Jogo de Bits/Ponteiras com 10 Peças, Encaixe Sextavado 1/4\", Vonder VDO694",
-    "description": "🔥 **Jogo de Bits/Ponteiras com 10 Peças, Encaixe Sextavado 1/4\", Vonder VDO694**  Equipe sua caixa de ferramentas com qualidade e precisão! Esse conjunto da Vonder é o item que fal...",
-    "originalPrice": null,
-    "currentPrice": 14.66,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B076ZQ6NLQ?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c26cae56.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T03:15:15.816777+00:00",
     "likesCount": 1
   }
 ]
