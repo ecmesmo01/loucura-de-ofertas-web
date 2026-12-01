@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1e23cbee",
+    "title": "Creatina Hardcore 100% Pura 120 Cápsulas",
+    "description": "💪 **Creatina Hardcore 100% Pura 120 Cápsulas**  Essa é a oportunidade que você esperava para garantir seu suplemento com o menor preço! A Creatina Hardcore, conhecida pela sua pure...",
+    "originalPrice": 58.0,
+    "currentPrice": 18.0,
+    "discountPercentage": 69,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07L5VS2HJ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1e23cbee.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T14:29:49.857098+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-3a905a5d",
     "title": "Gel de Limpeza Facial La Roche-Posay Effaclar Concentrado 300g",
     "description": "✨ **Gel de Limpeza Facial La Roche-Posay Effaclar Concentrado 300g**  O queridinho dos dermatologistas está com um preço imperdível! Ideal para pele oleosa ou acneica, ele limpa pr...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-12-01T11:43:34.153562+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-558f9c71",
-    "title": "Gran Turismo 7 Edição Padrão - PlayStation 5",
-    "description": "🎮 **Gran Turismo 7 Edição Padrão - PlayStation 5**  A experiência definitiva de pilotagem chegou com um preço incrível! Aproveite a chance de acelerar nos circuitos mais icônicos d...",
-    "originalPrice": null,
-    "currentPrice": 139.9,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B09C4T66X3?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-558f9c71.jpg",
-    "store": "amazon",
-    "category": "games",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-12-01T11:42:30.327156+00:00",
     "likesCount": 1
   }
 ]
