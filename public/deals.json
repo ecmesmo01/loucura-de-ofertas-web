@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b312828a",
+    "title": "Aparelho de Jantar e Chá Biona 20 Peças em Cerâmica",
+    "description": "🍽️ **Aparelho de Jantar e Chá Biona 20 Peças em Cerâmica**  Renove a sua mesa com a elegância e a qualidade que a Biona oferece. Este conjunto completo é a escolha perfeita para qu...",
+    "originalPrice": 167.0,
+    "currentPrice": 138.0,
+    "discountPercentage": 17,
+    "couponCode": "LARCOMESTILO",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB32633848?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b312828a.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T18:25:01.890994+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-013c8249",
     "title": "Mixer de Mão Elgin 200W",
     "description": "🔥 **Mixer de Mão Elgin 200W**  Dê adeus ao seu Whey ou achocolatado empelotado! Esse mixer é a praticidade que faltava na sua cozinha, unindo potência e eficiência para o preparo r...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T15:05:55.722136+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-44595792",
-    "title": "Monitor Samsung 32\" Full HD, 75Hz, FreeSync, HDMI e DisplayPort - Modelo S3",
-    "description": "🔥 **Monitor Samsung 32\" Full HD, 75Hz, FreeSync, HDMI e DisplayPort - Modelo S3**  Upgrade na sua tela! Se você busca um monitor amplo e com excelente fluidez para trabalho ou entr...",
-    "originalPrice": null,
-    "currentPrice": 879.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0F1DJCTFY?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-44595792.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-12-01T15:05:52.848337+00:00",
     "likesCount": 1
   }
 ]
