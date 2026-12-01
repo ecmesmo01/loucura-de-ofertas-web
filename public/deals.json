@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-659a34d3",
+    "title": "Goiabada Cremosa Flormel Zero Açúcar 210g",
+    "description": "🍯 **Goiabada Cremosa Flormel Zero Açúcar 210g**  Quer saborear um doce delicioso sem sair da dieta? Essa é a oportunidade perfeita! A clássica goiabada da Flormel, reconhecida pela...",
+    "originalPrice": 25.49,
+    "currentPrice": 14.59,
+    "discountPercentage": 43,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07Y2GTVB5?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-659a34d3.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T21:18:15.389741+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ddcddcbc",
     "title": "Mouse Gamer sem Fio HyperX Pulsefire Haste 2, Preto",
     "description": "🚀 **Mouse Gamer sem Fio HyperX Pulsefire Haste 2, Preto**  Se você busca precisão absoluta, leveza extrema e a liberdade do sem fio, esse é o seu momento! Com apenas 61g e uma bate...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T17:43:59.676421+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-6c01ebba",
-    "title": "Camisa Térmica Manga Longa com Zíper Seven Line",
-    "description": "🔥 **Camisa Térmica Manga Longa com Zíper Seven Line**  Procurando o máximo de conforto e proteção para os seus treinos ou dias mais frios? Essa camisa térmica da Seven Line une est...",
-    "originalPrice": 69.0,
-    "currentPrice": 38.0,
-    "discountPercentage": 45,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-2696339395?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6c01ebba.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T17:41:59.974096+00:00",
     "likesCount": 1
   }
 ]
