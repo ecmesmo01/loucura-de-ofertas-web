@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-d8aa9e69",
+    "title": "Decibelímetro Digital Vonder DDV 130",
+    "description": "🔊 **Decibelímetro Digital Vonder DDV 130**  Precisando monitorar níveis de ruído com precisão profissional? Este equipamento da Vonder é a escolha certa para quem busca confiabilid...",
+    "originalPrice": null,
+    "currentPrice": 129.39,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B08D7RRBD2?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d8aa9e69.jpg",
+    "store": "amazon",
+    "category": "informatica",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T18:59:11.809748+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-b3b34dbb",
     "title": "Relógio Feminino Saint Germain Harlem Silver 32mm",
     "description": "✨ **Relógio Feminino Saint Germain Harlem Silver 32mm**  Sofisticação e delicadeza em uma peça única. Esse modelo prateado da Saint Germain é a escolha ideal para quem busca um ace...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T15:30:54.619824+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-98ff6850",
-    "title": "Ração Úmida Friskies Gatos Filhotes Sabor Carne (Pack com 15 unidades de 85g)",
-    "description": "🐾 **Ração Úmida Friskies Gatos Filhotes Sabor Carne (Pack com 15 unidades de 85g)**  Hora de garantir o estoque de mimos para o seu pet com um preço que você não vai encontrar no p...",
-    "originalPrice": 62.9,
-    "currentPrice": 23.0,
-    "discountPercentage": 63,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB19857835?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-98ff6850.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T15:25:52.685005+00:00",
     "likesCount": 1
   }
 ]
