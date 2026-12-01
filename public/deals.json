@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-39e037be",
+    "title": "Tênis New Balance Fuelcell Rebel V5",
+    "description": "👟 **Tênis New Balance Fuelcell Rebel V5**  Se você busca performance máxima, conforto extremo e leveza para os seus treinos, o Fuelcell Rebel V5 é a escolha definitiva. Aproveite e...",
+    "originalPrice": 1099.0,
+    "currentPrice": 642.0,
+    "discountPercentage": 42,
+    "couponCode": "MODODIVA",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5613191154?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-39e037be.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T13:32:58.067339+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-03501e9e",
     "title": "Tinta Látex Acrílica Coral Coralar Anti-Mofo 18L",
     "description": "🔥 **Tinta Látex Acrílica Coral Coralar Anti-Mofo 18L**  Renove os ambientes da sua casa gastando muito pouco! Essa é a oportunidade ideal para quem busca qualidade com o melhor cus...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T11:09:32.989855+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b2bb62ff",
-    "title": "Mixer EOS EMX02 Aço Inoxidável 600W",
-    "description": "🔥 **Mixer EOS EMX02 Aço Inoxidável 600W**  Facilite o seu dia a dia na cozinha com a potência e a praticidade que você precisa! Este modelo de 600W garante misturas rápidas, homogê...",
-    "originalPrice": 199.9,
-    "currentPrice": 129.0,
-    "discountPercentage": 35,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB19309284?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b2bb62ff.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T11:08:33.931705+00:00",
     "likesCount": 1
   }
 ]
