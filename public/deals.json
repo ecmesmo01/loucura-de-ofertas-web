@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-3034a825",
+    "title": "Kit 192 Lenços Umedecidos Pampers Aroma de Aloe Vera",
+    "description": "🔥 **Kit 192 Lenços Umedecidos Pampers Aroma de Aloe Vera**  Reposição indispensável com o menor preço que já vimos! O combo com 192 unidades está saindo por um valor excelente para...",
+    "originalPrice": 46.7,
+    "currentPrice": 28.11,
+    "discountPercentage": 40,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B082L13YPQ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3034a825.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T10:48:35.079046+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-1acd937f",
     "title": "Apple iPhone 15 (128 GB)",
     "description": "🔥 **Apple iPhone 15 (128 GB)**  A oportunidade que você esperava para garantir o seu iPhone 15 com um preço excelente chegou! Performance de ponta, sistema de câmera avançado e a q...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T23:09:00.922402+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-fd7a59c5",
-    "title": "Creatina Integralmedica Monohidratada Hardcore em Po Sabor Morango X 350g",
-    "description": "CREATINA HARDCORE SABORIZADA  Creatina Integralmédica Hardcore 350g  De R$ 79 por R$ 30 no Pix  Vendido por Loja Oficial do ML  🛒 Compre com desconto aqui: https://www.mercadolivre...",
-    "originalPrice": 79.0,
-    "currentPrice": 30.0,
-    "discountPercentage": 62,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/creatina-integralmedica-monohidratada-hardcore-em-po-sabor-morango-x-350g/p/MLB58885190?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-fd7a59c5.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T23:07:25.384758+00:00",
     "likesCount": 1
   }
 ]
