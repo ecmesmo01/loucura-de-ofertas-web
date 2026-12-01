@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-6a25f620",
+    "title": "Kit 12 Potes Herméticos Electrolux com Tampa",
+    "description": "🔥 **Kit 12 Potes Herméticos Electrolux com Tampa**  Organize sua cozinha com a qualidade e a vedação impecável da Electrolux! Esse conjunto é essencial para manter a conservação do...",
+    "originalPrice": 129.9,
+    "currentPrice": 74.31,
+    "discountPercentage": 43,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B09XJL4B9H?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6a25f620.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T14:28:50.576024+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-51fe7142",
     "title": "Celular Samsung Galaxy S26 5G 256GB 12GB RAM Câmera Tripla 6.3\" Preto",
     "description": "📱 **Celular Samsung Galaxy S26 5G 256GB 12GB RAM Câmera Tripla 6.3\" Preto**  Procurando o topo de linha definitivo? O novo **Samsung Galaxy S26 5G** chegou para entregar performanc...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T11:40:33.062165+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-bd9d36bc",
-    "title": "Geladeira Smart LG Inverse 451L (GC-B659BSB)",
-    "description": "❄️ **Geladeira Smart LG Inverse 451L (GC-B659BSB)**  A tecnologia Inverse que você sempre quis, agora por um valor que cabe no seu bolso! Espaço inteligente, design sofisticado e a...",
-    "originalPrice": 4209.0,
-    "currentPrice": 3699.0,
-    "discountPercentage": 12,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0CR1X354H?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-bd9d36bc.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T11:40:31.265812+00:00",
     "likesCount": 1
   }
 ]
