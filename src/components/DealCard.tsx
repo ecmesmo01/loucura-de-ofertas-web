@@ -220,17 +220,19 @@ export const DealCard: React.FC<DealCardProps> = ({ deal }) => {
           }}
         />
 
-        {/* Selo Oficial Loucura de Ofertas - Garantido e destacado em 100% dos cards do site */}
-        <div className="absolute bottom-2 right-2 z-10 w-20 sm:w-24 rounded-lg overflow-hidden border border-sky-400/70 shadow-lg pointer-events-none select-none transition-transform group-hover:scale-105">
-          <img 
-            src="/images/logo_badge.jpg" 
-            alt="Loucura de Ofertas" 
-            className="w-full h-auto object-cover block"
-            onError={(e) => {
-              (e.target as HTMLElement).style.display = 'none';
-            }}
-          />
-        </div>
+        {/* Selo Oficial Loucura de Ofertas - exibido apenas se a imagem não trouxer o selo embutido */}
+        {!imgSrc.includes('/images/deals/') && (
+          <div className="absolute bottom-2 right-2 z-10 w-24 sm:w-28 rounded-lg overflow-hidden border border-sky-400/70 shadow-lg pointer-events-none select-none transition-transform group-hover:scale-105">
+            <img 
+              src="/images/logo_badge.jpg" 
+              alt="Loucura de Ofertas" 
+              className="w-full h-auto object-cover block"
+              onError={(e) => {
+                (e.target as HTMLElement).style.display = 'none';
+              }}
+            />
+          </div>
+        )}
 
         {deal.isVerified && (
           <div className="absolute bottom-2.5 left-3 z-10 inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-white/90 dark:bg-slate-900/90 text-emerald-700 dark:text-emerald-400 backdrop-blur-sm border border-emerald-500/20 shadow-sm pointer-events-none">
