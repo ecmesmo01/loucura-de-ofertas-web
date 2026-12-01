@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-66e6095b",
+    "title": "Mochila Viagem Executiva",
+    "description": "🎒 **Mochila Viagem Executiva**  Procurando uma mochila espaçosa, resistente e com ótimo custo-benefício para o dia a dia ou viagens? Essa é a oportunidade perfeita!   De R$ 249,00...",
+    "originalPrice": 249.0,
+    "currentPrice": 65.0,
+    "discountPercentage": 74,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB75625924?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-66e6095b.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T18:46:15.664547+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-2237a4dc",
     "title": "Projetor Portátil Epson Smart EF-30 Full HD com Google TV integrada",
     "description": "🎬 **Projetor Portátil Epson Smart EF-30 Full HD com Google TV integrada**  Transforme qualquer parede em uma experiência de cinema com este projetor da Epson! Com a praticidade do...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T15:19:51.369378+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-fa47d52f",
-    "title": "Tênis Kappa Pulse Evo",
-    "description": "🔥 **Tênis Kappa Pulse Evo**  A versatilidade que faltava no seu dia a dia chegou com um preço imbatível! O Tênis Kappa Pulse Evo combina conforto, estilo esportivo e durabilidade e...",
-    "originalPrice": 299.0,
-    "currentPrice": 149.0,
-    "discountPercentage": 50,
-    "couponCode": "MODODIVA",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5857442960?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-fa47d52f.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-12-01T15:18:38.521385+00:00",
     "likesCount": 1
   }
 ]
