@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-bdaba138",
+    "title": "Monitor de Pressão Arterial de Braço (22-32cm)",
+    "description": "🩺 **Monitor de Pressão Arterial de Braço (22-32cm)**  Cuidar da saúde ficou muito mais acessível! Mantenha o controle da sua pressão arterial no conforto de casa com este aparelho...",
+    "originalPrice": 79.9,
+    "currentPrice": 36.79,
+    "discountPercentage": 54,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB45184632?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-bdaba138.jpg",
+    "store": "mercadolivre",
+    "category": "informatica",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T23:13:05.173411+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-096b1f85",
     "title": "Kit com 3 Organizadores de Geladeira para Alimentos",
     "description": "🏠 **Kit com 3 Organizadores de Geladeira para Alimentos**  Chegou a hora de otimizar o espaço na sua cozinha! Mantenha seus alimentos frescos, organizados e com muito mais praticid...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T18:37:13.978502+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-2fc65597",
-    "title": "Filtro de Linha CLAMPER iCLAMPER Energia 5 (5 Tomadas, Bivolt, 10A)",
-    "description": "🔥 **Filtro de Linha CLAMPER iCLAMPER Energia 5 (5 Tomadas, Bivolt, 10A)**  Proteja seus eletrônicos com o melhor do mercado! O iCLAMPER Energia 5 é a solução definitiva para evitar...",
-    "originalPrice": null,
-    "currentPrice": 66.49,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0D8V3QLDD?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2fc65597.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T18:33:12.445583+00:00",
     "likesCount": 1
   }
 ]
