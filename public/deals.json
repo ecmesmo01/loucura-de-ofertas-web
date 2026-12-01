@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-eafebee1",
+    "title": "Kit com 3 Camisetas Oversized Streetwear Básicas Lisas",
+    "description": "🔥 **Kit com 3 Camisetas Oversized Streetwear Básicas Lisas**  Atualize seu guarda-roupa com um estilo moderno e confortável por um preço imbatível! Garanta o kit com 3 peças saindo...",
+    "originalPrice": 64.0,
+    "currentPrice": 21.33,
+    "discountPercentage": 67,
+    "couponCode": null,
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4027416937?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-eafebee1.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T12:48:20.616151+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-8f9380a6",
     "title": "Smart TV 32\" Philco P32VIK Roku LED Dolby Audio HDR Wi-Fi Bivolt",
     "description": "🔥 **Smart TV 32\" Philco P32VIK Roku LED Dolby Audio HDR Wi-Fi Bivolt**  Se você busca uma TV compacta, intuitiva e com qualidade de som superior, esta é a oportunidade ideal. Com s...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T01:23:51.818493+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-d96f9dc4",
-    "title": "Relógio Casio Digital Quartzo AE-1300WH-8AVCF",
-    "description": "⌚ **Relógio Casio Digital Quartzo AE-1300WH-8AVCF**  O clássico que nunca sai de moda está com um preço imperdível! Este modelo da Casio combina resistência, estilo retrô e a preci...",
-    "originalPrice": 296.0,
-    "currentPrice": 184.0,
-    "discountPercentage": 38,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B00IYUYAFY?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d96f9dc4.jpg",
-    "store": "amazon",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T01:23:41.967351+00:00",
     "likesCount": 1
   }
 ]
