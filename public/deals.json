@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-ff62ea0e",
+    "title": "Smart TV Samsung Crystal UHD 50\" 4K BE50HX-H",
+    "description": "🔥 **Smart TV Samsung Crystal UHD 50\" 4K BE50HX-H**  A tecnologia Crystal UHD que você precisa para transformar sua sala em um verdadeiro cinema está com um preço excelente. Aprovei...",
+    "originalPrice": null,
+    "currentPrice": 2198.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0HPL61NSQ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ff62ea0e.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T12:20:38.086736+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-2ca165ea",
     "title": "Smart TV Hisense 85\" QLED 4K 85Q6QVV com Processador AI e Dolby Atmos",
     "description": "🔥 **Smart TV Hisense 85\" QLED 4K 85Q6QVV com Processador AI e Dolby Atmos**  Transforme sua sala em um verdadeiro cinema com esta gigante de 85 polegadas! A Hisense QLED entrega im...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T00:33:25.496840+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-dd2a808f",
-    "title": "de 31,99 por 18,98 no pix",
-    "description": "NO MERCADO TÁ UMA FORTUNA  Clear Men Shampoo Anticaspa Ice Cool Menthol 400ml - oferta regional (verifique se está disponível pra você)  de 31,99 por 18,98 no pix  🛒 Compre com des...",
-    "originalPrice": 31.99,
-    "currentPrice": 18.98,
-    "discountPercentage": 41,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07LFGWRC7?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-dd2a808f.jpg",
-    "store": "amazon",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T00:33:22.704833+00:00",
     "likesCount": 1
   }
 ]
