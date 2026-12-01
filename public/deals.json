@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e8949055",
+    "title": "Faqueiro Tramontina Búzios com 24 Peças em Aço Inox",
+    "description": "🍽️ **Faqueiro Tramontina Búzios com 24 Peças em Aço Inox**  Chegou a hora de renovar sua cozinha com a qualidade e durabilidade que só a Tramontina oferece. Esse conjunto é a escol...",
+    "originalPrice": 78.09,
+    "currentPrice": 62.77,
+    "discountPercentage": 20,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0789M146B?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e8949055.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T22:28:00.702828+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-7f29649e",
     "title": "Protetor Solar Neutrogena Sun Fresh Corporal FPS 90 200ml",
     "description": "☀️ **Protetor Solar Neutrogena Sun Fresh Corporal FPS 90 200ml**  Proteção de altíssimo nível para sua pele! Garanta o seu com um desconto que vale muito a pena, ideal para quem nã...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-12-01T18:20:01.118710+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-80544790",
-    "title": "Sal de Parrilla BR Spices Chimichurri 1,010kg",
-    "description": "🔥 **Sal de Parrilla BR Spices Chimichurri 1,010kg**  Eleve o nível do seu churrasco com o toque especial da BR Spices! O tempero perfeito para garantir suculência e um sabor irresi...",
-    "originalPrice": 20.0,
-    "currentPrice": 12.23,
-    "discountPercentage": 39,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B08VTC4QTG?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-80544790.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T18:17:56.038652+00:00",
     "likesCount": 1
   }
 ]
