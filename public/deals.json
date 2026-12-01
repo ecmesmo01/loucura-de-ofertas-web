@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-aa488164",
+    "title": "Marmita Elétrica Woosh Bivolt",
+    "description": "🔥 **Marmita Elétrica Woosh Bivolt**  Chega de comer comida fria no trabalho ou na rua! Com a Marmita Elétrica Woosh Bivolt, você aquece suas refeições de forma prática, rápida e on...",
+    "originalPrice": 78.0,
+    "currentPrice": 44.0,
+    "discountPercentage": 44,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB37955040?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-aa488164.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T16:00:58.066340+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-028c724b",
     "title": "Bolsa Tote Mini Gocase Casual Feminina",
     "description": "👜 **Bolsa Tote Mini Gocase Casual Feminina**  Dê um upgrade no seu estilo com essa peça que une compactação e elegância na medida certa! A Bolsa Tote da Gocase é o acessório versát...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T13:12:42.355885+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-73b5492c",
-    "title": "Kit 3 Calças Jogger Tactel Com Elastano Impulse",
-    "description": "🔥 **Kit 3 Calças Jogger Tactel Com Elastano Impulse**  Procurando conforto e estilo para o dia a dia ou para os treinos? Esse kit é a escolha perfeita para garantir versatilidade e...",
-    "originalPrice": 179.0,
-    "currentPrice": 97.0,
-    "discountPercentage": 46,
-    "couponCode": "MODODIVA",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4178355361?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-73b5492c.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T13:11:44.347830+00:00",
     "likesCount": 1
   }
 ]
