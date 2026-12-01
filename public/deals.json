@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-7e1da89e",
+    "title": "Hub USB 8 Portas 3.0/2.0 USB-C e USB-A Multifuncional",
+    "description": "⚡ **Hub USB 8 Portas 3.0/2.0 USB-C e USB-A Multifuncional**  Precisa de mais conexões no seu dia a dia? Esse hub multifuncional resolve seus problemas conectando pen drives, mouses...",
+    "originalPrice": 78.0,
+    "currentPrice": 25.0,
+    "discountPercentage": 68,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB81095196?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-7e1da89e.jpg",
+    "store": "mercadolivre",
+    "category": "informatica",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T15:00:59.860989+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-80e6f7a9",
     "title": "Aparelho de Jantar 10 Peças Oxford Ryo Maresia",
     "description": "🍽️ **Aparelho de Jantar 10 Peças Oxford Ryo Maresia**  Dê um upgrade na apresentação das suas refeições com a elegância e a qualidade reconhecida da Oxford. A linha Ryo Maresia tra...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T12:12:52.299016+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-815f60b3",
-    "title": "Monitor Gamer Philips 23.8\" Full HD IPS 200Hz",
-    "description": "🔥 **Monitor Gamer Philips 23.8\" Full HD IPS 200Hz**  Eleve o seu setup com uma fluidez incrível! Este monitor da Philips combina a qualidade de imagem do painel IPS com uma taxa de...",
-    "originalPrice": null,
-    "currentPrice": 574.0,
-    "discountPercentage": null,
-    "couponCode": "HOMETECH",
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB67500776?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-815f60b3.jpg",
-    "store": "mercadolivre",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-12-01T12:12:47.043336+00:00",
     "likesCount": 1
   }
 ]
