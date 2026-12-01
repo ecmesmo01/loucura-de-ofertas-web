@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-350e7123",
+    "title": "Tênis Kappa Zenit (Disponível em 4 cores)",
+    "description": "🔥 **Tênis Kappa Zenit (Disponível em 4 cores)**  O modelo que é sucesso absoluto de vendas acaba de entrar em oferta imperdível na Loja Oficial! Conforto, estilo e durabilidade par...",
+    "originalPrice": 229.0,
+    "currentPrice": 80.0,
+    "discountPercentage": 65,
+    "couponCode": "MODODIVA",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5408593708?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-350e7123.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T15:46:55.365060+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-3fe4c528",
     "title": "Notebook Lenovo IdeaPad Slim 3 15IWC11 Intel Core 3 8GB 256GB SSD Linux 83WAS02100 Cosmic Blue",
     "description": "💻 **Notebook Lenovo IdeaPad Slim 3 15IWC11 Intel Core 3 8GB 256GB SSD Linux 83WAS02100 Cosmic Blue**  Procurando um notebook moderno, rápido e com visual elegante para o dia a dia?...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T13:04:38.317948+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-43891fe7",
-    "title": "Geladeira 523L Philco Eco Inverter French Door Inox PRF53A",
-    "description": "🔥 **Geladeira 523L Philco Eco Inverter French Door Inox PRF53A**  Procurando a geladeira dos sonhos para transformar a sua cozinha com muito espaço, tecnologia e economia de energi...",
-    "originalPrice": null,
-    "currentPrice": 4039.9,
-    "discountPercentage": null,
-    "couponCode": "HOMETECH",
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB64017980?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-43891fe7.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T13:02:39.643638+00:00",
     "likesCount": 1
   }
 ]
