@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-d9c9aeb8",
+    "title": "Mop Giratório Flash Limp Limpeza Geral Plus MOP7671",
+    "description": "✨ **Mop Giratório Flash Limp Limpeza Geral Plus MOP7671**  A limpeza da sua casa nunca foi tão prática! Com esse mop, você economiza tempo e esforço, garantindo que o chão fique im...",
+    "originalPrice": 69.97,
+    "currentPrice": 38.9,
+    "discountPercentage": 44,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0771R2NF6?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d9c9aeb8.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T22:54:05.035872+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-000471b7",
     "title": "Desodorante Colônia O Boticário Quasar Deep Blue 100ml",
     "description": "🔥 **Desodorante Colônia O Boticário Quasar Deep Blue 100ml**  Uma das fragrâncias mais icônicas e refrescantes da linha Quasar está com um preço imperdível! Perfeito para quem busc...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T18:27:07.540062+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-ec22d300",
-    "title": "Camiseta Tommy Hilfiger 1985 Masculina",
-    "description": "🔥 **Camiseta Tommy Hilfiger 1985 Masculina**  Garanta o estilo impecável para as festas de fim de ano com a clássica Tommy Hilfiger! Uma peça versátil, com o corte icônico da marca...",
-    "originalPrice": 220.0,
-    "currentPrice": 112.0,
-    "discountPercentage": 49,
-    "couponCode": "MODODIVA",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5149548220?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ec22d300.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T18:27:02.409867+00:00",
     "likesCount": 1
   }
 ]
