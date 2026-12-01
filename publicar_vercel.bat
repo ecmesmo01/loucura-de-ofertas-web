@@ -11,6 +11,11 @@ echo 2. Responda 'Y' (Sim) para as perguntas padrao.
 echo.
 echo Iniciando deploy...
 echo.
+call npx -y vercel whoami >nul 2>&1
+if %ERRORLEVEL% NEQ 0 (
+    echo Login necessario na Vercel. Abrindo autenticacao...
+    call npx -y vercel login
+)
 call npx -y vercel --prod
 echo.
 pause
