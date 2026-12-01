@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-2237a4dc",
+    "title": "Projetor Portátil Epson Smart EF-30 Full HD com Google TV integrada",
+    "description": "🎬 **Projetor Portátil Epson Smart EF-30 Full HD com Google TV integrada**  Transforme qualquer parede em uma experiência de cinema com este projetor da Epson! Com a praticidade do...",
+    "originalPrice": null,
+    "currentPrice": 2069.17,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GPSBT2WW?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-2237a4dc.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-12-01T18:37:53.217761+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-e2e43ead",
     "title": "Lanterna Tática Led Visor Digital",
     "description": "🔦 **Lanterna Tática Led Visor Digital**  A potência que faltava para iluminar qualquer situação com tecnologia e praticidade!   De ~~R$ 57,00~~ Por apenas: **R$ 17,00**  🎟️ Use o c...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-12-01T15:18:38.521385+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-9168b220",
-    "title": "Caneta Stylus Bettdow para Apple iPad com Sensibilidade à Inclinação e Rejeição de Palma",
-    "description": "✍️ **Caneta Stylus Bettdow para Apple iPad com Sensibilidade à Inclinação e Rejeição de Palma**  Eleve o nível da sua produtividade e criatividade no iPad com esta caneta de alta p...",
-    "originalPrice": null,
-    "currentPrice": 94.05,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GFMY2K7K?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9168b220.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T15:18:32.994980+00:00",
     "likesCount": 1
   }
 ]
