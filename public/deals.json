@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-ac019d42",
+    "title": "Cascata de Natal 400 LEDs 10 Metros com 8 Funções",
+    "description": "✨ **Cascata de Natal 400 LEDs 10 Metros com 8 Funções**  Dê um toque mágico à sua decoração natalina! Essa cascata conta com 400 LEDs de alta intensidade e 10 metros de comprimento...",
+    "originalPrice": null,
+    "currentPrice": 66.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB78874864?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ac019d42.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T13:28:48.768643+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-c78423c7",
     "title": "Caixa de Som Bluetooth Anker Soundcore Select 3, 16W, IPX7, 20h de Bateria",
     "description": "🔥 **Caixa de Som Bluetooth Anker Soundcore Select 3, 16W, IPX7, 20h de Bateria**  Procurando som de alta qualidade para qualquer lugar? A **Anker Soundcore Select 3** entrega grave...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T10:58:39.370350+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-7f4fa1bb",
-    "title": "Adaptador de Energia Apple USB-C de 20W",
-    "description": "⚠️ **Adaptador de Energia Apple USB-C de 20W**  Não arrisque a saúde da bateria do seu iPhone com acessórios duvidosos. Garanta a carga rápida, segura e original que o seu aparelho...",
-    "originalPrice": 219.0,
-    "currentPrice": 129.9,
-    "discountPercentage": 41,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0CX5DHV4Q?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-7f4fa1bb.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-12-01T10:55:35.134946+00:00",
     "likesCount": 1
   }
 ]
