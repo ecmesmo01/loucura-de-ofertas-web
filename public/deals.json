@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-cc18b28d",
+    "title": "Smart TV TCL 50 Polegadas QLED 4K P7L Google TV",
+    "description": "📺 **Smart TV TCL 50 Polegadas QLED 4K P7L Google TV**  Upgrade de cinema na sua sala! A TCL P7L entrega cores vibrantes com a tecnologia QLED, resolução 4K nítida e toda a inteligê...",
+    "originalPrice": null,
+    "currentPrice": 1994.05,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GYQ8Q5QR?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-cc18b28d.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T18:27:07.540062+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ec22d300",
     "title": "Camiseta Tommy Hilfiger 1985 Masculina",
     "description": "🔥 **Camiseta Tommy Hilfiger 1985 Masculina**  Garanta o estilo impecável para as festas de fim de ano com a clássica Tommy Hilfiger! Uma peça versátil, com o corte icônico da marca...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T15:11:51.716319+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-8d9696e6",
-    "title": "Webcam 1080p HP 320 com Ajuste Automático de Luz e Microfone Integrado (53X26AA#ABL)",
-    "description": "🎥 **Webcam 1080p HP 320 com Ajuste Automático de Luz e Microfone Integrado (53X26AA#ABL)**  Dê um upgrade nas suas reuniões, aulas online e transmissões! A Webcam HP 320 entrega im...",
-    "originalPrice": null,
-    "currentPrice": 145.92,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B09SBNSFR5?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8d9696e6.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T15:09:51.490133+00:00",
     "likesCount": 1
   }
 ]
