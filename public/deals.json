@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-c832dc5b",
+    "title": "Kit Wella Professionals Invigo Nutri-Enrich Shampoo 250ml + Condicionador 200ml + Máscara 150ml",
+    "description": "🔥 **Kit Wella Professionals Invigo Nutri-Enrich Shampoo 250ml + Condicionador 200ml + Máscara 150ml**  Cabelos nutridos, macios e com brilho profissional sem sair de casa! Esse é o...",
+    "originalPrice": 619.0,
+    "currentPrice": 336.0,
+    "discountPercentage": 46,
+    "couponCode": "GLOWUP",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB28032358?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c832dc5b.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T13:08:32.467332+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-cb64a97a",
     "title": "Combo Samsung TV 85\" MiniLED 4K QN85M75H + Soundbar Samsung 300W RMS 2.1 Canais B450F",
     "description": "🔥 **Combo Samsung TV 85\" MiniLED 4K QN85M75H + Soundbar Samsung 300W RMS 2.1 Canais B450F**  Upgrade completo para sua sala! Leve esse kit premium com tecnologia MiniLED para cores...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T02:56:22.487140+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-ab6fb36a",
-    "title": "Tênis HUGO Masculino Ripstop Nylon Cano Baixo",
-    "description": "👟 **Tênis HUGO Masculino Ripstop Nylon Cano Baixo**  Essa é a oportunidade perfeita para elevar o seu estilo com um calçado premium da HUGO. O modelo combina design moderno, durabi...",
-    "originalPrice": null,
-    "currentPrice": 437.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0CP9TH1XB?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ab6fb36a.jpg",
-    "store": "amazon",
-    "category": "moda",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T02:56:18.843311+00:00",
     "likesCount": 1
   }
 ]
