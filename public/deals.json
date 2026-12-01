@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-356e9aa0",
+    "title": "Kit 04 unidades Veja Gold Original Limpador Multiuso 500ml",
+    "description": "✨ **Kit 04 unidades Veja Gold Original Limpador Multiuso 500ml**  A solução completa para manter a limpeza pesada da sua casa em dia pelo menor preço dos últimos 53 dias! Aproveite...",
+    "originalPrice": 25.59,
+    "currentPrice": 17.06,
+    "discountPercentage": 33,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B08NDWZJ2D?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-356e9aa0.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T11:00:34.499637+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-695764d8",
     "title": "Amaciante Concentrado Downy Verão Tropical 3L",
     "description": "🧼 **Amaciante Concentrado Downy Verão Tropical 3L**  Garanta economia real no cuidado com suas roupas! O queridinho da casa está com um preço excelente para você renovar o estoque....",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T23:13:22.496072+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f9eefe36",
-    "title": "Cascata 8 Tubos Efeito Chuva Meteoro Decoracao Natal Bivolt Branco Quente 50cm",
-    "description": "*BAIXOU MAIS 😱*  🛍️Cascata 8 Tubos Efeito Chuva Meteoro Decoração Natal Bivolt Branco Quente 50cm  ~de R$ 45,99~ 💸*por R$ 31,74* 🚨🚨  🎟️ Cupom já aplicado 👉 *Compre aqui*:    *Promo...",
-    "originalPrice": 45.99,
-    "currentPrice": 31.74,
-    "discountPercentage": 31,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/cascata-8-tubos-efeito-chuva-meteoro-decoracao-natal-bivolt-branco-quente-50cm/p/MLB45701293?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f9eefe36.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T23:13:00.541242+00:00",
     "likesCount": 1
   }
 ]
