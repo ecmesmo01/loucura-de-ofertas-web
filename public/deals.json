@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-d0016890",
+    "title": "Bolsa Phase Small Sports Puma",
+    "description": "🔥 **Bolsa Phase Small Sports Puma**  Dê um upgrade no seu treino com a qualidade e o estilo icônico da Puma. Compacta, resistente e perfeita para carregar seus itens essenciais com...",
+    "originalPrice": 229.0,
+    "currentPrice": 143.0,
+    "discountPercentage": 38,
+    "couponCode": "MODODIVA",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB46272361?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d0016890.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-12-01T19:52:00.623803+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-aae16c4e",
     "title": "Água Micelar Demaquilante 7 em 1 Neutrogena Hydro Boost 200ml",
     "description": "✨ **Água Micelar Demaquilante 7 em 1 Neutrogena Hydro Boost 200ml**  O cuidado que a sua pele precisa com um desconto difícil de ignorar! A linha Hydro Boost é referência em hidrat...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T16:42:31.586571+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1d2dced5",
-    "title": "Óculos Esportivo para Corrida Pace Fortuna",
-    "description": "🔥 **Óculos Esportivo para Corrida Pace Fortuna**  Eleve o seu desempenho com o acessório indispensável para o seu treino! Com design ergonômico e alta durabilidade, o Pace Fortuna...",
-    "originalPrice": 199.99,
-    "currentPrice": 67.99,
-    "discountPercentage": 66,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-6170098026?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1d2dced5.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T16:42:00.443785+00:00",
     "likesCount": 1
   }
 ]
