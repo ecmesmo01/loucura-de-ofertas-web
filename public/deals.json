@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-096b1f85",
+    "title": "Kit com 3 Organizadores de Geladeira para Alimentos",
+    "description": "🏠 **Kit com 3 Organizadores de Geladeira para Alimentos**  Chegou a hora de otimizar o espaço na sua cozinha! Mantenha seus alimentos frescos, organizados e com muito mais praticid...",
+    "originalPrice": 59.9,
+    "currentPrice": 35.0,
+    "discountPercentage": 42,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB81835556?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-096b1f85.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T23:06:04.047417+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-96f117ed",
     "title": "Camiseta Básica Masculina Ogochi",
     "description": "🔥 **Camiseta Básica Masculina Ogochi**  Renove seu guarda-roupa com a qualidade e o conforto que só a Ogochi oferece! Perfeita para o dia a dia, essa peça combina estilo básico e d...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T18:33:12.445583+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-e10233ab",
-    "title": "Tênis Adidas Grand Court Base 3.0",
-    "description": "👟 **Tênis Adidas Grand Court Base 3.0**  O clássico que nunca sai de moda está com um preço imperdível! Aproveite a oportunidade para garantir o seu Adidas com um desconto excelent...",
-    "originalPrice": 349.0,
-    "currentPrice": 170.0,
-    "discountPercentage": 51,
-    "couponCode": "MODODIVA",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5365327772?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e10233ab.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T18:29:53.435482+00:00",
     "likesCount": 1
   }
 ]
