@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-9e7bce8d",
+    "title": "Mini Soprador de Ar Ventilador Turbo Portátil",
+    "description": "🔥 **Mini Soprador de Ar Ventilador Turbo Portátil**  Precisa de uma mãozinha para limpar teclado, remover poeira de locais difíceis ou até inflar boias? Esse mini soprador é o alia...",
+    "originalPrice": 78.0,
+    "currentPrice": 38.0,
+    "discountPercentage": 51,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB80173715?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9e7bce8d.jpg",
+    "store": "mercadolivre",
+    "category": "informatica",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T22:22:05.144883+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-7b95575f",
     "title": "Kit 10 Calcinhas em Microfibra Conforto Premium",
     "description": "✨ **Kit 10 Calcinhas em Microfibra Conforto Premium**  Renove seu estoque com este kit de excelente custo-benefício! Ideal para o dia a dia, as peças em microfibra garantem maciez,...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T18:16:54.722098+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-6a6eeac6",
-    "title": "Teclado Mecânico Gamer Redragon Fizz RGB Switch Marrom K617-RGB-B (Preto)",
-    "description": "🔥 **Teclado Mecânico Gamer Redragon Fizz RGB Switch Marrom K617-RGB-B (Preto)**  Upgrade no seu setup com um dos teclados mais compactos e eficientes do mercado! O Redragon Fizz tr...",
-    "originalPrice": null,
-    "currentPrice": 126.99,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0B6KFCC19?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6a6eeac6.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T18:16:53.029076+00:00",
     "likesCount": 1
   }
 ]
