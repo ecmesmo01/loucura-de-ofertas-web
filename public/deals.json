@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-000471b7",
+    "title": "Desodorante Colônia O Boticário Quasar Deep Blue 100ml",
+    "description": "🔥 **Desodorante Colônia O Boticário Quasar Deep Blue 100ml**  Uma das fragrâncias mais icônicas e refrescantes da linha Quasar está com um preço imperdível! Perfeito para quem busc...",
+    "originalPrice": 199.9,
+    "currentPrice": 99.9,
+    "discountPercentage": 50,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB42111275?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-000471b7.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-12-01T22:51:05.071100+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-68c9efd0",
     "title": "Pipoqueira Britânia Pop Time 220V",
     "description": "🍿 **Pipoqueira Britânia Pop Time 220V**  Prepare aquela pipoca sequinha, crocante e sem usar uma gota de óleo! Ideal para quem busca praticidade no dia a dia e um lanche muito mais...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T18:27:02.409867+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-279cecbf",
-    "title": "Tênis Fila Speed Lite",
-    "description": "👟 **Tênis Fila Speed Lite**  A escolha perfeita para quem busca performance e custo-benefício na corrida! Modelo leve, com excelente amortecimento e disponível em 3 cores para você...",
-    "originalPrice": 399.0,
-    "currentPrice": 174.0,
-    "discountPercentage": 56,
-    "couponCode": "MODODIVA",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5937227400?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-279cecbf.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T18:25:23.230970+00:00",
     "likesCount": 1
   }
 ]
