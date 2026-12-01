@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-192a3bf0",
+    "title": "Perfume Rida Red Eau de Parfum 100ml",
+    "description": "🔥 **Perfume Rida Red Eau de Parfum 100ml**  Uma fragrância marcante e envolvente agora com um preço excelente para você garantir o seu! Sofisticação e personalidade em um frasco só...",
+    "originalPrice": null,
+    "currentPrice": 151.77,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0G3QJ9GT2?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-192a3bf0.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-12-01T13:55:49.066700+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-eaaef5da",
     "title": "Fritadeira Air Fryer Dako 5L Digital 1700W Painel Touch 8 Funções",
     "description": "🔥 **Fritadeira Air Fryer Dako 5L Digital 1700W Painel Touch 8 Funções**  Dê um upgrade na sua cozinha com a praticidade e potência da Air Fryer Dako! Com 5 litros de capacidade, pa...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T11:29:52.622959+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-906d30d6",
-    "title": "Bomba De Encher Pneu De Carro Bike Moto Portátil Digital B&G",
-    "description": "🔥 **Bomba De Encher Pneu De Carro Bike Moto Portátil Digital B&G**  Diga adeus aos imprevistos na estrada! Mantenha a calibragem dos seus pneus sempre em dia com essa bomba portáti...",
-    "originalPrice": 199.98,
-    "currentPrice": 75.99,
-    "discountPercentage": 62,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB29753519?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-906d30d6.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T11:29:51.355964+00:00",
     "likesCount": 1
   }
 ]
