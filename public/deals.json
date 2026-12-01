@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-51e8af51",
+    "title": "Omo Lava-roupas Líquido Ultra Power 1,8L",
+    "description": "🧼 **Omo Lava-roupas Líquido Ultra Power 1,8L**  A hora de repor o estoque de limpeza da casa chegou com um preço imbatível! Garanta um cuidado superior para suas roupas com a eficá...",
+    "originalPrice": 32.99,
+    "currentPrice": 22.79,
+    "discountPercentage": 31,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CBCRP3BS?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-51e8af51.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T10:35:36.230085+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-c26cae56",
     "title": "Jogo de Bits/Ponteiras com 10 Peças, Encaixe Sextavado 1/4\", Vonder VDO694",
     "description": "🔥 **Jogo de Bits/Ponteiras com 10 Peças, Encaixe Sextavado 1/4\", Vonder VDO694**  Equipe sua caixa de ferramentas com qualidade e precisão! Esse conjunto da Vonder é o item que fal...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T23:05:19.520895+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1ca15bfa",
-    "title": "Air Fryer Mondial Forno Oven AFON-12L-BI Preto e Inox 12L",
-    "description": "➡️ Air Fryer Mondial Forno Oven AFON-12L-BI Preto e Inox 12L  ✅ R$ 389,41 😱😱  🛒 Compre com desconto aqui: https://shopee.com.br/opaanlp/1929663743/58219288599?__mobile__=1&exp_grou...",
-    "originalPrice": null,
-    "currentPrice": 389.41,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://shopee.com.br/opaanlp/1929663743/58219288599?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEmQAAAAzbIOxDHfOFVAlB5qBSovkit1WH3ohpUtSaX0wSQoeUjAcohEtPI6x02hl8sZgja6EKkjD-pGTjPwpExKP773R5wIjFfuO2RZyC6Cdyp1Xvb16mpjnvOkiMHRd5uV0HIunxxNonG-bQ75l_chthyku1ublDZ6gdEnbCtYDXJMWVDOR0hUsH-lPgrJxr0kGUsuWbG0HgtA&mmp_pid=an_18386310690&uls_trackid=578ngr8n00fu&utm_source=an_18386310690&utm_medium=affiliates&utm_campaign=id_1I6ZbEiqygj",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1ca15bfa.jpg",
-    "store": "shopee",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T23:05:04.248096+00:00",
     "likesCount": 1
   }
 ]
