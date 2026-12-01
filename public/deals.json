@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e1b1e253",
+    "title": "Notebook Lenovo LOQ 15IRX9, Intel Core i5-13450HX, RTX 3050 6GB (95W), 8GB RAM, 512GB SSD, Tela 144H",
+    "description": "🔥 **Notebook Lenovo LOQ 15IRX9, Intel Core i5-13450HX, RTX 3050 6GB (95W), 8GB RAM, 512GB SSD, Tela 144Hz 100% sRGB, Linux**  Está buscando performance de verdade para jogos e tare...",
+    "originalPrice": null,
+    "currentPrice": 4089.0,
+    "discountPercentage": null,
+    "couponCode": "25IMPERDIVEL",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GQJM9NJK?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e1b1e253.jpg",
+    "store": "amazon",
+    "category": "informatica",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T11:57:49.207183+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-6f42bd60",
     "title": "Bermuda Short com 2 Bolsos Zíper Secagem Rápida",
     "description": "🔥 **Bermuda Short com 2 Bolsos Zíper Secagem Rápida**  Conforto e praticidade para o seu dia a dia ou para atividades físicas! Essa bermuda conta com tecido de secagem rápida e bol...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T00:14:27.645522+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1e9c5a82",
-    "title": "Wella Invigo Nutri Enrich Shampoo 1L - selecione Programe e Poupe (cancele quando quiser)",
-    "description": "WELLA DISPENSA COMENTARIOS   Wella Invigo Nutri Enrich Shampoo 1L - selecione Programe e Poupe (cancele quando quiser)  de 195,00 por 100,03 em até 3x  🛒 Compre com desconto aqui:...",
-    "originalPrice": 195.0,
-    "currentPrice": 100.03,
-    "discountPercentage": 49,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0BG312BMR?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1e9c5a82.jpg",
-    "store": "amazon",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T00:14:21.626161+00:00",
     "likesCount": 1
   }
 ]
