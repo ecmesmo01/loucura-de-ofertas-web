@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-ce5038bf",
+    "title": "Perfume Liz Flora O Boticário 100ml",
+    "description": "✨ **Perfume Liz Flora O Boticário 100ml**  Essa é a oportunidade que você esperava para garantir essa fragrância marcante com um desconto espetacular! De uma essência sofisticada e...",
+    "originalPrice": 179.9,
+    "currentPrice": 71.96,
+    "discountPercentage": 60,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB36136752?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ce5038bf.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-12-01T19:05:07.298095+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-06ece790",
     "title": "Protetor Solar em Bastão L'Oréal Paris Solar FPS 50 12.2g",
     "description": "☀️ **Protetor Solar em Bastão L'Oréal Paris Solar FPS 50 12.2g**  O queridinho do momento que viralizou nas redes sociais está com um preço excelente! Ideal para quem busca pratici...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T15:46:55.365060+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-3fe4c528",
-    "title": "Notebook Lenovo IdeaPad Slim 3 15IWC11 Intel Core 3 8GB 256GB SSD Linux 83WAS02100 Cosmic Blue",
-    "description": "💻 **Notebook Lenovo IdeaPad Slim 3 15IWC11 Intel Core 3 8GB 256GB SSD Linux 83WAS02100 Cosmic Blue**  Procurando um notebook moderno, rápido e com visual elegante para o dia a dia?...",
-    "originalPrice": null,
-    "currentPrice": 2670.41,
-    "discountPercentage": null,
-    "couponCode": "HOMETECH",
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB83670357?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3fe4c528.jpg",
-    "store": "mercadolivre",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T15:45:58.679985+00:00",
     "likesCount": 1
   }
 ]
