@@ -1,15 +1,16 @@
 @echo off
 title Publicar Loucura de Ofertas na Vercel
 chcp 65001 > nul
+cd /d "%~dp0"
 echo ============================================================
-echo   PUBLICAR PORTAL NA VERCEL (100%% GRÁTIS)
+echo   PUBLICAR PORTAL NA VERCEL (100%% GRATIS)
 echo ============================================================
 echo.
-echo 1. Se for sua primeira vez, uma aba do navegador abrirá para login gratuito.
-echo 2. Responda 'Y' (Sim) para as perguntas padrão.
+echo 1. Se for sua primeira vez, uma aba do navegador abrira para login gratuito.
+echo 2. Responda 'Y' (Sim) para as perguntas padrao.
 echo.
 echo Iniciando deploy...
 echo.
-npx vercel@34 --prod
+call npx -y vercel --prod
 echo.
 pause
