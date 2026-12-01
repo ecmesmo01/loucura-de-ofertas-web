@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b3e97e5b",
+    "title": "Caixa de Som Bluetooth Anker Soundcore Boom Go 3i",
+    "description": "🔥 **Caixa de Som Bluetooth Anker Soundcore Boom Go 3i**  Leve a qualidade sonora da Anker para onde você for! Esta caixa de som é completa: conta com 15W de potência, tecnologia Ba...",
+    "originalPrice": null,
+    "currentPrice": 375.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GFN72RL1?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b3e97e5b.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T14:40:51.091159+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-8b3a26bd",
     "title": "Vitamina B12 Growth Supplements 120 Cápsulas",
     "description": "🔥 **Vitamina B12 Growth Supplements 120 Cápsulas**  Garanta a suplementação essencial para o bom funcionamento do seu organismo com a qualidade reconhecida da Growth Supplements. I...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T11:55:39.113381+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1e84e5e5",
-    "title": "Fone de Ouvido Gamer Havit H2002d, Roxo e Branco",
-    "description": "🎧 **Fone de Ouvido Gamer Havit H2002d, Roxo e Branco**  Se você busca qualidade de áudio premium e um visual diferenciado para suas partidas, essa é a escolha certa! O Havit H2002d...",
-    "originalPrice": null,
-    "currentPrice": 129.99,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0BTJC5BGR?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1e84e5e5.jpg",
-    "store": "amazon",
-    "category": "games",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-12-01T11:55:32.616266+00:00",
     "likesCount": 1
   }
 ]
