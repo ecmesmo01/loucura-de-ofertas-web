@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-da587650",
+    "title": "Máscara Hidratante Lola Cosmetics Morte Súbita 950g",
+    "description": "✨ **Máscara Hidratante Lola Cosmetics Morte Súbita 950g**  O tratamento queridinho para revitalizar os fios está com um preço excelente! Essa é a versão profissional de quase 1kg p...",
+    "originalPrice": 65.9,
+    "currentPrice": 62.6,
+    "discountPercentage": 5,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0H6GJ48BP?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-da587650.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-12-01T22:40:00.508321+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-bb8d2f83",
     "title": "Deo Colônia Phebo Limão Siciliano 200ml",
     "description": "🍋 **Deo Colônia Phebo Limão Siciliano 200ml**  Uma fragrância clássica, cítrica e extremamente refrescante para o seu dia a dia. A Phebo é referência em perfumaria de qualidade, e...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T18:24:54.594596+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-9519baa8",
-    "title": "Café Pilão Cafeteira Especialidade Pouch 500g",
-    "description": "☕ **Café Pilão Cafeteira Especialidade Pouch 500g**  Para quem não abre mão de um café de alta qualidade no dia a dia, essa é a oportunidade perfeita para renovar o estoque com um...",
-    "originalPrice": 35.99,
-    "currentPrice": 24.99,
-    "discountPercentage": 31,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0H2FFBVYR?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9519baa8.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T18:24:04.095493+00:00",
     "likesCount": 1
   }
 ]
