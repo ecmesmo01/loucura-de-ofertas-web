@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-fa9499b1",
+    "title": "Pack 6 unidades Sabonete em Barra Dove 90g",
+    "description": "🧼 **Pack 6 unidades Sabonete em Barra Dove 90g**  Garanta o cuidado e a hidratação que sua pele merece com o melhor custo-benefício! Aproveite a oferta para estocar seu estoque de...",
+    "originalPrice": 34.41,
+    "currentPrice": 20.8,
+    "discountPercentage": 40,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07LFFGZ93?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-fa9499b1.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T18:54:55.983934+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-5558464a",
     "title": "Parafusadeira/Furadeira a Bateria Vonder PFV 120, 12V, Bivolt, 650 RPM",
     "description": "🔥 **Parafusadeira/Furadeira a Bateria Vonder PFV 120, 12V, Bivolt, 650 RPM**  Procurando a ferramenta ideal para reparos domésticos ou pequenos projetos? Esta é a sua chance de gar...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T15:24:04.775979+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b12b0b74",
-    "title": "Micro-ondas Britânia 33 Litros Limpa Fácil 1400W 127V",
-    "description": "🔥 **Micro-ondas Britânia 33 Litros Limpa Fácil 1400W 127V**  Procurando um eletrodoméstico potente e espaçoso para facilitar o seu dia a dia na cozinha? Esse modelo da Britânia con...",
-    "originalPrice": 746.0,
-    "currentPrice": 420.0,
-    "discountPercentage": 44,
-    "couponCode": "HOMETECH",
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB36704027?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b12b0b74.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T15:20:58.789144+00:00",
     "likesCount": 1
   }
 ]
