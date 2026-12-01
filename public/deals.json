@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e08c59b7",
+    "title": "Chegou a hora de transformar a organização da sua cozinha com muita praticidade e elegância! Esses p",
+    "description": "📦 **Kit 10 Potes Herméticos de Vidro 370ml - Loja Oficial Rishon**  Chegou a hora de transformar a organização da sua cozinha com muita praticidade e elegância! Esses potes de vidr...",
+    "originalPrice": 119.99,
+    "currentPrice": 66.0,
+    "discountPercentage": 45,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB78457348?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e08c59b7.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T23:42:04.083896+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-4883ae9d",
     "title": "Protetor Solar Facial NIVEA SUN Toque Seco Antissinais FPS70 40ml",
     "description": "☀️ **Protetor Solar Facial NIVEA SUN Toque Seco Antissinais FPS70 40ml**  Proteção avançada para o seu rosto com ação antissinais! Este protetor é um dos favoritos pela sua textura...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T19:00:54.783457+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-d8aa9e69",
-    "title": "Decibelímetro Digital Vonder DDV 130",
-    "description": "🔊 **Decibelímetro Digital Vonder DDV 130**  Precisando monitorar níveis de ruído com precisão profissional? Este equipamento da Vonder é a escolha certa para quem busca confiabilid...",
-    "originalPrice": null,
-    "currentPrice": 129.39,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B08D7RRBD2?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d8aa9e69.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T18:59:11.809748+00:00",
     "likesCount": 1
   }
 ]
