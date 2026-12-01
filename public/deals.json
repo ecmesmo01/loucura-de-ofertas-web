@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1cb628d9",
+    "title": "Smartphone Samsung Galaxy A08 128GB",
+    "description": "📱 **Smartphone Samsung Galaxy A08 128GB**  Buscando um celular novo com excelente custo-benefício? O momento é agora! Garanta o seu com um super desconto direto na Loja Oficial....",
+    "originalPrice": 1399.0,
+    "currentPrice": 827.0,
+    "discountPercentage": 41,
+    "couponCode": "CASAINTELIGENTE",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB79122909?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1cb628d9.jpg",
+    "store": "mercadolivre",
+    "category": "eletronicos",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T23:46:05.074280+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-8afab22f",
     "title": "12 Unidades +Mu Chocowheyfer Proteico 300g",
     "description": "🍫 **12 Unidades +Mu Chocowheyfer Proteico 300g**  Quer um snack proteico, prático e delicioso para o dia a dia? Esse kit com 12 unidades do Chocowheyfer da +Mu está com um preço ex...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T19:02:05.370341+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-c70f61bb",
-    "title": "Lava-Louças Brastemp 15 Serviços BLF61AE Preta",
-    "description": "🔥 **Lava-Louças Brastemp 15 Serviços BLF61AE Preta**  Dê adeus à pia cheia e ganhe tempo de qualidade com quem você ama! A Lava-Louças Brastemp 15 serviços une alta capacidade, des...",
-    "originalPrice": null,
-    "currentPrice": 3599.55,
-    "discountPercentage": null,
-    "couponCode": "HOMETECH",
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB47007013?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c70f61bb.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T19:01:59.747422+00:00",
     "likesCount": 1
   }
 ]
