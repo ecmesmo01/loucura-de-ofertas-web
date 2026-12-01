@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-8ae9feee",
+    "title": "Ketchup Hemmer 1kg",
+    "description": "🍅 **Ketchup Hemmer 1kg**  Para quem ama colocar ketchup em tudo e não abre mão de qualidade na mesa, essa é a hora de garantir o estoque com aquele preço que vale a pena!   ⚠️ *Ofe...",
+    "originalPrice": 21.69,
+    "currentPrice": 11.91,
+    "discountPercentage": 45,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07XPCK5H5?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-8ae9feee.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T23:49:59.619847+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-d86bf34f",
     "title": "Kit 2 Bermudas Térmicas com Bolso (Short Ciclista Segunda Pele)",
     "description": "🔥 **Kit 2 Bermudas Térmicas com Bolso (Short Ciclista Segunda Pele)**  Procurando conforto e performance para seus treinos? Esse kit é a escolha ideal! As bermudas contam com tecid...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T19:03:01.236916+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f8206e90",
-    "title": "Caixa com 2 Unidades Repelente Líquido Elétrico SBP Refil 32,9ml",
-    "description": "🦟 **Caixa com 2 Unidades Repelente Líquido Elétrico SBP Refil 32,9ml**  Proteja sua casa contra os mosquitos com um super desconto! Para garantir esse precinho, basta selecionar a...",
-    "originalPrice": 28.49,
-    "currentPrice": 15.19,
-    "discountPercentage": 47,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07DYXRVLK?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f8206e90.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T19:02:50.871823+00:00",
     "likesCount": 1
   }
 ]
