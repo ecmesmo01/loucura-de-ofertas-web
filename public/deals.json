@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-6469129f",
+    "title": "Smartphone Samsung Galaxy A08 128GB 4GB RAM 6.000mAh 6,7\" Verde",
+    "description": "🔥 **Smartphone Samsung Galaxy A08 128GB 4GB RAM 6.000mAh 6,7\" Verde**  Se você procura um smartphone com bateria que dura o dia todo e uma tela ampla para aproveitar seus conteúdos...",
+    "originalPrice": null,
+    "currentPrice": 809.19,
+    "discountPercentage": null,
+    "couponCode": "HOMETECH",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB79122898?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6469129f.jpg",
+    "store": "mercadolivre",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T13:00:29.286303+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-8ef3a143",
     "title": "Kit 4 Camisetas Polo Wear Premium",
     "description": "🔥 **Kit 4 Camisetas Polo Wear Premium**  Renove seu guarda-roupa com a qualidade e o estilo da Polo Wear! Estamos falando de um conjunto versátil e durável, saindo por um valor imb...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T02:50:58.863311+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-51bf309d",
-    "title": "Smartphone Samsung Galaxy S26 Ultra 256GB Preto",
-    "description": "🔥 **Smartphone Samsung Galaxy S26 Ultra 256GB Preto**  O topo de linha da Samsung está com um preço simplesmente imbatível! Essa é a oportunidade que faltava para garantir um dos c...",
-    "originalPrice": 11499.0,
-    "currentPrice": 5798.0,
-    "discountPercentage": 50,
-    "couponCode": "25IMPERDIVEL",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GKQTTCMM?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-51bf309d.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T02:50:53.401092+00:00",
     "likesCount": 1
   }
 ]
