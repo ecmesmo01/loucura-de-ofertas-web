@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-910e9038",
+    "title": "Sérum Hidratante Principia VC-10 30ml",
+    "description": "🔥 **Sérum Hidratante Principia VC-10 30ml**  O queridinho do skincare está com um preço histórico! Se você busca uma pele radiante e bem cuidada, essa é a hora de garantir o seu es...",
+    "originalPrice": 69.0,
+    "currentPrice": 27.87,
+    "discountPercentage": 60,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B09WC8Q5H3?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-910e9038.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T19:52:58.151735+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-d0016890",
     "title": "Bolsa Phase Small Sports Puma",
     "description": "🔥 **Bolsa Phase Small Sports Puma**  Dê um upgrade no seu treino com a qualidade e o estilo icônico da Puma. Compacta, resistente e perfeita para carregar seus itens essenciais com...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T16:42:37.630199+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-349e4152",
-    "title": "Kit com 10 Cápsulas de Café Dolce Gusto Kopenhagen Lajotinha",
-    "description": "☕ **Kit com 10 Cápsulas de Café Dolce Gusto Kopenhagen Lajotinha**  Para os amantes de um bom café com aquele toque irresistível de chocolate Kopenhagen! Garanta o seu kit por um p...",
-    "originalPrice": null,
-    "currentPrice": 15.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FDCYLXRQ?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-349e4152.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T16:42:31.586571+00:00",
     "likesCount": 1
   }
 ]
