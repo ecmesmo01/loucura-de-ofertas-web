@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-a1dc3e6f",
+    "title": "Fritadeira Air Fryer Forno Oven Mondial Analógica 12L",
+    "description": "🔥 **Fritadeira Air Fryer Forno Oven Mondial Analógica 12L**  Procurando espaço e versatilidade para a sua cozinha? Essa Air Fryer Oven gigante da Mondial é perfeita para preparar r...",
+    "originalPrice": 529.0,
+    "currentPrice": 431.0,
+    "discountPercentage": 19,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0BZJDB39Z?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a1dc3e6f.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T14:38:10.773280+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-f39fd82f",
     "title": "Geonav Power Bank 10.000mAh com Indução Magnética (MagSafe)",
     "description": "🔥 **Geonav Power Bank 10.000mAh com Indução Magnética (MagSafe)**  Diga adeus aos cabos espalhados! Este power bank da Geonav é a solução definitiva para manter seu iPhone ou dispo...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T11:53:30.316081+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-817457b5",
-    "title": "Creatina Hardcore 100% Pura 300g Integralmedica",
-    "description": "💪 **Creatina Hardcore 100% Pura 300g Integralmedica**  Se você busca força máxima e ganho de massa, essa é a hora de repor o estoque com o melhor preço do mercado! A queridinha dos...",
-    "originalPrice": 79.0,
-    "currentPrice": 33.0,
-    "discountPercentage": 58,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB6204289?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-817457b5.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T11:48:38.437215+00:00",
     "likesCount": 1
   }
 ]
