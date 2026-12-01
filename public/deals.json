@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-9c240cb4",
+    "title": "Tênis Fila Racer Comet 2",
+    "description": "🔥 **Tênis Fila Racer Comet 2**  Quer renovar seu calçado com conforto e estilo? O Fila Racer Comet 2 está com um preço excelente para garantir o seu novo parceiro de corridas ou tr...",
+    "originalPrice": 499.0,
+    "currentPrice": 175.0,
+    "discountPercentage": 65,
+    "couponCode": "MODODIVA",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4307051603?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9c240cb4.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T18:15:57.968097+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ccf002bb",
     "title": "Robô Aspirador Philco 3 em 1 PAS23",
     "description": "🤖 **Robô Aspirador Philco 3 em 1 PAS23**  Dê adeus à vassoura e automatize a limpeza da sua casa com um dos melhores custos-benefícios do mercado! O **Robô Aspirador Philco PAS23**...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T14:52:20.485753+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b6890ea8",
-    "title": "Perfume Antonio Banderas The Golden Secret Eau de Toilette 200ml",
-    "description": "🔥 **Perfume Antonio Banderas The Golden Secret Eau de Toilette 200ml**  Procurando aquela fragrância marcante e de alta duração para o dia a dia ou ocasiões especiais? O queridinho...",
-    "originalPrice": 329.0,
-    "currentPrice": 170.0,
-    "discountPercentage": 48,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB1036460316?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b6890ea8.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T14:52:14.705992+00:00",
     "likesCount": 1
   }
 ]
