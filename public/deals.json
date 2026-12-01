@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-206a06ea",
+    "title": "Tênis Kappa Run 200 - 3 Cores Disponíveis",
+    "description": "👟 **Tênis Kappa Run 200 - 3 Cores Disponíveis**  Procurando o tênis perfeito para o dia a dia, caminhada ou treino? O **Kappa Run 200** entrega o máximo em conforto e estilo, e hoj...",
+    "originalPrice": 169.0,
+    "currentPrice": 76.0,
+    "discountPercentage": 55,
+    "couponCode": "MODODIVA",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4028845341?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-206a06ea.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T16:05:09.686848+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-484efad2",
     "title": "Fone de Ouvido Bluetooth Anker Soundcore P20i TWS",
     "description": "🎧 **Fone de Ouvido Bluetooth Anker Soundcore P20i TWS**  Procurando o som perfeito para o seu treino ou dia a dia? O **Soundcore P20i** entrega graves potentes com a tecnologia Bas...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T13:14:41.273357+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-09708696",
-    "title": "Fone de Ouvido Bluetooth Anker Soundcore Space A40",
-    "description": "🎧 **Fone de Ouvido Bluetooth Anker Soundcore Space A40**  Para quem busca qualidade sonora premium e isolamento impecável! O Soundcore Space A40 é referência com seu ANC Adaptativo...",
-    "originalPrice": null,
-    "currentPrice": 331.55,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0B1LJFBPY?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-09708696.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T13:13:39.173763+00:00",
     "likesCount": 1
   }
 ]
