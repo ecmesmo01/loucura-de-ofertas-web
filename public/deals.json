@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-b911e09d",
+    "title": "Seleção de Ofertas Mercado Livre - Diversas Categorias",
+    "description": "🔥 **Seleção de Ofertas Mercado Livre - Diversas Categorias**  Aproveite uma rodada de cupons ativos no Mercado Livre para garantir descontos exclusivos em produtos selecionados! Co...",
+    "originalPrice": 199.0,
+    "currentPrice": 129.0,
+    "discountPercentage": 35,
+    "couponCode": "CASAINTELIG",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB67444410?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b911e09d.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T12:05:37.866871+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-841261bb",
     "title": "Espremedor de Frutas Mondial Turbo Citrus E-02 30W",
     "description": "🍊 **Espremedor de Frutas Mondial Turbo Citrus E-02 30W**  Garanta praticidade no seu dia a dia com um suco natural fresquinho! Esse modelo é compacto, potente e vai facilitar muito...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T00:19:27.465458+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-dbe86123",
-    "title": "Short Praia Masculino Bermuda Vero Academia Treino Corrida",
-    "description": "PRA VOCÊ ANDAR TRAJADO DE POLO WEAR Loja Oficial Polo Wear  Short Vôlei Polo Wear (6 cores)  De R$ 119 por R$ 52 no Pix  🛒 Compre com desconto aqui: https://produto.mercadolivre.co...",
-    "originalPrice": 119.0,
-    "currentPrice": 52.0,
-    "discountPercentage": 56,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-2614339639-short-praia-masculino-bermuda-vero-academia-treino-corrida-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-dbe86123.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T00:19:26.405898+00:00",
     "likesCount": 1
   }
 ]
