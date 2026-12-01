@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-9519baa8",
+    "title": "Café Pilão Cafeteira Especialidade Pouch 500g",
+    "description": "☕ **Café Pilão Cafeteira Especialidade Pouch 500g**  Para quem não abre mão de um café de alta qualidade no dia a dia, essa é a oportunidade perfeita para renovar o estoque com um...",
+    "originalPrice": 35.99,
+    "currentPrice": 24.99,
+    "discountPercentage": 31,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0H2FFBVYR?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-9519baa8.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T18:24:04.095493+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-22ed5ae1",
     "title": "Kit 5 Toalhas de Rosto Uau Enxoval Luxo",
     "description": "🔥 **Kit 5 Toalhas de Rosto Uau Enxoval Luxo**  Renove seu banheiro com qualidade e elegância! Este conjunto oferece alta absorção e um toque macio, garantindo o conforto que sua ro...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T15:01:11.308796+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f5516b4f",
-    "title": "Tênis Adidas Response Runner 2",
-    "description": "🔥 **Tênis Adidas Response Runner 2** (Numeração: 38 ao 42)  Procurando o tênis perfeito para aliar estilo e conforto no dia a dia ou nos treinos? O **Adidas Response Runner 2** ent...",
-    "originalPrice": 399.0,
-    "currentPrice": 239.0,
-    "discountPercentage": 40,
-    "couponCode": "MODODIVA",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5414277530?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f5516b4f.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T15:01:05.084790+00:00",
     "likesCount": 1
   }
 ]
