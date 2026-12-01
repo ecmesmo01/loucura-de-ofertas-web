@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e10233ab",
+    "title": "Tênis Adidas Grand Court Base 3.0",
+    "description": "👟 **Tênis Adidas Grand Court Base 3.0**  O clássico que nunca sai de moda está com um preço imperdível! Aproveite a oportunidade para garantir o seu Adidas com um desconto excelent...",
+    "originalPrice": 349.0,
+    "currentPrice": 170.0,
+    "discountPercentage": 51,
+    "couponCode": "MODODIVA",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5365327772?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e10233ab.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T18:29:53.435482+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-1c3fe456",
     "title": "Horizon Zero Dawn Remastered Edition - PlayStation 5",
     "description": "🎮 **Horizon Zero Dawn Remastered Edition - PlayStation 5**  A jornada de Aloy está de volta e mais impressionante do que nunca! Experimente este clássico épico com visuais totalmen...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T15:13:51.096556+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b5dce483",
-    "title": "Kit 15 Pares Meias Sport Algodão Cano Médio Sandrini Confort",
-    "description": "🧦 **Kit 15 Pares Meias Sport Algodão Cano Médio Sandrini Confort**  Chega de meias furando ou apertando o pé! Renove sua gaveta com esse kit super completo da Loja Oficial Sandrini...",
-    "originalPrice": 109.0,
-    "currentPrice": 49.0,
-    "discountPercentage": 55,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-1230533155?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b5dce483.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T15:13:16.113176+00:00",
     "likesCount": 1
   }
 ]
