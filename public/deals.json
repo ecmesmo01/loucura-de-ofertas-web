@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-33032135",
+    "title": "Sanduicheira Elétrica Cadence Click - 127V",
+    "description": "🔥 **Sanduicheira Elétrica Cadence Click - 127V**  Praticidade na hora do seu lanche! Com a Sanduicheira Cadence Click, você prepara grelhados e sanduíches perfeitos com rapidez e f...",
+    "originalPrice": null,
+    "currentPrice": 71.15,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CDJ4L7CZ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-33032135.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T11:03:42.402151+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-356e9aa0",
     "title": "Kit 04 unidades Veja Gold Original Limpador Multiuso 500ml",
     "description": "✨ **Kit 04 unidades Veja Gold Original Limpador Multiuso 500ml**  A solução completa para manter a limpeza pesada da sua casa em dia pelo menor preço dos últimos 53 dias! Aproveite...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T23:14:14.814364+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-3961113d",
-    "title": "Toalha de Mesa Oxford 220m X 145m Retangular 6 Lugares Cor Vermelho Lisa",
-    "description": "*MESAS MAIS BONITAS E MOMENTOS ESPECIAIS COM A FAMÍLIA*  🛍️Toalha De Mesa Oxford 2,20m X 1,45m Retangular 6 Lugares Cor Vermelho Lisa  ~de R$ 79,99~ 💸*por R$ 30,90* 🚨🚨  🎟️ Cupom já...",
-    "originalPrice": 79.99,
-    "currentPrice": 30.9,
-    "discountPercentage": 61,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/toalha-de-mesa-oxford-220m-x-145m-retangular-6-lugares-cor-vermelho-lisa/p/MLB62356241?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3961113d.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T23:13:22.496072+00:00",
     "likesCount": 1
   }
 ]
