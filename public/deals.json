@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-80544790",
+    "title": "Sal de Parrilla BR Spices Chimichurri 1,010kg",
+    "description": "🔥 **Sal de Parrilla BR Spices Chimichurri 1,010kg**  Eleve o nível do seu churrasco com o toque especial da BR Spices! O tempero perfeito para garantir suculência e um sabor irresi...",
+    "originalPrice": 20.0,
+    "currentPrice": 12.23,
+    "discountPercentage": 39,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B08VTC4QTG?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-80544790.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T18:17:56.038652+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-00a6b1ff",
     "title": "Mouse Gamer Logitech G203 LIGHTSYNC RGB, 8.000 DPI, 6 Botões Programáveis, Preto",
     "description": "🔥 **Mouse Gamer Logitech G203 LIGHTSYNC RGB, 8.000 DPI, 6 Botões Programáveis, Preto**  O queridinho dos gamers está com um preço excelente! Se você busca precisão, durabilidade e...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T14:57:52.975933+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-812bbc32",
-    "title": "Bermuda Masculina Jeans Tradicional com Elastano",
-    "description": "🔥 **Bermuda Masculina Jeans Tradicional com Elastano**  Atualize seu guarda-roupa com o equilíbrio perfeito entre estilo e conforto. Esta bermuda jeans possui elastano na composiçã...",
-    "originalPrice": null,
-    "currentPrice": 46.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5094751434?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-812bbc32.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T14:56:58.962962+00:00",
     "likesCount": 1
   }
 ]
