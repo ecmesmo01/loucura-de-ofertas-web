@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-4883ae9d",
+    "title": "Protetor Solar Facial NIVEA SUN Toque Seco Antissinais FPS70 40ml",
+    "description": "☀️ **Protetor Solar Facial NIVEA SUN Toque Seco Antissinais FPS70 40ml**  Proteção avançada para o seu rosto com ação antissinais! Este protetor é um dos favoritos pela sua textura...",
+    "originalPrice": 50.9,
+    "currentPrice": 22.67,
+    "discountPercentage": 55,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0BD6755LC?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-4883ae9d.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T23:41:00.347788+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-8a8d79fd",
     "title": "Extensão Elétrica Filtro de Linha 6 Tomadas + 4 Portas USB",
     "description": "⚡ **Extensão Elétrica Filtro de Linha 6 Tomadas + 4 Portas USB**  Organize sua bancada e proteja seus eletrônicos com praticidade! Este filtro de linha versátil oferece 6 tomadas u...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T18:59:11.809748+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-b3b34dbb",
-    "title": "Relógio Feminino Saint Germain Harlem Silver 32mm",
-    "description": "✨ **Relógio Feminino Saint Germain Harlem Silver 32mm**  Sofisticação e delicadeza em uma peça única. Esse modelo prateado da Saint Germain é a escolha ideal para quem busca um ace...",
-    "originalPrice": 269.9,
-    "currentPrice": 101.75,
-    "discountPercentage": 62,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB21477146?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-b3b34dbb.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T18:58:07.411599+00:00",
     "likesCount": 1
   }
 ]
