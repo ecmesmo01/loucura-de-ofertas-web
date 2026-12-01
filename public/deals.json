@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-3e756164",
+    "title": "Creatina Dark Lab 500g - Pura e Original",
+    "description": "🔥 **Creatina Dark Lab 500g - Pura e Original**  Quer otimizar seu desempenho nos treinos sem gastar muito? A Creatina da Dark Lab é a escolha certa para quem busca qualidade e rend...",
+    "originalPrice": 99.0,
+    "currentPrice": 37.0,
+    "discountPercentage": 63,
+    "couponCode": "LEVEAGORA",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB26796581?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3e756164.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T12:36:38.057620+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-d4baf75f",
     "title": "Tênis Kappa Pulse Rx (8 opções de cores)",
     "description": "👟 **Tênis Kappa Pulse Rx (8 opções de cores)**  O upgrade que faltava na sua rotina de treinos ou para o dia a dia com conforto absoluto! O Kappa Pulse Rx combina durabilidade, des...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T01:12:24.540129+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-ea02989f",
-    "title": "Dove Sérum Hidratante 380ml compre em recorrência (cancele quando quiser)",
-    "description": "DURO DAS CANELA SECA NÃO DÁ  Dove Sérum Hidratante 380ml compre em recorrência (cancele quando quiser)  de 46 por 20,19 à vista Pró-Ceramidas + D. Hid. :  Pró-Retinol + Dermo Ren....",
-    "originalPrice": 46.0,
-    "currentPrice": 20.19,
-    "discountPercentage": 56,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0D9WXJLHG?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ea02989f.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T01:07:11.436432+00:00",
     "likesCount": 1
   }
 ]
