@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-279cecbf",
+    "title": "Tênis Fila Speed Lite",
+    "description": "👟 **Tênis Fila Speed Lite**  A escolha perfeita para quem busca performance e custo-benefício na corrida! Modelo leve, com excelente amortecimento e disponível em 3 cores para você...",
+    "originalPrice": 399.0,
+    "currentPrice": 174.0,
+    "discountPercentage": 56,
+    "couponCode": "MODODIVA",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5937227400?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-279cecbf.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T18:25:23.230970+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-b312828a",
     "title": "Aparelho de Jantar e Chá Biona 20 Peças em Cerâmica",
     "description": "🍽️ **Aparelho de Jantar e Chá Biona 20 Peças em Cerâmica**  Renove a sua mesa com a elegância e a qualidade que a Biona oferece. Este conjunto completo é a escolha perfeita para qu...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T15:07:13.779739+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-14ed8bbb",
-    "title": "Fone de Ouvido Philips TWS Bluetooth TAT1209BK/00",
-    "description": "🎧 **Fone de Ouvido Philips TWS Bluetooth TAT1209BK/00**  Quer isolar o barulho externo e curtir seu som com qualidade e praticidade? O Philips TWS está no seu menor preço dos últim...",
-    "originalPrice": 126.9,
-    "currentPrice": 112.1,
-    "discountPercentage": 12,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0CS3RHBZQ?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-14ed8bbb.jpg",
-    "store": "amazon",
-    "category": "eletronicos",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T15:05:55.722136+00:00",
     "likesCount": 1
   }
 ]
