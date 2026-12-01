@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-3b6e81b6",
+    "title": "Pack Cerveja Heineken Lata (Opções 269ml e 350ml)",
+    "description": "🍻 **Pack Cerveja Heineken Lata (Opções 269ml e 350ml)**  Garante o estoque pro final de semana! Aquele clássico puramente malte que a gente ama, com um preço excelente para abastec...",
+    "originalPrice": null,
+    "currentPrice": 33.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CMXWJL44?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3b6e81b6.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T13:11:41.491193+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-d482eb42",
     "title": "Panificadora Britânia Digital 12 Programas 3L BPNE01",
     "description": "🍞 **Panificadora Britânia Digital 12 Programas 3L BPNE01**  Já pensou em acordar com o cheirinho de pão fresquinho e caseiro todos os dias? Com 12 programas diferentes, ela faz mas...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T02:58:15.386070+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-a007a2a1",
-    "title": "Protetor de Colchão Queen Impermeável com Zíper e Proteção Hipoalergênica",
-    "description": "🛡️ **Protetor de Colchão Queen Impermeável com Zíper e Proteção Hipoalergênica**  Proteja seu investimento e garanta noites de sono muito mais higiênicas! Este protetor é a solução...",
-    "originalPrice": null,
-    "currentPrice": 250.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0BX6YCZ98?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a007a2a1.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T02:56:37.854504+00:00",
     "likesCount": 1
   }
 ]
