@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-0e4a15d6",
+    "title": "Relógio Casio Digital Quartzo AE-1300WH-8AVCF",
+    "description": "⌚ **Relógio Casio Digital Quartzo AE-1300WH-8AVCF**  Procurando um clássico, resistente e com design atemporal? Este Casio é a escolha perfeita para quem não abre mão de estilo e d...",
+    "originalPrice": 296.0,
+    "currentPrice": 184.0,
+    "discountPercentage": 38,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B00IYUYAFY?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-0e4a15d6.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T01:22:36.193967+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-a49beaa6",
     "title": "Aparador e Raspador Philips OneBlade Intimate QP1923/10",
     "description": "🔥 **Aparador e Raspador Philips OneBlade Intimate QP1923/10**  Cuidar da sua higiene pessoal ficou muito mais prático e seguro! O OneBlade Intimate foi desenvolvido com tecnologia...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-11-30T22:51:18.563557+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-55fdcb0f",
-    "title": "Oculos de Sol Steampunk Alok Quadrado Original Uv400 Premium",
-    "description": "QUERO VER NÃO FICAR ESTILOSO AGORA  Óculos de Sol Steampunk Alok Quadrado UV400  De R$ 199 por R$ 60 no Pix Use o Cupom: FORTUNABLACKNOV 🎟️ + Selecione Pix  Loja Oficial Fortuna no...",
-    "originalPrice": 199.0,
-    "currentPrice": 60.0,
-    "discountPercentage": 70,
-    "couponCode": "FORTUNABLACKNOV",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5865985238-oculos-de-sol-steampunk-alok-quadrado-original-uv400-premium-_JM?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-55fdcb0f.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-11-30T22:46:04.814903+00:00",
     "likesCount": 1
   }
 ]
