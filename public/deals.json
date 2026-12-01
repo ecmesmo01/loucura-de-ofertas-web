@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-6c4a2012",
+    "title": "Creme Hidratante Corporal Principia CH-02 454g",
+    "description": "💧 **Creme Hidratante Corporal Principia CH-02 454g**  Garanta uma hidratação profunda e intensiva para a sua pele com a qualidade da Principia. Aproveite essa oportunidade para est...",
+    "originalPrice": 68.9,
+    "currentPrice": 34.3,
+    "discountPercentage": 50,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0G66WN82J?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6c4a2012.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T20:02:03.049931+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-387e3d35",
     "title": "Perfume O Boticário Boti Collection Connexion 100ml",
     "description": "🔥 **Perfume O Boticário Boti Collection Connexion 100ml**  Essa é a oportunidade ideal para garantir essa fragrância clássica e marcante por um preço excelente! Edição limitada com...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T16:46:08.534060+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-ebe5f0b6",
-    "title": "Kit 2 Cobertores Manta Microfibra Casal 1200g",
-    "description": "🔥 **Kit 2 Cobertores Manta Microfibra Casal 1200g**  Renove o conforto do seu quarto com este kit indispensável! As mantas em microfibra são leves, extremamente macias e perfeitas...",
-    "originalPrice": 59.9,
-    "currentPrice": 46.9,
-    "discountPercentage": 22,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB61070451?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ebe5f0b6.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T16:46:04.768930+00:00",
     "likesCount": 1
   }
 ]
