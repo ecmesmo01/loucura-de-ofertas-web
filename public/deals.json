@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-6c207fd4",
+    "title": "Kit 7 Camisetas Básicas Lisas 100% Algodão",
+    "description": "👕 **Kit 7 Camisetas Básicas Lisas 100% Algodão**  Renove seu guarda-roupa com praticidade! Garanta o seu kit com 7 camisetas básicas, perfeitas para o dia a dia, com um preço imbat...",
+    "originalPrice": 104.0,
+    "currentPrice": 14.85,
+    "discountPercentage": 86,
+    "couponCode": "MODODIVA",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4197016433?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6c207fd4.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T19:30:14.863613+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-4a76459e",
     "title": "Cesto de Roupas em Bambu Retangular 60 Litros",
     "description": "🧺 **Cesto de Roupas em Bambu Retangular 60 Litros**  Chega de bagunça no quarto ou lavanderia! Este cesto em bambu une organização e um design elegante que combina com qualquer amb...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T16:13:05.291084+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-901ce7c7",
-    "title": "Moedor de Café Elétrico Oster Inox 150W 127V",
-    "description": "☕ **Moedor de Café Elétrico Oster Inox 150W 127V**  Quer saborear um café fresquinho e com grãos moídos na hora, realçando o melhor do seu café gourmet favorito? Este moedor da Ost...",
-    "originalPrice": 259.0,
-    "currentPrice": 130.0,
-    "discountPercentage": 50,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FLZPJYYR?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-901ce7c7.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T16:12:59.297683+00:00",
     "likesCount": 1
   }
 ]
