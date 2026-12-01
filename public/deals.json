@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-65b46217",
+    "title": "Kit Fran By Franciny Ehlke Bride",
+    "description": "✨ **Kit Fran By Franciny Ehlke Bride**  Oportunidade incrível para garantir o seu! O kit completo está saindo com um desconto imperdível, de R$ 139,90 por apenas **R$ 32,89** à vis...",
+    "originalPrice": null,
+    "currentPrice": 139.9,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0G6M52S14?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-65b46217.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T18:00:54.503414+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-f018c28b",
     "title": "Garrafa Térmica 1L com Termômetro Digital Integrado",
     "description": "☕ **Garrafa Térmica 1L com Termômetro Digital Integrado**  Chegou a solução ideal para manter seu café ou chá na temperatura perfeita por muito mais tempo! Essa garrafa combina des...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T14:48:10.549755+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-39f5603e",
-    "title": "Mochila Dell Pro EcoLoop CP5626 14-16 Plus para Notebook, 16 23L",
-    "description": "🎒 **Mochila Dell Pro EcoLoop CP5626 14-16 Plus para Notebook, 16 23L**  Uma escolha inteligente para o seu dia a dia, feita com 53% de material reciclado, bolsos laterais amplos, d...",
-    "originalPrice": null,
-    "currentPrice": 218.55,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GJ759ZRD?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-39f5603e.jpg",
-    "store": "amazon",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T14:48:06.012679+00:00",
     "likesCount": 1
   }
 ]
