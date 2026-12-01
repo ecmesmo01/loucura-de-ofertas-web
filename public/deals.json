@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e67d2f4c",
+    "title": "Kit 3x Creme Dental Sensodyne Branqueador Extra Fresh 90g",
+    "description": "🦷 **Kit 3x Creme Dental Sensodyne Branqueador Extra Fresh 90g**  Cuide da saúde do seu sorriso e garanta o efeito clareador com essa oferta imbatível! O kit com 3 unidades está com...",
+    "originalPrice": 36.0,
+    "currentPrice": 23.0,
+    "discountPercentage": 36,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B09J1WPYSB?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e67d2f4c.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T12:40:34.821175+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-4b270fab",
     "title": "Samsung Galaxy Watch 8 Smartwatch 40mm Bluetooth com Galaxy AI e Tela de Cristal de Safira",
     "description": "🔥 **Samsung Galaxy Watch 8 Smartwatch 40mm Bluetooth com Galaxy AI e Tela de Cristal de Safira**  O lançamento que combina tecnologia de ponta e elegância chegou com um preço espec...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T01:18:46.358995+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-e19a6f29",
-    "title": "Barra Whey Grego 40g Display com 12 Unidades Mousse de Maracuja Nutrata",
-    "description": "4 CONTO CADA BARRINHA NUTRATA  Barra Whey Grego 40g Display com 12 Mousse De Maracujá Nutrata  De R$ 95 por R$ 50 no Pix  Vendido por Loja Oficial do ML  🛒 Compre com desconto aqui...",
-    "originalPrice": 95.0,
-    "currentPrice": 50.0,
-    "discountPercentage": 47,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/barra-whey-grego-40g-display-com-12-unidades-mousse-de-maracuja-nutrata/p/MLB18723723?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "/images/deals/deal-e19a6f29.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T01:13:42.802663+00:00",
     "likesCount": 1
   }
 ]
