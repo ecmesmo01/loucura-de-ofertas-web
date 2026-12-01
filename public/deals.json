@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-f0ff3d3a",
+    "title": "Frigobar 70L Elgin Porta Reversível Branco 110V",
+    "description": "🔥 **Frigobar 70L Elgin Porta Reversível Branco 110V**  Procurando praticidade para o seu quarto, escritório ou área de lazer? Esse frigobar da Elgin é compacto, super eficiente e c...",
+    "originalPrice": null,
+    "currentPrice": 649.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FNY36KPD?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f0ff3d3a.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T13:57:49.152346+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-192a3bf0",
     "title": "Perfume Rida Red Eau de Parfum 100ml",
     "description": "🔥 **Perfume Rida Red Eau de Parfum 100ml**  Uma fragrância marcante e envolvente agora com um preço excelente para você garantir o seu! Sofisticação e personalidade em um frasco só...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T11:29:56.320681+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-3189784e",
-    "title": "Desodorante Colônia Floratta Flores Secretas 75ml O Boticário Feminino",
-    "description": "✨ **Desodorante Colônia Floratta Flores Secretas 75ml O Boticário Feminino**  Aquele toque de sofisticação e mistério que você adora, agora com um desconto imperdível para renovar...",
-    "originalPrice": 178.0,
-    "currentPrice": 104.31,
-    "discountPercentage": 41,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB62797467?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3189784e.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T11:29:52.622959+00:00",
     "likesCount": 1
   }
 ]
