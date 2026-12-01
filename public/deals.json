@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-c2391e12",
+    "title": "Organizador de Sacolas Plásticas - Puxa Saco Preto",
+    "description": "🔥 **Organizador de Sacolas Plásticas - Puxa Saco Preto**  Mantenha sua cozinha impecável e livre de bagunça! Esse organizador é a solução prática e elegante que faltava para deixar...",
+    "originalPrice": 79.9,
+    "currentPrice": 43.9,
+    "discountPercentage": 45,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB80269887?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c2391e12.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T16:44:43.590506+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-e1664edd",
     "title": "PC Gamer Completo Setup Ninja Shadow II, Intel Core i5, 16GB RAM, SSD 240GB, Placa de Vídeo 4GB, Mon",
     "description": "🔥 **PC Gamer Completo Setup Ninja Shadow II, Intel Core i5, 16GB RAM, SSD 240GB, Placa de Vídeo 4GB, Monitor 19\" e Kit Periféricos**  Quer começar no mundo gamer com um setup compl...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T13:44:44.362988+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-762e1775",
-    "title": "Relógio Technos Militar Masculino Aço",
-    "description": "⌚ **Relógio Technos Militar Masculino Aço**  Para quem busca robustez e estilo, este é o acessório ideal! Com design imponente e construção em aço, ele combina com qualquer ocasião...",
-    "originalPrice": 399.0,
-    "currentPrice": 279.0,
-    "discountPercentage": 30,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB19518078?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-762e1775.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-12-01T13:43:41.805665+00:00",
     "likesCount": 1
   }
 ]
