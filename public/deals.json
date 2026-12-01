@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-506db12f",
+    "title": "Aproveite os Novos Cupons de Desconto do Mercado Livre",
+    "description": "🔥 **Aproveite os Novos Cupons de Desconto do Mercado Livre**  O Mercado Livre liberou uma nova rodada de cupons exclusivos para você economizar em diversas categorias. Confira as o...",
+    "originalPrice": 129.0,
+    "currentPrice": 120.0,
+    "discountPercentage": 7,
+    "couponCode": "MUNDOINFANTIL",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB70302585?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-506db12f.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T12:11:34.464771+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-d1ed1f29",
     "title": "Monitor Gamer AOC 27\" 27B30H3/57 Full HD IPS 120Hz 1ms",
     "description": "🔥 **Monitor Gamer AOC 27\" 27B30H3/57 Full HD IPS 120Hz 1ms**  Upgrade de respeito para o seu setup! Este monitor entrega uma fluidez incrível com seus 120Hz e tempo de resposta de...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T00:27:26.221196+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-14a4e98b",
-    "title": "Câmera de Segurança Inteligente Intelbras iM3 C",
-    "description": "MENOR VALOR NESSA CÂMERA, muito bem avaliada  Câmera de Segurança Inteligente Intelbras iM3 C  De R$ 399 por R$ 99 no Pix Aplique o Cupom de 30% OFF do Anúncio 🎟️ (logo abaixo do p...",
-    "originalPrice": 399.0,
-    "currentPrice": 99.0,
-    "discountPercentage": 75,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB18596028?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-14a4e98b.jpg",
-    "store": "mercadolivre",
-    "category": "eletronicos",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T00:27:23.254115+00:00",
     "likesCount": 1
   }
 ]
