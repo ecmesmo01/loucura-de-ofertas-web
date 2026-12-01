@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-f220fe25",
+    "title": "Pack 6 Unidades Refrigerante Coca-Cola Sem Açúcar 350ml",
+    "description": "🔥 **Pack 6 Unidades Refrigerante Coca-Cola Sem Açúcar 350ml**  Nada como uma Coca-Cola geladinha para acompanhar o seu dia! Aproveite essa oferta relâmpago para garantir o seu pack...",
+    "originalPrice": 24.24,
+    "currentPrice": 20.99,
+    "discountPercentage": 13,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B09JZBTWV1?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f220fe25.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T23:21:23.358586+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-cde7a9ee",
     "title": "Banqueta Dobrável Vonder 22cm",
     "description": "🔥 **Banqueta Dobrável Vonder 22cm**  Chegou a hora de ganhar praticidade e alcance no seu dia a dia! Essa banqueta da Vonder é compacta, resistente e perfeita para auxiliar em tare...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T18:48:18.066087+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-66e6095b",
-    "title": "Mochila Viagem Executiva",
-    "description": "🎒 **Mochila Viagem Executiva**  Procurando uma mochila espaçosa, resistente e com ótimo custo-benefício para o dia a dia ou viagens? Essa é a oportunidade perfeita!   De R$ 249,00...",
-    "originalPrice": 249.0,
-    "currentPrice": 65.0,
-    "discountPercentage": 74,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB75625924?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-66e6095b.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T18:46:15.664547+00:00",
     "likesCount": 1
   }
 ]
