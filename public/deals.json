@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-da0f8544",
+    "title": "Óculos de Sol Hexagonal Harbor Black",
+    "description": "🕶️ **Óculos de Sol Hexagonal Harbor Black**  O clássico que nunca sai de moda agora com um preço imbatível! Perfeito para garantir estilo e proteção com um design moderno e versáti...",
+    "originalPrice": 183.0,
+    "currentPrice": 57.0,
+    "discountPercentage": 69,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB54989351?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-da0f8544.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T14:57:52.975933+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-812bbc32",
     "title": "Bermuda Masculina Jeans Tradicional com Elastano",
     "description": "🔥 **Bermuda Masculina Jeans Tradicional com Elastano**  Atualize seu guarda-roupa com o equilíbrio perfeito entre estilo e conforto. Esta bermuda jeans possui elastano na composiçã...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T12:12:45.461651+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-506db12f",
-    "title": "Aproveite os Novos Cupons de Desconto do Mercado Livre",
-    "description": "🔥 **Aproveite os Novos Cupons de Desconto do Mercado Livre**  O Mercado Livre liberou uma nova rodada de cupons exclusivos para você economizar em diversas categorias. Confira as o...",
-    "originalPrice": 129.0,
-    "currentPrice": 120.0,
-    "discountPercentage": 7,
-    "couponCode": "MUNDOINFANTIL",
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB70302585?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-506db12f.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T12:11:34.464771+00:00",
     "likesCount": 1
   }
 ]
