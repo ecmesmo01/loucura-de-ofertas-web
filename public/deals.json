@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-77e31a3f",
+    "title": "Caixa de Som Bluetooth WAAW by Alok Boom 110 40W RMS",
+    "description": "🔊 **Caixa de Som Bluetooth WAAW by Alok Boom 110 40W RMS**  Procurando potência e durabilidade? Essa é a oportunidade ideal! Com 40W RMS de pura qualidade sonora, tecnologia TWS pa...",
+    "originalPrice": null,
+    "currentPrice": 474.05,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FLKDHB6V?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-77e31a3f.jpg",
+    "store": "amazon",
+    "category": "eletronicos",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T11:57:52.119989+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-e1b1e253",
     "title": "Notebook Lenovo LOQ 15IRX9, Intel Core i5-13450HX, RTX 3050 6GB (95W), 8GB RAM, 512GB SSD, Tela 144H",
     "description": "🔥 **Notebook Lenovo LOQ 15IRX9, Intel Core i5-13450HX, RTX 3050 6GB (95W), 8GB RAM, 512GB SSD, Tela 144Hz 100% sRGB, Linux**  Está buscando performance de verdade para jogos e tare...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T00:14:29.113485+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-df66463b",
-    "title": "Mega 3 Epa Dha Vitafor 60 Capsulas",
-    "description": "PRAS SUAS VITAMINAS  Ômega 3 EPA DHA 60 Cápsulas - Vitafor  De R$ 93 por R$ 61  🛒 Compre com desconto aqui: https://www.mercadolivre.com.br/mega-3-epa-dha-vitafor-60-capsulas/p/MLB...",
-    "originalPrice": 93.0,
-    "currentPrice": 61.0,
-    "discountPercentage": 34,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/mega-3-epa-dha-vitafor-60-capsulas/p/MLB23928026?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-df66463b.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T00:14:27.645522+00:00",
     "likesCount": 1
   }
 ]
