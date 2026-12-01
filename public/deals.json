@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-901ce7c7",
+    "title": "Moedor de Café Elétrico Oster Inox 150W 127V",
+    "description": "☕ **Moedor de Café Elétrico Oster Inox 150W 127V**  Quer saborear um café fresquinho e com grãos moídos na hora, realçando o melhor do seu café gourmet favorito? Este moedor da Ost...",
+    "originalPrice": 259.0,
+    "currentPrice": 130.0,
+    "discountPercentage": 50,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FLZPJYYR?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-901ce7c7.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T16:12:59.297683+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-56127018",
     "title": "Camiseta Malha Peruana (Kit 3 Cores)",
     "description": "🔥 **Camiseta Malha Peruana (Kit 3 Cores)**  Upgrade no seu guarda-roupa com o melhor custo-benefício! Essa camiseta em malha peruana combina o toque macio e o conforto premium que...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T13:19:31.765336+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-dbe4d6aa",
-    "title": "Headset Gamer JBL Quantum 100M2 com Fio e Microfone Removível",
-    "description": "🎧 **Headset Gamer JBL Quantum 100M2 com Fio e Microfone Removível**  Dê um upgrade no seu setup com a qualidade de áudio lendária da JBL! O **Quantum 100M2** oferece precisão sonor...",
-    "originalPrice": null,
-    "currentPrice": 159.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GPRPVCYK?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-dbe4d6aa.jpg",
-    "store": "amazon",
-    "category": "games",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T13:18:04.127016+00:00",
     "likesCount": 1
   }
 ]
