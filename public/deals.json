@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-80e6f7a9",
+    "title": "Aparelho de Jantar 10 Peças Oxford Ryo Maresia",
+    "description": "🍽️ **Aparelho de Jantar 10 Peças Oxford Ryo Maresia**  Dê um upgrade na apresentação das suas refeições com a elegância e a qualidade reconhecida da Oxford. A linha Ryo Maresia tra...",
+    "originalPrice": 329.89,
+    "currentPrice": 183.91,
+    "discountPercentage": 44,
+    "couponCode": "LARCOMESTILO",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB64883205?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-80e6f7a9.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-12-01T14:58:46.427574+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-da0f8544",
     "title": "Óculos de Sol Hexagonal Harbor Black",
     "description": "🕶️ **Óculos de Sol Hexagonal Harbor Black**  O clássico que nunca sai de moda agora com um preço imbatível! Perfeito para garantir estilo e proteção com um design moderno e versáti...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-12-01T12:12:47.043336+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-935b883e",
-    "title": "Máquina de Lavar Consul 13Kg Branca Ciclo Edredom - CWH13AB",
-    "description": "🔥 **Máquina de Lavar Consul 13Kg Branca Ciclo Edredom - CWH13AB**  Procurando renovar sua lavanderia com economia e alta capacidade? Esta é a oportunidade ideal para levar a Consul...",
-    "originalPrice": null,
-    "currentPrice": 1342.28,
-    "discountPercentage": null,
-    "couponCode": "HOMETECH",
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB66787442?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-935b883e.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T12:12:45.461651+00:00",
     "likesCount": 1
   }
 ]
