@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-0a3160c7",
+    "title": "Lava-Roupas Líquido Omo Ciclo Rápido 750ml",
+    "description": "🔥 **Lava-Roupas Líquido Omo Ciclo Rápido 750ml**  Precisa repor o estoque de limpeza com economia? O Omo Ciclo Rápido garante uma lavagem eficiente, profunda e com um perfume incrí...",
+    "originalPrice": null,
+    "currentPrice": 10.44,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FJ7WCH8C?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-0a3160c7.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-01T19:10:03.405635+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-315b843b",
     "title": "Climatizador de Ar Mondial Flash Air CL-03 80W 220V",
     "description": "🔥 **Climatizador de Ar Mondial Flash Air CL-03 80W 220V**  O calor não vai te pegar desprevenido! Esse modelo da Mondial é perfeito para quem busca um ambiente mais fresco e agradá...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T15:56:56.814204+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-dc50f88e",
-    "title": "Tênis Puma Court Lally BDP (6 cores)",
-    "description": "🔥 **Tênis Puma Court Lally BDP (6 cores)**  Procurando aquele tênis estiloso e confortável para o dia a dia das pequenas? O **Tênis Puma Court Lally BDP** une a qualidade da marca...",
-    "originalPrice": 359.0,
-    "currentPrice": 206.0,
-    "discountPercentage": 43,
-    "couponCode": "MODODIVA",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4021335373?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-dc50f88e.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T15:54:59.179863+00:00",
     "likesCount": 1
   }
 ]
