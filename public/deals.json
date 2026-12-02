@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-eb529939",
+    "title": "Protetor Eletrônico Filtro de Linha Intelbras com 5 Tomadas",
+    "description": "🔥 **Protetor Eletrônico Filtro de Linha Intelbras com 5 Tomadas**  Proteja seus aparelhos contra surtos de tensão, curto-circuito e sobrecarga com a qualidade e segurança da Intelb...",
+    "originalPrice": 41.45,
+    "currentPrice": 31.0,
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B08BKZCHGM?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-eb529939.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-02T01:16:00.927013+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-a9e28208",
     "title": "Kit com 10 Potes 1 Litro Transparente Marmita",
     "description": "🔥 **Kit com 10 Potes 1 Litro Transparente Marmita**  Chegou a hora de organizar sua cozinha com muita praticidade! Perfeitos para congelar refeições, marmitas do dia a dia ou guard...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T19:37:15.803718+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-c2108969",
-    "title": "Corda de Pular Speed Rope 3m",
-    "description": "🔥 **Corda de Pular Speed Rope 3m**  Quer elevar o nível do seu treino de cardio sem ocupar espaço? Essa Speed Rope é a escolha ideal para quem busca velocidade e durabilidade. Comp...",
-    "originalPrice": null,
-    "currentPrice": 19.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB57465316?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c2108969.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T19:37:11.260510+00:00",
     "likesCount": 1
   }
 ]
