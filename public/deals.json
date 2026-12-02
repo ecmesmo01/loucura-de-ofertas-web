@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-a9e28208",
+    "title": "Kit com 10 Potes 1 Litro Transparente Marmita",
+    "description": "🔥 **Kit com 10 Potes 1 Litro Transparente Marmita**  Chegou a hora de organizar sua cozinha com muita praticidade! Perfeitos para congelar refeições, marmitas do dia a dia ou guard...",
+    "originalPrice": 69.0,
+    "currentPrice": 28.0,
+    "discountPercentage": 59,
+    "couponCode": null,
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB27146487?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a9e28208.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-02T01:11:06.861060+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-45d2492d",
     "title": "apenas R$ 89,00",
     "description": "🔥 **Camiseta Reserva Bordado Gota Pica Pau - Loja Oficial Reserva**  Procurando renovar o visual com estilo e a qualidade incomparável da Reserva? Essa é a oportunidade perfeita pa...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T19:37:11.260510+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-15acc9f7",
-    "title": "Pacote de Bombom Sonho de Valsa Lacta 1kg (Kit com 2 unidades)",
-    "description": "🍫 **Pacote de Bombom Sonho de Valsa Lacta 1kg (Kit com 2 unidades)**  Essa é a oportunidade perfeita para garantir o estoque do seu doce favorito por um preço excelente! Levando o...",
-    "originalPrice": null,
-    "currentPrice": 69.0,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB21836683?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-15acc9f7.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T19:37:09.374772+00:00",
     "likesCount": 1
   }
 ]
