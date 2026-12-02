@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-af575416",
+    "title": "Conjunto De Linho Camisa + Short",
+    "description": "✨ **Conjunto De Linho Camisa + Short**  O look perfeito e sofisticado para você arrasar na virada do ano com muito estilo e conforto! 🥂✨  💰 De R$ 159,00 💥 **Por apenas: R$ 74,00**...",
+    "originalPrice": 159.0,
+    "currentPrice": 74.0,
+    "discountPercentage": 53,
+    "couponCode": "MODODIVA",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4008700429?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-af575416.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-02T00:42:04.522774+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-2cc7d403",
     "title": "Renove seu guarda-roupa com peças de alta qualidade e o estilo inconfundível da Aramis. Um kit essen",
     "description": "🔥 **Kit 2 Camisetas Aramis Basic Lisa (Loja Oficial Secret Outlet)**  Renove seu guarda-roupa com peças de alta qualidade e o estilo inconfundível da Aramis. Um kit essencial para...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T19:30:14.863613+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-4a76459e",
-    "title": "Cesto de Roupas em Bambu Retangular 60 Litros",
-    "description": "🧺 **Cesto de Roupas em Bambu Retangular 60 Litros**  Chega de bagunça no quarto ou lavanderia! Este cesto em bambu une organização e um design elegante que combina com qualquer amb...",
-    "originalPrice": 47.9,
-    "currentPrice": 45.5,
-    "discountPercentage": 5,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DW4G2L65?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-4a76459e.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-12-01T19:28:40.495677+00:00",
     "likesCount": 1
   }
 ]
