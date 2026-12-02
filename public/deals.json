@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1e1461c2",
+    "title": "Protetor Contra Surtos Elétricos (DPS) Clamper 127/220V",
+    "description": "⚡ **Protetor Contra Surtos Elétricos (DPS) Clamper 127/220V**  Proteja seus eletrodomésticos e eletrônicos caros contra raios, quedas de energia e surtos na rede elétrica com um do...",
+    "originalPrice": null,
+    "currentPrice": 32.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0D3CT4H1J?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1e1461c2.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-02T00:21:00.401295+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-ab2d6ccb",
     "title": "Shampoo de Glicerina Johnson's Baby, 750ml",
     "description": "👶 **Shampoo de Glicerina Johnson's Baby, 750ml**  Cuidado e suavidade para a hora do banho! A fórmula clássica e hipoalergênica que limpa delicadamente os cabelos, sem ressecar e s...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T19:20:45.144304+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-96d285b1",
-    "title": "Geladeira Hisense Frost Free Inverse 417L Bottom Freezer 127v",
-    "description": "❄️ **Geladeira Hisense Frost Free Inverse 417L Bottom Freezer 127v**  Quer renovar a cozinha com tecnologia e design de ponta? Esse modelo Inverse da Hisense traz o freezer na part...",
-    "originalPrice": 3992.0,
-    "currentPrice": 2900.0,
-    "discountPercentage": 27,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0HCPBRCTT?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-96d285b1.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T19:18:49.375188+00:00",
     "likesCount": 1
   }
 ]
