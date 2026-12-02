@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-bdff621e",
+    "title": "Fogão Elétrico Portátil Elgin Cooktop 2 Bocas 110v",
+    "description": "🔥 **Fogão Elétrico Portátil Elgin Cooktop 2 Bocas 110v**  A solução perfeita para ter garantia de preparo na sua cozinha mesmo se o gás acabar, ou para levar para a sua casa de pra...",
+    "originalPrice": 129.9,
+    "currentPrice": 67.68,
+    "discountPercentage": 48,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DCM31SDG?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-bdff621e.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": "em até 10x sem juros",
+    "createdAt": "2026-12-02T01:24:19.597167+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-c2e19183",
     "title": "Controle Sem Fio Dualshock 4 PlayStation 4",
     "description": "🔥 **Controle Sem Fio Dualshock 4 PlayStation 4**  Procurando um controle novo para o seu PS4 sem gastar uma fortuna? Garanta o seu com um super desconto e ainda parcele em até 9x s...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-12-01T19:43:18.231264+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-3976ef8c",
-    "title": "Hidratante Corporal Neutrogena Body Care 400ml",
-    "description": "💧 **Hidratante Corporal Neutrogena Body Care 400ml**  Garanta uma pele profundamente hidratada e saudável com a qualidade Neutrogena. Aproveite o preço promocional a partir de **R$...",
-    "originalPrice": null,
-    "currentPrice": 21.95,
-    "discountPercentage": null,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B08YZGMQ3S?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-3976ef8c.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T19:43:11.067857+00:00",
     "likesCount": 1
   }
 ]
