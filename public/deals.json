@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-ab2d6ccb",
+    "title": "Shampoo de Glicerina Johnson's Baby, 750ml",
+    "description": "👶 **Shampoo de Glicerina Johnson's Baby, 750ml**  Cuidado e suavidade para a hora do banho! A fórmula clássica e hipoalergênica que limpa delicadamente os cabelos, sem ressecar e s...",
+    "originalPrice": null,
+    "currentPrice": 28.67,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07DHSCLPR?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-ab2d6ccb.jpg",
+    "store": "amazon",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-02T00:19:59.620891+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-6ac55dc1",
     "title": "apenas R$ 139,00",
     "description": "🔥 **Kit com 2 Camisetas Crew-Neck Calvin Klein (Loja Oficial)**  Atualize o seu guarda-roupa com peças originais e cheias de estilo por um preço incrível!   De R$ 289,00 por **apen...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T19:18:49.375188+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-f6694db8",
-    "title": "Creme de Pentear Ápice Nutri Waves 500g",
-    "description": "✨ **Creme de Pentear Ápice Nutri Waves 500g**  Garanta cachos definidos, nutridos e com um movimento impecável! O queridinho para o seu cuidado diário está com um preço excelente....",
-    "originalPrice": 31.0,
-    "currentPrice": 27.87,
-    "discountPercentage": 10,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0D8WNMWXD?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-f6694db8.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T19:17:58.743981+00:00",
     "likesCount": 1
   }
 ]
