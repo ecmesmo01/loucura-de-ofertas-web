@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-1b830fbb",
+    "title": "Absorvente Intimus Tripla Proteção Noite Suave 45 un",
+    "description": "🔥 **Absorvente Intimus Tripla Proteção Noite Suave 45 un**  Garanta mais segurança, conforto e proteção para suasites noites com o Intimus Tripla Proteção. Embalagem econômica com...",
+    "originalPrice": null,
+    "currentPrice": 21.0,
+    "discountPercentage": null,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0D8BXVYNJ?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1b830fbb.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-02T03:32:08.088633+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-291f77e4",
     "title": "Kit 04 Refis para Escova Elétrica Oral-B Precision Clean",
     "description": "🦷 **Kit 04 Refis para Escova Elétrica Oral-B Precision Clean**  Mantenha sua limpeza bucal impecável economizando muito! Garanta agora o pacote com 4 unidades oficiais e aproveite...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T19:52:58.151735+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-d0016890",
-    "title": "Bolsa Phase Small Sports Puma",
-    "description": "🔥 **Bolsa Phase Small Sports Puma**  Dê um upgrade no seu treino com a qualidade e o estilo icônico da Puma. Compacta, resistente e perfeita para carregar seus itens essenciais com...",
-    "originalPrice": 229.0,
-    "currentPrice": 143.0,
-    "discountPercentage": 38,
-    "couponCode": "MODODIVA",
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB46272361?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-d0016890.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-12-01T19:52:00.623803+00:00",
     "likesCount": 1
   }
 ]
