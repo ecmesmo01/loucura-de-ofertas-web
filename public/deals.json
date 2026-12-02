@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-a215c2df",
+    "title": "Preservativo SKYN Original 8 unidades",
+    "description": "🔥 **Preservativo SKYN Original 8 unidades**  Estoque garantido com aquele preço que vale muito a pena! Aproveite o desconto aplicando a opção \"Programe e Poupe\" na Amazon (você pod...",
+    "originalPrice": 31.11,
+    "currentPrice": 17.63,
+    "discountPercentage": 43,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B08YMJ5DPY?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-a215c2df.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-02T00:58:02.197096+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-5b6f6b01",
     "title": "Whey Protein Concentrado 100% 900g Refil Dark Lab Morango",
     "description": "💪 **Whey Protein Concentrado 100% 900g Refil Dark Lab Morango**  Para você que não abre mão de qualidade e sabor nos treinos, o queridinho da Loja Oficial Dark Lab está com um supe...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T19:33:10.807762+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-dc0b6895",
-    "title": "02 Unidades Lâminas de Reposição Philips OneBlade",
-    "description": "🔥 **02 Unidades Lâminas de Reposição Philips OneBlade**  A reposição que você precisava pelo melhor preço! Mantenha a performance do seu barbeador em dia com este kit de lâminas or...",
-    "originalPrice": 159.9,
-    "currentPrice": 80.1,
-    "discountPercentage": 50,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B00T5AVD0C?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-dc0b6895.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": "em até 10x sem juros",
-    "createdAt": "2026-12-01T19:31:55.867076+00:00",
     "likesCount": 1
   }
 ]
