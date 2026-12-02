@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-c86177f5",
+    "title": "Proteção Completa Contra Pulgas e Carrapatos para o Seu Pet com Desconto Imperdível!",
+    "description": "🐾 **Proteção Completa Contra Pulgas e Carrapatos para o Seu Pet com Desconto Imperdível!**  Cuide da saúde e do bem-estar do seu melhor amigo com o antipulgas e carrapatos queridin...",
+    "originalPrice": 175.0,
+    "currentPrice": 87.39,
+    "discountPercentage": 50,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07VGHY4KD?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-c86177f5.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-02T00:48:49.209632+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-af575416",
     "title": "Conjunto De Linho Camisa + Short",
     "description": "✨ **Conjunto De Linho Camisa + Short**  O look perfeito e sofisticado para você arrasar na virada do ano com muito estilo e conforto! 🥂✨  💰 De R$ 159,00 💥 **Por apenas: R$ 74,00**...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T19:30:20.627029+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-6c207fd4",
-    "title": "Kit 7 Camisetas Básicas Lisas 100% Algodão",
-    "description": "👕 **Kit 7 Camisetas Básicas Lisas 100% Algodão**  Renove seu guarda-roupa com praticidade! Garanta o seu kit com 7 camisetas básicas, perfeitas para o dia a dia, com um preço imbat...",
-    "originalPrice": 104.0,
-    "currentPrice": 14.85,
-    "discountPercentage": 86,
-    "couponCode": "MODODIVA",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4197016433?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-6c207fd4.jpg",
-    "store": "mercadolivre",
-    "category": "moda",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T19:30:14.863613+00:00",
     "likesCount": 1
   }
 ]
