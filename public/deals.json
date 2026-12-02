@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-5b6f6b01",
+    "title": "Whey Protein Concentrado 100% 900g Refil Dark Lab Morango",
+    "description": "💪 **Whey Protein Concentrado 100% 900g Refil Dark Lab Morango**  Para você que não abre mão de qualidade e sabor nos treinos, o queridinho da Loja Oficial Dark Lab está com um supe...",
+    "originalPrice": null,
+    "currentPrice": 113.0,
+    "discountPercentage": null,
+    "couponCode": "CUIDADOESSENCIAL",
+    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB25354874?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-5b6f6b01.jpg",
+    "store": "mercadolivre",
+    "category": "moda",
+    "isHot": false,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-02T00:50:06.533735+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-c86177f5",
     "title": "Proteção Completa Contra Pulgas e Carrapatos para o Seu Pet com Desconto Imperdível!",
     "description": "🐾 **Proteção Completa Contra Pulgas e Carrapatos para o Seu Pet com Desconto Imperdível!**  Cuide da saúde e do bem-estar do seu melhor amigo com o antipulgas e carrapatos queridin...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-12-01T19:31:55.867076+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-1e49999d",
-    "title": "Jaqueta Masculina Courino Impermeável",
-    "description": "🧥 **Jaqueta Masculina Courino Impermeável**  Dê um upgrade no seu visual com essa jaqueta que une estilo e proteção! Peça com acabamento impecável, ideal para compor looks modernos...",
-    "originalPrice": 199.0,
-    "currentPrice": 62.0,
-    "discountPercentage": 69,
-    "couponCode": "MODODIVA",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4062400969?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-1e49999d.jpg",
-    "store": "mercadolivre",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T19:30:20.627029+00:00",
     "likesCount": 1
   }
 ]
