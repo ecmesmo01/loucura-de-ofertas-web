@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-e15d864c",
+    "title": "Kit com 2 Chinelos Polo Wear",
+    "description": "🔥 **Kit com 2 Chinelos Polo Wear**  Atualize seu visual com o conforto e a sofisticação da marca oficial! Leve dois pares pelo preço de um para garantir estilo e praticidade no seu...",
+    "originalPrice": 119.0,
+    "currentPrice": 49.0,
+    "discountPercentage": 59,
+    "couponCode": null,
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5826606776?matt_word=vpn1234&matt_tool=12053995",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-e15d864c.jpg",
+    "store": "mercadolivre",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-02T01:18:26.672830+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-eb529939",
     "title": "Protetor Eletrônico Filtro de Linha Intelbras com 5 Tomadas",
     "description": "🔥 **Protetor Eletrônico Filtro de Linha Intelbras com 5 Tomadas**  Proteja seus aparelhos contra surtos de tensão, curto-circuito e sobrecarga com a qualidade e segurança da Intelb...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": null,
     "createdAt": "2026-12-01T19:43:11.067857+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-59c035a6",
-    "title": "Smartwatch Samsung Galaxy Watch 40mm",
-    "description": "🔥 **Smartwatch Samsung Galaxy Watch 40mm**  O companheiro perfeito para o seu dia a dia acaba de entrar em promoção! Monitore sua saúde, pratique exercícios e receba notificações d...",
-    "originalPrice": null,
-    "currentPrice": 1159.0,
-    "discountPercentage": null,
-    "couponCode": "CASAINTELIGENTE",
-    "affiliateUrl": "https://www.mercadolivre.com.br/p/MLB75829849?matt_word=vpn1234&matt_tool=12053995",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-59c035a6.jpg",
-    "store": "mercadolivre",
-    "category": "informatica",
-    "isHot": false,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T19:37:15.803718+00:00",
     "likesCount": 1
   }
 ]
