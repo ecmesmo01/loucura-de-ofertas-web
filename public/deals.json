@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal-291f77e4",
+    "title": "Kit 04 Refis para Escova Elétrica Oral-B Precision Clean",
+    "description": "🦷 **Kit 04 Refis para Escova Elétrica Oral-B Precision Clean**  Mantenha sua limpeza bucal impecável economizando muito! Garanta agora o pacote com 4 unidades oficiais e aproveite...",
+    "originalPrice": 96.0,
+    "currentPrice": 51.64,
+    "discountPercentage": 46,
+    "couponCode": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B00WQSFO1E?tag=loucuradeo0dc-20",
+    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-291f77e4.jpg",
+    "store": "amazon",
+    "category": "casa",
+    "isHot": true,
+    "isVerified": true,
+    "freeShipping": false,
+    "installment": null,
+    "createdAt": "2026-12-02T01:59:21.969666+00:00",
+    "likesCount": 1
+  },
+  {
     "id": "deal-7a7d41ca",
     "title": "Caixa de Pilha Elgin (Palito AAA com 40 unidades ou Pequena AA com 40 unidades)",
     "description": "🔋 **Caixa de Pilha Elgin (Palito AAA com 40 unidades ou Pequena AA com 40 unidades)**  Acabe de vez com o gasto constante comprando pilhas toda vez que um controle ou brinquedo par...",
@@ -1878,25 +1897,6 @@
     "freeShipping": false,
     "installment": "em até 10x sem juros",
     "createdAt": "2026-12-01T19:52:00.623803+00:00",
-    "likesCount": 1
-  },
-  {
-    "id": "deal-aae16c4e",
-    "title": "Água Micelar Demaquilante 7 em 1 Neutrogena Hydro Boost 200ml",
-    "description": "✨ **Água Micelar Demaquilante 7 em 1 Neutrogena Hydro Boost 200ml**  O cuidado que a sua pele precisa com um desconto difícil de ignorar! A linha Hydro Boost é referência em hidrat...",
-    "originalPrice": 89.0,
-    "currentPrice": 27.0,
-    "discountPercentage": 70,
-    "couponCode": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B08FDS9JT9?tag=loucuradeo0dc-20",
-    "imageUrl": "https://raw.githubusercontent.com/ecmesmo01/loucura-de-ofertas-web/main/public/images/deals/deal-aae16c4e.jpg",
-    "store": "amazon",
-    "category": "casa",
-    "isHot": true,
-    "isVerified": true,
-    "freeShipping": false,
-    "installment": null,
-    "createdAt": "2026-12-01T19:48:49.650270+00:00",
     "likesCount": 1
   }
 ]
