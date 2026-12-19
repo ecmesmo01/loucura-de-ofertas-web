@@ -1,0 +1,59 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "loucuradeofertas.com.br"
+        }
+      ],
+      "destination": "https://www.loucuradeofertas.com.br/$1",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "loucura-de-ofertas-site.vercel.app"
+        }
+      ],
+      "destination": "https://www.loucuradeofertas.com.br/$1",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/deals.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate, max-age=0, s-maxage=0"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "ignoreCommand": "git log -1 --pretty=%B | grep -qE 'chore\\(sync\\)|feat\\(deal-img\\)|\\[skip ci\\]|\\[skip vercel\\]' && exit 0 || exit 1"
+}
